@@ -18,6 +18,7 @@ import MoneyReminder from "@/components/sections/MoneyReminder";
 import BleedTicker from "@/components/sections/BleedTicker";
 import BlogStrip from "@/components/sections/BlogStrip";
 import PageHead from "@/components/PageHead";
+import VideoExplainer from "@/components/sections/VideoExplainer";
 
 export default function Landing() {
   return (
@@ -33,6 +34,7 @@ export default function Landing() {
       />
       <Header />
       <Hero />
+      <VideoExplainer />
       <BagsVsMukBuddy />
       <Problem />
       <Money />
