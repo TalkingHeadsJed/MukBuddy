@@ -49,6 +49,8 @@ Two things stand out. First, the bags are close to interchangeable. Aftermarket 
 
 For RIDGID owners, the full Size A breakdown is in our guide to the [alternative to RIDGID VF3502 bags](/blog/alternative-to-ridgid-vf3502-bags/).
 
+Before you buy a box of off-brand bags, see [are generic shop vac bags good enough](/blog/are-generic-shop-vac-bags-good-enough/).
+
 ## What 16 gallon bags cost over a year
 
 The bag price looks small at checkout. The yearly number is what matters. Here is the math at three usage levels, using the per-bag prices above.

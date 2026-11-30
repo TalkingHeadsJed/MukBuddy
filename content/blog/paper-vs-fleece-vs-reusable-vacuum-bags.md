@@ -61,6 +61,8 @@ For professional fine-dust work, filtration performance, airflow retention, dura
 
 No bag is ideal for every material.
 
+Wondering whether a cheap off-brand bag will do the job? We answer that in [are generic shop vac bags good enough](/blog/are-generic-shop-vac-bags-good-enough/).
+
 ---
 
 ## A Vacuum Bag Is Part of the Filtration System

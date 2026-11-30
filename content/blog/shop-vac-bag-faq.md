@@ -82,6 +82,8 @@ Not always. For big debris, wood chips, and wet pickup, you can run bagless and 
 
 Full guide: [do you need a bag in a shop vac](/blog/do-you-need-a-bag-in-a-shop-vac/).
 
+If you are weighing cheap bags, read [are generic shop vac bags good enough](/blog/are-generic-shop-vac-bags-good-enough/) first.
+
 ### Can you use a shop vac without a bag?
 
 Yes, for coarse dry debris the filter alone is fine, and for wet pickup you typically remove the paper filter entirely (check your manual). The problem is fine dust: with no bag to catch it first, the filter does all the work, clogs quickly, and needs constant cleaning or replacing. A bag exists mainly to protect that filter from fine dust.
