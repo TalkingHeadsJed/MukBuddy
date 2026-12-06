@@ -2,6 +2,8 @@
 title: "How to Vacuum Drywall Dust Without Damaging Your Vacuum"
 slug: "vacuum-drywall-dust-safely"
 excerpt: "Learn the safest way to vacuum drywall dust without clogging filters, overheating your motor, or destroying vacuum performance. A complete contractor's guide."
+seo_title: "How to Vacuum Drywall Dust Without Ruining Your Shop Vac"
+meta_description: "How to vacuum drywall dust without clogging the filter or overheating the motor: start with a clean filter, empty early and watch airflow, not suction."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
 hero_alt: "How to Vacuum Drywall Dust Without Damaging Your Vacuum — Muk Buddy shop vac guide"
 author: "Jason Brouk"

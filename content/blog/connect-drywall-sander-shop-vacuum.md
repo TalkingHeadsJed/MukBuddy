@@ -48,7 +48,7 @@ To connect a drywall sander to a shop vacuum:
 11. Empty or replace the collection system before severe restriction.
 12. Dispose of dust carefully.
 
-For continuous professional sanding, a dust extractor with automatic filter cleaning may provide more stable performance.
+For continuous professional sanding, [a dust extractor with automatic filter cleaning](/blog/shop-vacuum-vs-dust-extractor/) may provide more stable performance.
 
 ---
 

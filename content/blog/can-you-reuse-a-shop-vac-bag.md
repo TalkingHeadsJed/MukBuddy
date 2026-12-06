@@ -2,6 +2,8 @@
 title: "Can You Reuse a Shop Vac Bag? Why \"Never\" Is Only Half the Story"
 slug: "can-you-reuse-a-shop-vac-bag"
 excerpt: "\"Never reuse your vacuum bag\" is everywhere online — and for a disposable, it's good advice. But look at who's giving it, and what they leave out: a bag built to be reused is a different animal."
+seo_title: "Can You Reuse Vacuum Bags? Disposable vs Reusable Shop Vac"
+meta_description: "Can you reuse vacuum bags? Not a disposable: emptying one leaks dust. A shop vac bag built to be reused is a different product you empty and use again."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
 hero_alt: "A torn disposable shop vac bag beside the heavy-duty reusable Muk Buddy bag"
 author: "Jason Brouk"

@@ -672,7 +672,7 @@ Matching the system to the opening is more important than simply choosing the ma
 
 ## Which Is Better for an Orbital Sander?
 
-A shop vacuum or professional dust extractor is usually the better starting point.
+A shop vacuum or [professional dust extractor](/blog/shop-vacuum-vs-dust-extractor/) is usually the better starting point.
 
 Orbital sanders commonly have:
 

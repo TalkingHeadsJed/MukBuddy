@@ -226,7 +226,7 @@ Clean or replace the filter using the approved method.
 
 ## Cause 7: Automatic Filter Cleaning
 
-Some dust extractors intentionally pulse or reverse airflow to clean the filter.
+Some [dust extractors](/blog/shop-vacuum-vs-dust-extractor/) intentionally pulse or reverse airflow to clean the filter.
 
 The user may hear:
 

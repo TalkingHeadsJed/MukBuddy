@@ -2,6 +2,8 @@
 title: "Why Does My Shop Vacuum Smell Like It’s Burning?"
 slug: "shop-vacuum-burning-smell"
 excerpt: "Does your shop vacuum smell like it's burning? Learn the most common causes, how to diagnose the problem, and when it's safe to continue using your vacuum."
+seo_title: "Shop Vac Burning Smell? 9 Causes and When to Stop Using It"
+meta_description: "Shop vac burning smell, maybe with a loud noise? Most often restricted airflow is overheating the motor: a clogged filter, full bag or blocked hose."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
 hero_alt: "Why Does My Shop Vacuum Smell Like It’s Burning? — Muk Buddy shop vac guide"
 author: "Jason Brouk"

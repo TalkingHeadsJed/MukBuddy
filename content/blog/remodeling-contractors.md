@@ -56,7 +56,7 @@ A remodeling contractor should prioritize:
 - Available replacement parts
 - Low recurring bag and filter costs
 
-For continuous sanding, grinding, or cutting, a dedicated dust extractor may be more appropriate than a general cleanup vacuum.
+For continuous sanding, grinding, or cutting, a [dedicated dust extractor](/blog/shop-vacuum-vs-dust-extractor/) may be more appropriate than a general cleanup vacuum.
 
 Many remodelers benefit from owning both.
 

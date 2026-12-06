@@ -2,6 +2,8 @@
 title: "How to Clean a Wet/Dry Vacuum"
 slug: "clean-wet-dry-vacuum"
 excerpt: "Learn how to clean a wet/dry vacuum after collecting dust, water, mud, pet hair, or construction debris without damaging the filter, motor, hose, or float."
+seo_title: "How to Empty and Clean a Wet and Dry Vacuum in 10 Steps"
+meta_description: "How to empty and clean out a wet and dry vacuum without a mess: unplug, empty the bag or tank, clear the hose, wash the tank, check filter and float."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
 hero_alt: "How to Clean a Wet/Dry Vacuum — Muk Buddy shop vac guide"
 author: "Jason Brouk"

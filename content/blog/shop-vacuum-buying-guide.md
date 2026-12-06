@@ -46,7 +46,7 @@ It is the vacuum whose entire system matches the work you actually perform.
 
 ## Quick Answer
 
-When choosing a shop vacuum, compare these factors:
+When [choosing a shop vacuum](/blog/best-shop-vacuum-drywall-dust/), compare these factors:
 
 1. Material being collected  
 2. Debris volume  

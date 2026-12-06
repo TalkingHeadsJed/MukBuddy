@@ -2,6 +2,8 @@
 title: "The Reusable Shop Vac Bag for DeWalt & Craftsman Wet/Dry Vacs"
 slug: "reusable-shop-vac-bag-for-dewalt-craftsman"
 excerpt: "Tired of rebuying DeWalt or Craftsman dust bags? Here's the reusable bag that fits most 16–20 gallon DeWalt and Craftsman wet/dry vacs — what it fits, what the disposables cost you, and why you only buy it once."
+seo_title: "Reusable Shop Vac Bag for DeWalt and Craftsman Vacs"
+meta_description: "A reusable shop vac bag that fits most DeWalt and Craftsman 16-20 gallon wet/dry vacs with the 2.5 inch inlet. Empty it and use it again."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
 hero_alt: "A reusable Muk Buddy bag beside a DeWalt and a Craftsman wet/dry vac with their disposable dust bags"
 author: "Jason Brouk"

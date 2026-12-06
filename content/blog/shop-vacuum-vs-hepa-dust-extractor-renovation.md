@@ -2,6 +2,8 @@
 title: "Shop Vacuum vs. HEPA Dust Extractor for Renovation Work"
 slug: "shop-vacuum-vs-hepa-dust-extractor-renovation"
 excerpt: "Compare shop vacuums and HEPA dust extractors for remodeling, sanding, drilling, cutting, fine-dust cleanup, portability, filtration, and operating cost."
+seo_title: "HEPA Shop Vac vs HEPA Dust Extractor for Renovation"
+meta_description: "HEPA shop vac or HEPA dust extractor? Use an extractor for sanding, cutting and grinding at the tool; a shop vac for mixed debris, water and cleanup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
 hero_alt: "Shop Vacuum vs. HEPA Dust Extractor for Renovation Work — Muk Buddy shop vac guide"
 author: "Jason Brouk"

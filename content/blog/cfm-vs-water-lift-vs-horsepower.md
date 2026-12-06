@@ -42,7 +42,7 @@ Another may move a large volume of air but struggle against a narrow hose, clogg
 
 And the largest horsepower number on the box may tell you less about real-world cleaning performance than you expect.
 
-To choose the right vacuum, you need to understand what each specification measures—and what it does not.
+To [choose the right vacuum](/blog/best-shop-vacuum-drywall-dust/), you need to understand what each specification measures—and what it does not.
 
 ---
 

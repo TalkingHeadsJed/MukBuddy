@@ -1068,7 +1068,7 @@ The ideal machine holds enough material to reduce interruptions without becoming
 
 ## The Three-Job Rule™
 
-Choose a vacuum based on the three jobs you perform most often.
+[Choose a vacuum](/blog/best-shop-vacuum-drywall-dust/) based on the three jobs you perform most often.
 
 Do not size it around the rarest or most extreme project.
 
