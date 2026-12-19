@@ -26,7 +26,7 @@ item_list:
     description: "Amazon-brand compatible disposables. Fine for light occasional use; thinner media clogs fastest under fine dust."
 faq:
   - q: "What's the best shop vac bag for fine drywall and concrete dust?"
-    a: "For fine dust, the bag's design matters more than the brand. Disposable bags send the dust and the airflow down the same path, so the filter packs and suction dies fast. A 2-chamber reusable bag like Muk Buddy keeps the dust load off the airflow, so suction holds through the job. If you're set on disposables, a HEPA-rated bag (like the Dustless WunderBag) handles fine dust better than a standard one — you'll just keep rebuying it."
+    a: "For fine dust, the bag's design matters more than the brand. Disposable bags send the dust and the airflow down the same path, so the filter packs and suction dies fast. A 2-chamber reusable bag like Muk Buddy keeps the dust load off the airflow, so suction holds through the job. If you're set on disposables, a HEPA-rated bag (like the Dustless WunderBag) handles fine dust better than a standard one — you'll just keep rebuying it. Still choosing the vacuum itself? See our guide to the [best shop vac for drywall dust](/blog/best-shop-vacuum-drywall-dust/)."
   - q: "Are reusable shop vac bags actually better than disposable?"
     a: "For anyone running a vac regularly, yes — on two fronts. Performance: a 2-chamber reusable separates debris from the airflow, so the filter doesn't clog and the motor isn't fighting choked airflow. Cost: you buy it once instead of rebuying disposables every few weeks. A disposable can only ever win on the sticker price of a single bag."
   - q: "Will these bags fit my shop vac?"

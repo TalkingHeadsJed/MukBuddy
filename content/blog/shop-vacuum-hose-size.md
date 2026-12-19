@@ -1,5 +1,5 @@
 ---
-title: "What Shop Vacuum Hose Size Do You Need?"
+title: "Shop Vac Hose Sizes: Which Diameter Do You Need?"
 slug: "shop-vacuum-hose-size"
 excerpt: "Compare small, medium, and large shop vacuum hose sizes for suction, airflow, power tools, fine dust, water, sawdust, pet hair, and construction debris."
 seo_title: "Shop Vac Hose Sizes: 1 1/4, 1 7/8 and 2 1/2 Inch Chart"
@@ -233,7 +233,7 @@ For final cleanup:
 - Medium or large hose handles drywall fragments more reliably.
 - Fine-dust bags and filters remain essential.
 
-Many drywall workflows benefit from two hose sizes.
+Many drywall workflows benefit from two hose sizes. For the rest of the setup, see what to look for in a [shop vac for drywall dust](/blog/best-shop-vacuum-drywall-dust/).
 
 ---
 

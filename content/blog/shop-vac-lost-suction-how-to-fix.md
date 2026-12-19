@@ -1,5 +1,5 @@
 ---
-title: "Why Your Shop Vac Lost Its Suction (and How to Get It Back)"
+title: "Shop Vac Not Sucking? Why It Lost Suction and How to Fix It"
 slug: "shop-vac-lost-suction-how-to-fix"
 excerpt: "Shop vac barely pulling air? Suction loss almost always traces back to one of four things. Here's how to find it fast — and keep it from coming back."
 seo_title: "Shop Vac Not Sucking? 4 Causes of Lost Suction | Muk Buddy"
@@ -34,7 +34,7 @@ Good news: suction loss almost always comes down to one of four things, and you 
 
 ## 1. A clogged filter (the #1 cause)
 
-This is the one, most of the time. Fine dust — drywall, concrete, joint compound — works into the pleats of the filter and packs in tight. The vac pulls air *through* that filter, so once it's choked, suction dies.
+This is the one, most of the time. Fine dust — drywall, concrete, joint compound — works into the pleats of the filter and packs in tight. The vac pulls air *through* that filter, so once it's choked, suction dies. If drywall is your daily load, read how to pick a [vacuum for drywall dust](/blog/best-shop-vacuum-drywall-dust/).
 
 **How to check:** pop the top and look at the filter. If the pleats are gray and caked instead of clean, that's your problem.
 

@@ -557,7 +557,8 @@ function renderPost(p) {
       mainEntity: p.faq.map((f) => ({
         "@type": "Question",
         name: f.q,
-        acceptedAnswer: { "@type": "Answer", text: f.a },
+        // Markdown links render in the visible FAQ; schema text gets the anchor text only.
+        acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") },
       })),
     });
   }
