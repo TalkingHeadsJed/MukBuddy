@@ -32,6 +32,7 @@
  *   paint — only the FIRST paint is the prerendered HTML.
  */
 
+const { stripBakedTrackers } = require("./strip-baked-trackers");
 const fs = require("fs");
 const path = require("path");
 const http = require("http");
@@ -163,11 +164,15 @@ async function main() {
         // <script src=fbt.js> at runtime; drop that copy so the shipped page
         // keeps only the loader and fbt.js is not fetched twice.
         .replace(/<script[^>]*\ssrc="https:\/\/monitor\.fraudblocker\.com\/fbt\.js[^"]*"[^>]*><\/script>/g, "");
+      // TEC-01 (2026-12-20): drop tracker <script src> tags the SDKs injected
+      // at runtime; the loaders inject them again for real visitors.
+      const { html: htmlClean, removed: trackersRemoved } = stripBakedTrackers(html);
+      console.log(`  stripped ${trackersRemoved} baked tracker script tag(s) from ${route}`);
       // Restore the original CRA shell as the fallback for the NEXT route's
       // prerender. (Skip on the last route — `/` should keep its prerendered
       // content as the served index.html.)
       fs.mkdirSync(path.dirname(out), { recursive: true });
-      fs.writeFileSync(out, html, "utf8");
+      fs.writeFileSync(out, htmlClean, "utf8");
       if (route !== "/") {
         fs.writeFileSync(SHELL_PATH, originalShell, "utf8");
       }
