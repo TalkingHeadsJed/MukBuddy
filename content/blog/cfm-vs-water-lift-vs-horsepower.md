@@ -12,6 +12,10 @@ video: "ZoAgz8RWgZo"
 published: true
 ---
 
+**How does motor wattage affect the performance of a wet and dry vacuum on heavy debris?**
+
+Less than the label suggests. Watts tell you how much electricity the motor draws, not how well the vacuum cleans. For heavy debris, look at water lift, which shows how hard the vacuum can pull against resistance, then CFM, which moves the debris through the hose. A narrow hose or a clogged filter can waste the power of a bigger motor.
+
 Shop vacuum packaging is covered with numbers.
 
 Peak horsepower.

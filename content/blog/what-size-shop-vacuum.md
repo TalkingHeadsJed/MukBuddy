@@ -12,6 +12,10 @@ video: "JqvXL9HrqvE"
 published: true
 ---
 
+**What size shop vac do I need?**
+
+Pick a small shop vac for vehicles, stairs and quick cleanup, a medium one for a garage, workshop or routine remodeling, and a large one for demolition debris, repeated wet pickup or jobs where stopping to empty costs you time. Gallons only tell you how much it holds. Suction depends on the motor, fan, hose, filter and seals.
+
 Shop vacuums are commonly sold by tank size.
 
 Five gallons.

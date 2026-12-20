@@ -29,6 +29,8 @@ A washable shop vac bag is what most people search for when they really want a r
 
 **A "washable" shop vac bag usually means a reusable bag you can empty and run again.** Washing itself isn't the feature. The real value is that you buy one bag, empty it when it fills, and stop rebuying disposables. The best reusable bags also protect your filter so suction holds through the job, which is the part that actually matters.
 
+See how Muk Buddy compares with other [reusable shop vac bags](/).
+
 ## What "washable" really means to most buyers
 
 When someone searches for a washable shop vac bag, they're usually asking one of two things:

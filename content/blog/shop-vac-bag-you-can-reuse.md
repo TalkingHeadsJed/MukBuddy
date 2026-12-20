@@ -29,6 +29,8 @@ A shop vac bag you can reuse is what most contractors eventually start looking f
 
 **Yes, there's a shop vac bag you can reuse.** It's not the same as reusing a disposable (which doesn't work). A reusable bag is a different product: built from heavier material, designed to be emptied and reloaded, and engineered so suction holds through fine dust. You buy it once instead of rebuying disposables every few weeks.
 
+Muk Buddy is one of the [reusable shop vac bags](/) made for fine dust.
+
 ## What a reusable shop vac bag actually is
 
 A disposable bag and a reusable bag serve the same basic purpose, but they're built differently and perform differently:

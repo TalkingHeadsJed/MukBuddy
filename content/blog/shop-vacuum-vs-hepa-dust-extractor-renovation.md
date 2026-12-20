@@ -64,7 +64,7 @@ Choose a shop vacuum for:
 - Mixed renovation debris
 - Final cleanup
 
-A shop vacuum with a HEPA filter is not automatically equivalent to a purpose-built HEPA dust extractor.
+A shop vacuum with a HEPA filter is not automatically equivalent to a purpose-built HEPA dust extractor. Not doing renovation work? Start with the general [dust extractor vs shop vac](/blog/shop-vacuum-vs-dust-extractor/) comparison.
 
 ---
 

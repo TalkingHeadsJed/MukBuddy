@@ -12,6 +12,10 @@ video: "j6L6Q7Nb-nA"
 published: true
 ---
 
+**Can a wet and dry vacuum pick up sawdust and wood shavings safely?**
+
+Yes, for small amounts from handheld tools, sanders and floor cleanup. Use a dry filter suited to fine dust with a bag in front of it, empty the tank often, and never vacuum hot wood or sparks. For planers, jointers and other high-volume chips, use a dust collector instead. An ordinary shop vac is not built for industrial combustible-dust collection.
+
 A shop vacuum can collect many types of sawdust.
 
 It works especially well with:

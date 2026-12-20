@@ -12,6 +12,10 @@ video: "lymClljTmaM"
 published: true
 ---
 
+**Do wet dry vacuums start to smell bad over time from dirty water, and how do you prevent it?**
+
+Yes, if water and debris are left inside. Empty the tank right after every wet job, rinse out the debris, clean the hose and float as well as the tank, and let every part dry completely before you close the lid. If the smell comes back after you clean the tank, check the hose, filter and bag, because that is where it usually hides.
+
 A wet/dry vacuum is designed to collect water.
 
 That does not mean it should remain wet after the job.

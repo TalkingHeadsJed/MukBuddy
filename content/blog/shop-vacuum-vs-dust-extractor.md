@@ -83,6 +83,8 @@ Choose a dust extractor when you need:
 
 For contractors who collect both bulky debris and fine dust, the best answer may be using different equipment for different parts of the job.
 
+Renovating and weighing HEPA models? See [HEPA shop vac vs HEPA dust extractor](/blog/shop-vacuum-vs-hepa-dust-extractor-renovation/).
+
 ---
 
 ## The Fundamental Difference
