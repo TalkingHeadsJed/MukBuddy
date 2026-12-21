@@ -3,9 +3,9 @@ title: "Best Vacuum for Pool and Hot Tub Cleanup"
 slug: "best-vacuum-pool-hot-tub-cleanup"
 excerpt: "Learn how to choose a wet/dry vacuum for pool and hot tub cleanup, remaining water removal, debris, filter cleaning, hose reach, drainage, and safe use."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Best Vacuum for Pool and Hot Tub Cleanup — Muk Buddy shop vac guide"
+hero_alt: "Best Vacuum for Pool and Hot Tub Cleanup: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["wet-dry-vac", "shop-vac", "water-pickup"]
 publish_date: "2026-08-16"
 video: "SXW7SzPFo_s"
@@ -55,7 +55,7 @@ A wet/dry vacuum is most useful for the remaining water and debris.
 
 ## The Bulk-Water Rule™
 
-A shop vacuum is usually a finishing tool—not the primary method for draining thousands of gallons.
+A shop vacuum is usually a finishing tool, not the primary method for draining thousands of gallons.
 
 ```text
 Main Drain or Pump

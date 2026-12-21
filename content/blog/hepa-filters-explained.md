@@ -3,9 +3,9 @@ title: "HEPA Filters Explained"
 slug: "hepa-filters-explained"
 excerpt: "Learn how HEPA filters work, what 'HEPA' actually means, when you need one, and how HEPA filters affect airflow, suction, and vacuum performance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "HEPA Filters Explained — Muk Buddy shop vac guide"
+hero_alt: "HEPA Filters Explained: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-10"
 video: "oCsZ2XVYRcw"
@@ -44,7 +44,7 @@ Understanding that difference can help you choose the right filter, maintain bet
 
 ## Quick Answer
 
-A HEPA filter is designed to capture extremely small airborne particles with very high efficiency. Its purpose is cleaner exhaust air—not stronger suction.
+A HEPA filter is designed to capture extremely small airborne particles with very high efficiency. Its purpose is cleaner exhaust air, not stronger suction.
 
 Because HEPA filters trap smaller particles than standard filters, they can also become restricted more quickly when used in dusty environments. Proper airflow management and dust collection become even more important when using HEPA filtration.
 
@@ -187,7 +187,7 @@ For example:
 
 In these situations, airflow and debris capacity may be more important than capturing microscopic particles.
 
-Choosing the right filter depends on the job—not simply buying the highest-rated filter available.
+Choosing the right filter depends on the job, not simply buying the highest-rated filter available.
 
 ---
 
@@ -220,7 +220,7 @@ The more debris that can be collected **before** the HEPA filter...
 
 The longer the filter maintains healthy airflow.
 
-Think of a HEPA filter as the last line of defense—not the first.
+Think of a HEPA filter as the last line of defense, not the first.
 
 Keeping excessive dust away from it helps preserve both filtration efficiency and vacuum performance.
 
@@ -277,7 +277,7 @@ Watch for these warning signs:
 - Increased noise
 - Frequent filter cleaning
 
-These symptoms often indicate that airflow has become restricted—not that the HEPA filter has failed.
+These symptoms often indicate that airflow has become restricted, not that the HEPA filter has failed.
 
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Reusable Bag for DeWalt Shop Vac: The One-Time Replacement for DXVA19-4102"
+seo_title: "Reusable Bag for DeWalt Shop Vac: Replaces DXVA19-4102"
 slug: "reusable-bag-for-dewalt-shop-vac"
 excerpt: "Looking for a reusable bag for your DeWalt shop vac? Here's the one-time replacement for DXVA19-4102 disposables: what fits, what it costs, and why you only buy it once."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"

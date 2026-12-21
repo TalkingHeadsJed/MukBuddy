@@ -3,9 +3,9 @@ title: "How to Store a Shop Vacuum Properly"
 slug: "store-shop-vacuum"
 excerpt: "Learn how to store a shop vacuum after dry or wet use without trapping moisture, damaging filters, kinking hoses, or creating mold and odors."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Store a Shop Vacuum Properly — Muk Buddy shop vac guide"
+hero_alt: "How to Store a Shop Vacuum Properly: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["wet-dry-vac", "shop-vac", "water-pickup"]
 publish_date: "2026-08-21"
 video: "hEwbhnkFevU"
@@ -81,7 +81,7 @@ Correctly Configured
 Protected From Damage
 ```
 
-Storage should preserve readiness—not postpone maintenance.
+Storage should preserve readiness, not postpone maintenance.
 
 ---
 

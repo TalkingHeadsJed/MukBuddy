@@ -3,9 +3,9 @@ title: "How Long Do Shop Vacuums Last?"
 slug: "how-long-shop-vacuums-last"
 excerpt: "Learn how long shop vacuums typically last, which factors shorten motor life, when repairs make sense, and how bags, filters, airflow, and maintenance affect lifespan."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How Long Do Shop Vacuums Last? — Muk Buddy shop vac guide"
+hero_alt: "How Long Do Shop Vacuums Last? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-21"
 video: "EkmLEQDO2LM"
@@ -177,7 +177,7 @@ Open-tank fine-dust collection generally creates a heavier filter workload.
 
 ## Factor 4: Maintenance Frequency
 
-Maintenance should be based on material and use—not calendar time alone.
+Maintenance should be based on material and use, not calendar time alone.
 
 A vacuum collecting drywall dust daily needs more inspection than one used monthly for vehicle cleanup.
 
@@ -211,7 +211,7 @@ Long-term operation with:
 
 may increase motor heat.
 
-Restrictions should be treated as mechanical stress—not merely reduced pickup.
+Restrictions should be treated as mechanical stress, not merely reduced pickup.
 
 ---
 

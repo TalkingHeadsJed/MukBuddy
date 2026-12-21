@@ -3,9 +3,9 @@ title: "Reusable Vacuum Bag vs. Cyclone Separator"
 slug: "reusable-vacuum-bag-vs-cyclone"
 excerpt: "Compare reusable shop vacuum bags and cyclone dust separators by portability, airflow, fine-dust capture, capacity, disposal, filter protection, and contractor operating cost."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Reusable Vacuum Bag vs. Cyclone Separator — Muk Buddy shop vac guide"
+hero_alt: "Reusable Vacuum Bag vs. Cyclone Separator: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-23"
 video: "esVyWX2Qtv8"
@@ -256,7 +256,7 @@ Extra Hose
 Extra Connections
 ```
 
-Compare the complete installed system—not one component in isolation.
+Compare the complete installed system, not one component in isolation.
 
 ---
 
@@ -429,9 +429,11 @@ Reusable bag may reduce fleet consumables without adding carts.
 
 Cyclone may be worthwhile when space is available.
 
+For bigger shops, compare a [dust collector vs. shop vacuum](/blog/dust-collector-vs-shop-vacuum/).
+
 ---
 
-## The Mobility–Capacity Tradeoff™
+## The Mobility-Capacity Tradeoff™
 
 ```text id="a69-4"
 Reusable Bag

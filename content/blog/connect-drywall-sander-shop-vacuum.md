@@ -3,9 +3,9 @@ title: "How to Connect a Drywall Sander to a Shop Vacuum"
 slug: "connect-drywall-sander-shop-vacuum"
 excerpt: "Learn how to connect a drywall sander to a shop vacuum using the correct hose, adapter, filtration, bag, airflow, and dust-control setup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Connect a Drywall Sander to a Shop Vacuum — Muk Buddy shop vac guide"
+hero_alt: "How to Connect a Drywall Sander to a Shop Vacuum: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "drywall-dust", "fine-dust", "contractor"]
 publish_date: "2026-08-17"
 video: "PXIUvbS-o68"
@@ -266,7 +266,7 @@ Use the equipment’s approved control method.
 
 ---
 
-## The Capture–Mobility Balance™
+## The Capture-Mobility Balance™
 
 ```text
 Too Little Suction

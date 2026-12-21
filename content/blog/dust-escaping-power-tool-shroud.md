@@ -1,11 +1,12 @@
 ---
 title: "Why Is Dust Escaping From My Power Tool Shroud?"
+seo_title: "Why Is Dust Escaping From My Power Tool Shroud? | Muk Buddy"
 slug: "dust-escaping-power-tool-shroud"
-excerpt: "Learn why dust escapes from grinder, sander, saw, and drill shrouds—and how airflow, seals, worn brushes, hose restrictions, and poor positioning affect source capture."
+excerpt: "Learn why dust escapes from grinder, sander, saw, and drill shrouds, and how airflow, seals, worn brushes, hose restrictions, and poor positioning affect source capture."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is Dust Escaping From My Power Tool Shroud? — Muk Buddy shop vac guide"
+hero_alt: "Why Is Dust Escaping From My Power Tool Shroud? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "concrete-dust", "silica", "contractor"]
 publish_date: "2026-08-17"
 video: "xzaNaP2DiZo"
@@ -210,6 +211,8 @@ Airflow at Shroud
 ```
 
 Seal the connection using compatible components.
+
+Setting up a tool from scratch? See [how to connect a shop vacuum to power tools](/blog/connect-shop-vacuum-power-tools/).
 
 ---
 

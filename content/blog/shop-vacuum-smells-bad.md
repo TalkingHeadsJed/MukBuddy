@@ -1,11 +1,11 @@
 ---
 title: "Why Does My Shop Vacuum Smell Bad?"
 slug: "shop-vacuum-smells-bad"
-excerpt: "Learn why a shop vacuum smells musty, sour, burnt, or like sewage—and how to clean the tank, hose, filter, and collection system safely."
+excerpt: "Learn why a shop vacuum smells musty, sour, burnt, or like sewage, and how to clean the tank, hose, filter, and collection system safely."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Does My Shop Vacuum Smell Bad? — Muk Buddy shop vac guide"
+hero_alt: "Why Does My Shop Vacuum Smell Bad? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["wet-dry-vac", "shop-vac", "water-pickup"]
 publish_date: "2026-08-20"
 video: "vP8jaJs_ogk"

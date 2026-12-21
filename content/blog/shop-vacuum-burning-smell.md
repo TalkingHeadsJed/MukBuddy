@@ -5,9 +5,9 @@ excerpt: "Does your shop vacuum smell like it's burning? Learn the most common c
 seo_title: "Shop Vac Burning Smell? 9 Causes and When to Stop Using It"
 meta_description: "Shop vac burning smell, maybe with a loud noise? Most often restricted airflow is overheating the motor: a clogged filter, full bag or blocked hose."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Does My Shop Vacuum Smell Like It’s Burning? — Muk Buddy shop vac guide"
+hero_alt: "Why Does My Shop Vacuum Smell Like It’s Burning? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-18"
 video: "YeW8zmxQBsU"
@@ -115,7 +115,7 @@ Damage follows.
 
 ---
 
-## Cause #1 — A Clogged Filter
+## Cause #1: A Clogged Filter
 
 This is by far the most common reason contractors notice a burning smell.
 
@@ -131,7 +131,7 @@ Often the smell disappears after restoring proper airflow.
 
 ---
 
-## Cause #2 — A Full Collection Bag
+## Cause #2: A Full Collection Bag
 
 Packed collection bags restrict airflow just like clogged filters.
 
@@ -145,7 +145,7 @@ Many contractors blame the motor when the real problem is simply an overfilled c
 
 ---
 
-## Cause #3 — A Blocked Hose
+## Cause #3: A Blocked Hose
 
 A complete blockage dramatically reduces airflow.
 
@@ -159,7 +159,7 @@ Always inspect the hose before assuming the motor has failed.
 
 ---
 
-## Cause #4 — Fine Dust Overloading the System
+## Cause #4: Fine Dust Overloading the System
 
 Drywall dust.
 
@@ -217,7 +217,7 @@ It's near the end.
 
 ---
 
-## Cause #5 — Worn Motor Brushes
+## Cause #5: Worn Motor Brushes
 
 Many shop vac motors use carbon brushes.
 
@@ -239,7 +239,7 @@ Brushes are wear items and eventually require replacement.
 
 ---
 
-## Cause #6 — Debris Contacting the Cooling Fan
+## Cause #6: Debris Contacting the Cooling Fan
 
 Occasionally debris enters areas it shouldn't.
 
@@ -259,7 +259,7 @@ This problem often develops suddenly rather than gradually.
 
 ---
 
-## Cause #7 — Damaged Bearings
+## Cause #7: Damaged Bearings
 
 Motor bearings allow smooth rotation.
 
@@ -273,7 +273,7 @@ Burning odors accompanied by grinding sounds should never be ignored.
 
 ---
 
-## Cause #8 — Electrical Problems
+## Cause #8: Electrical Problems
 
 Although less common, electrical faults can create strong burning odors.
 
@@ -290,7 +290,7 @@ Do not continue operating the vacuum if electrical burning is suspected.
 
 ---
 
-## Cause #9 — Continuous Heavy Operation
+## Cause #9: Continuous Heavy Operation
 
 Even a healthy vacuum has limits.
 

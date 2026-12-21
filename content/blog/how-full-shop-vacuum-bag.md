@@ -1,11 +1,11 @@
 ---
 title: "How Full Should a Shop Vacuum Bag Be?"
 slug: "how-full-shop-vacuum-bag"
-excerpt: "Learn when to change or empty a shop vacuum bag based on suction, airflow, dust type, weight, inlet position, and working capacity—not just visible fullness."
+excerpt: "Learn when to change or empty a shop vacuum bag based on suction, airflow, dust type, weight, inlet position, and working capacity, not just visible fullness."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How Full Should a Shop Vacuum Bag Be? — Muk Buddy shop vac guide"
+hero_alt: "How Full Should a Shop Vacuum Bag Be? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-22"
 video: "nrcIuwVz1_8"
@@ -153,6 +153,8 @@ Do not wait for all three.
 - Vacuum becoming unstable
 - Bag difficult to remove
 - Debris spilling during removal
+
+If the bag sucks inward and flattens, see [why a shop vacuum bag collapses](/blog/shop-vacuum-bag-collapses/).
 
 ---
 
@@ -312,6 +314,8 @@ Debris may block airflow or enter the filter area.
 ### Reusing Disposable Bags
 
 Structural and filtration performance may decline.
+
+More bag questions are answered in the [shop vac bag FAQ](/blog/shop-vac-bag-faq/).
 
 ---
 

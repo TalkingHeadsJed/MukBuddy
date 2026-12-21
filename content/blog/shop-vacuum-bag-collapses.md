@@ -1,11 +1,11 @@
 ---
 title: "Why Does My Shop Vacuum Bag Collapse?"
 slug: "shop-vacuum-bag-collapses"
-excerpt: "Learn why a shop vacuum collection bag or plastic liner collapses, blocks the inlet, reduces suction, or tears—and how to correct installation, airflow, and compatibility problems."
+excerpt: "Learn why a shop vacuum collection bag or plastic liner collapses, blocks the inlet, reduces suction, or tears, and how to correct installation, airflow, and compatibility problems."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Does My Shop Vacuum Bag Collapse? — Muk Buddy shop vac guide"
+hero_alt: "Why Does My Shop Vacuum Bag Collapse? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-22"
 video: "Vt_NNVXcFqQ"
@@ -194,7 +194,7 @@ Signs include:
 - Hotter operation
 - Fine dust coating the bag surface
 
-Replace or empty the bag based on airflow—not only visible volume.
+Replace or empty the bag based on airflow, not only visible volume.
 
 ---
 
@@ -211,6 +211,8 @@ An overfilled bag can:
 - Press against the filter cage
 
 Stop before material reaches the inlet opening.
+
+Overfilling makes it worse. See [how full a shop vacuum bag should be](/blog/how-full-shop-vacuum-bag/).
 
 ---
 

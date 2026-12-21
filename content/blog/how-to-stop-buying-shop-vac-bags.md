@@ -1,5 +1,6 @@
 ---
 title: "How to Stop Buying Shop Vac Bags: End the Subscription You Never Signed Up For"
+seo_title: "How to Stop Buying Shop Vac Bags | Muk Buddy"
 slug: "how-to-stop-buying-shop-vac-bags"
 excerpt: "Tired of rebuying shop vac bags? Here's how to stop: switch to a reusable bag that empties and reloads. One purchase, no reorders, and suction that holds instead of fading by lunch."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"

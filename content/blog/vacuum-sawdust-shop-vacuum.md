@@ -3,9 +3,9 @@ title: "Can You Vacuum Sawdust With a Shop Vacuum?"
 slug: "vacuum-sawdust-shop-vacuum"
 excerpt: "Learn when a shop vacuum can collect sawdust, how fine wood dust affects filters, which hose size to use, when to add a cyclone, and when a dust collector is better."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Can You Vacuum Sawdust With a Shop Vacuum? — Muk Buddy shop vac guide"
+hero_alt: "Can You Vacuum Sawdust With a Shop Vacuum? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "dust-collection", "woodworking", "power-tools"]
 publish_date: "2026-08-26"
 video: "j6L6Q7Nb-nA"
@@ -457,7 +457,7 @@ A dust collector works best for:
 - Chips and shavings
 - Permanent ducting
 
-**Match the collection system to the volume and size of the wood debris—not merely the tool brand or port diameter.**
+**Match the collection system to the volume and size of the wood debris, not merely the tool brand or port diameter.**
 
 ---
 

@@ -6,7 +6,7 @@ import { Helmet } from "react-helmet-async";
  * (scripts/prerender.js) captures these into the static HTML, and React
  * keeps them in sync on client-side navigation.
  *
- * Pass only the props you want to override per route — anything you skip
+ * Pass only the props you want to override per route: anything you skip
  * falls back to what's already in public/index.html.
  */
 export default function PageHead({

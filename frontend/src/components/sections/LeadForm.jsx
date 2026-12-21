@@ -20,7 +20,7 @@ export default function LeadForm() {
     if (!/^\S+@\S+\.\S+$/.test(form.email)) return "Please enter a valid email.";
     const phone = form.phone.trim();
     if (phone && !/^[0-9+\-\s().]{7,20}$/.test(phone))
-      return "Please enter a valid phone number (digits only, 7\u201320 characters).";
+      return "Please enter a valid phone number (digits only, 7-20 characters).";
     if (!form.message.trim() || form.message.trim().length < 5) return "Please add a short message.";
     return null;
   };
@@ -47,7 +47,7 @@ export default function LeadForm() {
         timeout: 15000,
       });
       setForm(emptyForm);
-      // Meta Pixel — fire Lead conversion at the moment of successful submit.
+      // Meta Pixel: fire Lead conversion at the moment of successful submit.
       if (typeof window !== "undefined" && window.fbq) {
         window.fbq("track", "Lead", {
           value: 99,
@@ -55,7 +55,7 @@ export default function LeadForm() {
           content_name: "Main Site Lead Form",
         });
       }
-      // Google Ads — Form Submission (lead) conversion. Mirrors Meta value so
+      // Google Ads: Form Submission (lead) conversion. Mirrors Meta value so
       // Smart Bidding sees the same signal. Conversion ID provided by Jed
       // 2026-06-24. Sent on submit (not /thank-you) to prevent double-counting.
       if (typeof window !== "undefined" && typeof window.gtag === "function") {
@@ -89,11 +89,11 @@ export default function LeadForm() {
           <Overline>13 · Questions?</Overline>
           <h2 className="font-anton text-4xl sm:text-5xl lg:text-6xl text-ink leading-[0.95]">
             Fit, volume pricing, <br />
-            crew rollout — <span className="text-muk">ask.</span>
+            crew rollout: <span className="text-muk">ask.</span>
           </h2>
           <p className="text-lg text-ink/70 max-w-md">
             Have a question before you order? Send it over. A real human gets
-            back to you — not a bot, not a call center.
+            back to you, not a bot, not a call center.
           </p>
           <ul className="pt-4 space-y-3 text-ink/80">
             <li className="flex items-center gap-3"><span className="w-2 h-2 bg-slime" /> Fleet & crew pricing</li>

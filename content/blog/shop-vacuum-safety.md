@@ -3,9 +3,9 @@ title: "Shop Vacuum Safety Guide"
 slug: "shop-vacuum-safety"
 excerpt: "Learn how to use a shop vacuum safely around fine dust, water, extension cords, hot motors, sharp debris, hazardous material, noise, and heavy tanks."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum Safety Guide — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum Safety Guide: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "maintenance", "safety", "disposal"]
 publish_date: "2026-08-09"
 video: "Edn352Bg9v0"
@@ -550,7 +550,7 @@ Safe shop vacuum use requires:
 - Capacity monitoring
 - Controlled disposal
 
-**The vacuum should be treated as an electrical dust-handling system—not simply a container with a motor.**
+**The vacuum should be treated as an electrical dust-handling system, not simply a container with a motor.**
 
 ---
 

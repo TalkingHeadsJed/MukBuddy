@@ -1,4 +1,4 @@
-// Centralized asset URLs — all self-hosted on Pair under /img/.
+// Centralized asset URLs: all self-hosted on Pair under /img/.
 // Photos compressed to JPG, transparent product shots kept as PNG, video kept WebM/MP4.
 export const IMAGES = {
   // === BRAND ASSETS ===
@@ -6,10 +6,10 @@ export const IMAGES = {
   logoText: "/img/logo-text.png",
   heroComposite: "/img/hero-composite.png",
   spokesperson: "/img/spokesperson-angie.jpg",
-  // Newer spokesperson shot — Angie holding the bag (yellow top, looking at camera)
+  // Newer spokesperson shot: Angie holding the bag (yellow top, looking at camera)
   spokespersonAngie02: "/img/angie-spokesperson.png",
 
-  // Background video — contractor vacuuming a floor (Kling-generated)
+  // Background video: contractor vacuuming a floor (Kling-generated)
   // WebM (primary, 2.4MB) + MP4 (Safari < 16 fallback, 13MB)
   contractorVacVideoWebm: "/img/contractor-vacuuming.webm",
   contractorVacVideo: "/img/contractor-vacuuming.mp4",
@@ -38,9 +38,9 @@ export const IMAGES = {
   heroBg:
     "https://images.unsplash.com/photo-1690983320828-c01b88baacb0?crop=entropy&cs=srgb&fm=jpg&w=2400&q=70",
 
-  // Problem — Disposable Bags card
+  // Problem: Disposable Bags card
   problemBags: "/img/contractor-with-bag.jpg",
-  // Problem — Bag-less card (Carhartt contractor disgusted by dust-caked filter)
+  // Problem: Bag-less card (Carhartt contractor disgusted by dust-caked filter)
   problemBagless: "/img/howto-clean-filter.jpg",
   // Alt: contractor smiling, holding vac open with clogged filter inside
   dirtyFilterAlt: "/img/dirty-filter-alt.jpg",
@@ -52,10 +52,10 @@ export const IMAGES = {
   // Difference / In The Field card
   difference: "/img/contractor-with-vac.jpg",
 
-  // Benefits — wide crew banner
+  // Benefits: wide crew banner
   benefitsBanner: "/img/contractor-with-vac.jpg",
 
-  // Dry performance — drywall / fine dust
+  // Dry performance: drywall / fine dust
   dry: "/img/messy-jobsite-2.jpg",
 
   // Wet performance
@@ -74,7 +74,7 @@ export const IMAGES = {
   finalCta:
     "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg?auto=compress&cs=tinysrgb&w=2000",
 
-  // Bagless Lie section — generated illustration (clogged filter + smoking motor)
+  // Bagless Lie section: generated illustration (clogged filter + smoking motor)
   baglessDisaster: "/bagless-disaster.png",
 
   // 2-Chamber visual (legacy; TwoChamber section now plays mascotAnimation)

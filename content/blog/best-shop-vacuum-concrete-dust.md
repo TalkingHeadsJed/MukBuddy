@@ -3,9 +3,9 @@ title: "Best Shop Vacuum for Concrete Dust"
 slug: "best-shop-vacuum-concrete-dust"
 excerpt: "Learn how to choose a vacuum for concrete dust based on source capture, filtration, filter cleaning, airflow, water lift, containment, and tool compatibility."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Best Shop Vacuum for Concrete Dust — Muk Buddy shop vac guide"
+hero_alt: "Best Shop Vacuum for Concrete Dust: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "concrete-dust", "silica", "contractor"]
 publish_date: "2026-08-14"
 video: "uq-hUkP5hS4"
@@ -354,7 +354,7 @@ It is chosen by how effectively the entire system:
 - Supports controlled disposal
 - Matches the actual application
 
-**Concrete dust control begins at the tool—not at the floor after the dust has spread.**
+**Concrete dust control begins at the tool, not at the floor after the dust has spread.**
 
 ---
 

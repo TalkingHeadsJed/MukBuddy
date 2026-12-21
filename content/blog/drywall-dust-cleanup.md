@@ -3,9 +3,9 @@ title: "The Ultimate Guide to Drywall Dust Cleanup"
 slug: "drywall-dust-cleanup"
 excerpt: "Drywall dust is one of the most frustrating materials you'll ever clean."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "The Ultimate Guide to Drywall Dust Cleanup — Muk Buddy shop vac guide"
+hero_alt: "The Ultimate Guide to Drywall Dust Cleanup: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "drywall-dust", "fine-dust", "contractor"]
 publish_date: "2026-08-05"
 video: "mgnDGep2Jyk"
@@ -20,7 +20,7 @@ It gets into every crack, coats every surface, clogs vacuum filters, kills sucti
 
 Most online guides tell you to "wear a mask and use a HEPA vacuum."
 
-That's good advice—but it barely scratches the surface.
+That's good advice, but it barely scratches the surface.
 
 Professional contractors know that drywall dust isn't difficult because there's a lot of it.
 
@@ -103,7 +103,7 @@ A properly configured collection bag captures much of the dust **before** it rea
 
 Instead of thinking about "vacuuming," think about **reducing the amount of fine dust your vacuum must process.**
 
-#### Step 1 — Contain the Dust
+#### Step 1: Contain the Dust
 
 - Close doors.
 - Seal openings with plastic.
@@ -113,7 +113,7 @@ Instead of thinking about "vacuuming," think about **reducing the amount of fine
 
 ---
 
-#### Step 2 — Remove Large Debris First
+#### Step 2: Remove Large Debris First
 
 Don't vacuum chunks of drywall.
 
@@ -129,7 +129,7 @@ The less material entering the vacuum, the better.
 
 ---
 
-#### Step 3 — Let the Dust Settle
+#### Step 3: Let the Dust Settle
 
 Immediately vacuuming while dust is still airborne often makes cleanup harder.
 
@@ -139,7 +139,7 @@ Then begin cleaning.
 
 ---
 
-#### Step 4 — Work From Top to Bottom
+#### Step 4: Work From Top to Bottom
 
 Professionals generally clean in this order:
 
@@ -156,7 +156,7 @@ Otherwise you'll clean the floor...
 
 ---
 
-#### Step 5 — Vacuum With the Correct Setup
+#### Step 5: Vacuum With the Correct Setup
 
 The ideal setup includes:
 
@@ -383,7 +383,7 @@ Even with the right equipment, drywall dust can expose weaknesses in your vacuum
 4. Inspect the lid gasket for a proper seal.
 5. Verify all hose connections are fully seated.
 
-**Most "loss of suction" complaints are actually airflow problems—not motor problems.**
+**Most "loss of suction" complaints are actually airflow problems, not motor problems.**
 
 ---
 
@@ -428,7 +428,7 @@ As the filter loads with drywall dust:
 - Motor temperature rises
 - Electrical components experience more stress
 
-Heat is often a symptom—not the root problem.
+Heat is often a symptom, not the root problem.
 
 Restoring airflow usually restores proper cooling.
 
@@ -484,7 +484,7 @@ Ideal for:
 
 Recommended Setup
 
-- 5–9 gallon shop vacuum
+- 5-9 gallon shop vacuum
 - Fine dust collection bag
 - Clean cartridge filter
 - Soft brush attachment
@@ -501,7 +501,7 @@ Ideal for:
 
 Recommended Setup
 
-- 12–16 gallon shop vacuum
+- 12-16 gallon shop vacuum
 - Fine dust collection bag
 - HEPA filter (when appropriate)
 - Long hose with floor attachment
@@ -525,7 +525,7 @@ Recommended Setup
 - Multiple replacement bags on-site
 - Daily filter inspection schedule
 
-Large projects are won through consistency—not just equipment size.
+Large projects are won through consistency, not just equipment size.
 
 ---
 
@@ -593,7 +593,7 @@ It's about maintaining airflow.
 
 A vacuum that keeps consistent airflow throughout the job will almost always outperform one that starts strong but quickly loses suction because the filter becomes overloaded.
 
-That's why professional contractors focus on the entire dust collection system—not just horsepower.
+That's why professional contractors focus on the entire dust collection system, not just horsepower.
 
 By reducing how much fine dust reaches the primary filter, monitoring airflow, and following a consistent maintenance routine, you can complete jobs faster, reduce equipment wear, and spend less time fighting clogged filters.
 
@@ -819,7 +819,7 @@ If you remember only five things from this guide, make them these:
 
 4. Consistent maintenance prevents most performance problems.
 
-5. The fastest drywall cleanup comes from keeping the entire vacuum system working efficiently—not just buying a bigger vacuum.
+5. The fastest drywall cleanup comes from keeping the entire vacuum system working efficiently, not just buying a bigger vacuum.
 
 ---
 
@@ -841,7 +841,7 @@ Using the right collection bag, maintaining the filter, and following the manufa
 
 ### Can I Vacuum Drywall Dust Without a Bag?
 
-Yes—but it's usually not the most efficient approach.
+Yes, but it's usually not the most efficient approach.
 
 Without a collection bag, the primary filter must capture nearly all of the fine drywall dust. That often leads to:
 
@@ -1039,7 +1039,7 @@ A damp microfiber cloth is often the final step that gives the room a truly clea
 
 ## Final Thoughts
 
-Drywall dust is one of the most demanding materials a vacuum will ever encounter—not because there's a lot of it, but because the particles are incredibly fine.
+Drywall dust is one of the most demanding materials a vacuum will ever encounter, not because there's a lot of it, but because the particles are incredibly fine.
 
 The key to successful cleanup isn't simply buying a bigger vacuum. It's understanding how airflow, filtration, and dust collection work together.
 

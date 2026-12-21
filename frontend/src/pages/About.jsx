@@ -7,7 +7,7 @@ import { IMAGES } from "@/lib/images";
 import { ORDER_URL } from "@/lib/constants";
 import { appendAttribution } from "@/lib/attribution";
 
-/* /about — Founder bio + E-E-A-T trust page. Includes Person and Organization
+/* /about: Founder bio + E-E-A-T trust page. Includes Person and Organization
    schema markup so Google's Knowledge Graph can attribute the brand to a
    named human inventor. */
 
@@ -23,7 +23,7 @@ export default function About() {
         "@type": "Person",
         "@id": "https://mukbuddy.com/about#founder",
         name: "Jason Brouk",
-        jobTitle: "Founder, Floor Lord Industries — Inventor of Muk Buddy",
+        jobTitle: "Founder of Floor Lord Industries, Inventor of Muk Buddy",
         url: "https://mukbuddy.com/about",
         sameAs: ["https://thefloorlord.com/"],
         worksFor: { "@id": "https://mukbuddy.com/#organization" },
@@ -42,7 +42,7 @@ export default function About() {
         "@type": "AboutPage",
         "@id": "https://mukbuddy.com/about#aboutpage",
         url: "https://mukbuddy.com/about",
-        name: "About Muk Buddy — Inventor & Company",
+        name: "About Muk Buddy: Inventor & Company",
         mainEntity: { "@id": "https://mukbuddy.com/about#founder" },
       },
     ],
@@ -51,7 +51,7 @@ export default function About() {
   return (
     <main data-testid="about-page" className="bg-cream text-ink overflow-x-hidden">
       <PageHead
-        title="About Muk Buddy — Built by a Contractor for Contractors"
+        title="About Muk Buddy: Built by a Contractor for Contractors"
         description="The story behind the patent-pending Muk Buddy 2-chamber reusable shop vac bag. Built by Jason Brouk of Floor Lord Industries after 28+ years on jobsites. Made in the USA."
         canonical="https://mukbuddy.com/about"
         ogImage="https://mukbuddy.com/og-image-home.png"
@@ -80,7 +80,7 @@ export default function About() {
           <p className="mt-6 text-lg text-ink/80 leading-relaxed">
             Muk Buddy didn&rsquo;t come out of a product-design committee. It came
             out of a tired contractor staring at a $10 disposable shop vac bag
-            that just ripped &mdash; for the third time that week &mdash;
+            that just ripped, for the third time that week,
             mid-drywall job, with a customer in the next room.
           </p>
         </header>
@@ -90,7 +90,7 @@ export default function About() {
           className="space-y-6 text-base sm:text-lg text-ink/85 leading-relaxed"
         >
           <h2 className="font-bowlby text-2xl sm:text-3xl text-ink mt-10 mb-2">
-            The founder &mdash; Jason Brouk
+            The founder: Jason Brouk
           </h2>
 
           <p>
@@ -105,8 +105,8 @@ export default function About() {
             </a>{" "}
             and the inventor of the Muk Buddy reusable 2-chamber wet/dry vac
             filter system. He&rsquo;s spent the last{" "}
-            <strong>28 years</strong> running floors &mdash; commercial,
-            residential, restoration, post-construction &mdash; and watching
+            <strong>28 years</strong> running floors (commercial,
+            residential, restoration, post-construction) and watching
             every working crew bleed the same money on the same disposable bags
             that fail the same way.
           </p>
@@ -114,7 +114,7 @@ export default function About() {
           <p>
             Disposable shop vac bags are designed to be thrown out. They tear,
             they clog, they choke the filter when they fail, and they cost real
-            money &mdash; <strong>roughly $200/month per crew</strong>, every
+            money: <strong>roughly $200/month per crew</strong>, every
             month, forever. A 5-crew operation burns ~$12,000/year on
             disposables alone, not counting motor wear and the time a crew
             stands around changing them mid-job.
@@ -122,8 +122,8 @@ export default function About() {
 
           <p>
             After enough years of that, Jason built the thing he wished existed:
-            a single reusable filter assembly with two chambers &mdash; one for
-            heavy debris, one for fine dust &mdash; that{" "}
+            a single reusable filter assembly with two chambers (one for
+            heavy debris, one for fine dust) that{" "}
             <strong>separates the load from the airflow path</strong> so the
             filter stays clean, suction stays strong, and the motor doesn&rsquo;t
             cook trying to pull through a clogged bag.
@@ -133,8 +133,8 @@ export default function About() {
             Floor Lord Industries has a{" "}
             <strong>patent pending</strong> on the 2-chamber design in the
             United States. The Muk Buddy assembly is{" "}
-            <strong>designed and manufactured in the USA</strong>
-            {" "}&mdash; not outsourced overseas like the disposable bags it
+            <strong>designed and manufactured in the USA</strong>,
+            {" "}not outsourced overseas like the disposable bags it
             replaces.
           </p>
 
@@ -166,9 +166,9 @@ export default function About() {
           </h2>
 
           <p>
-            If you run a 16&ndash;20 gallon wet/dry shop vac for a living
-            &mdash; drywall, concrete, demolition, restoration, auto detail,
-            janitorial &mdash; this was built for you. If you push a vac around
+            If you run a 16-20 gallon wet/dry shop vac for a living
+            (drywall, concrete, demolition, restoration, auto detail,
+            janitorial), this was built for you. If you push a vac around
             your garage on weekends, it&rsquo;ll work for you too. We just
             didn&rsquo;t build it with you in mind.
           </p>

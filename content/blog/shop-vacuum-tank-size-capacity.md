@@ -1,11 +1,11 @@
 ---
 title: "Shop Vacuum Tank Size vs. Usable Capacity"
 slug: "shop-vacuum-tank-size-capacity"
-excerpt: "Learn why a shop vacuum’s advertised tank size is different from its usable debris, bag, and liquid capacity—and how to choose the right size for your workload."
+excerpt: "Learn why a shop vacuum’s advertised tank size is different from its usable debris, bag, and liquid capacity, and how to choose the right size for your workload."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum Tank Size vs. Usable Capacity — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum Tank Size vs. Usable Capacity: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-23"
 video: "acN10pZc_jQ"
@@ -54,7 +54,7 @@ Usable capacity is the amount of material that can be collected before one of th
 - The vacuum becomes too heavy
 - Safe disposal becomes difficult
 
-Choose capacity based on the actual debris and workflow—not only the gallon label.
+Choose capacity based on the actual debris and workflow, not only the gallon label.
 
 ---
 
@@ -337,7 +337,7 @@ But it may require:
 
 ---
 
-## The Capacity–Mobility Balance™
+## The Capacity-Mobility Balance™
 
 ```text
 More Capacity

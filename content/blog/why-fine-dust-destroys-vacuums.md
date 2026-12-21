@@ -3,9 +3,9 @@ title: "Why Fine Dust Destroys Vacuums"
 slug: "why-fine-dust-destroys-vacuums"
 excerpt: "Learn why fine dust damages shop vacuums, clogs filters, overheats motors, and shortens vacuum life. Discover the science behind airflow, filtration, and fine particle management."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Fine Dust Destroys Vacuums — Muk Buddy shop vac guide"
+hero_alt: "Why Fine Dust Destroys Vacuums: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-11"
 video: "IcTpCgGGlf0"
@@ -40,7 +40,7 @@ Understanding why fine dust is so destructive will completely change how you thi
 
 Fine dust damages vacuums because microscopic particles stay suspended in the airflow much longer than larger debris. As those particles travel through the vacuum, they become embedded in filters, restrict airflow, increase motor temperatures, and accelerate wear on critical components.
 
-Protecting your vacuum isn't about handling larger debris—it's about controlling the smallest particles.
+Protecting your vacuum isn't about handling larger debris: it's about controlling the smallest particles.
 
 ---
 
@@ -447,7 +447,7 @@ And slowly creates a chain reaction that affects every major component inside th
 
 The contractors who get the longest life from their vacuums don't simply buy better equipment.
 
-They understand how fine dust behaves—and they manage it before it becomes a problem.
+They understand how fine dust behaves, and they manage it before it becomes a problem.
 
 ---
 

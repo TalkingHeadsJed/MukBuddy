@@ -3,9 +3,9 @@ title: "How Long Do Reusable Shop Vacuum Bags Last?"
 slug: "reusable-vacuum-bag-lifespan"
 excerpt: "Learn how long reusable vacuum bags last, what shortens their service life, how to measure cost per use, and when fabric, seams, collars, or closures require replacement."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How Long Do Reusable Shop Vacuum Bags Last? — Muk Buddy shop vac guide"
+hero_alt: "How Long Do Reusable Shop Vacuum Bags Last? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-23"
 video: "VOeAaRlTFt0"
@@ -25,7 +25,7 @@ Another may fail quickly after collecting:
 - Abrasive debris
 - Incompatible chemicals
 
-Service life depends on how the bag is used—not merely how old it is.
+Service life depends on how the bag is used, not merely how old it is.
 
 The correct question is not:
 
@@ -229,7 +229,7 @@ Repeated minor stress can gradually cause failure.
 | Wet organic material | Application dependent |
 | Daily commercial use | High cycle count |
 
-This table describes relative wear—not a guaranteed lifespan.
+This table describes relative wear, not a guaranteed lifespan.
 
 ---
 

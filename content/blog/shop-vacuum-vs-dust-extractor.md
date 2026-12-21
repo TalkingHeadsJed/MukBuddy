@@ -5,9 +5,9 @@ excerpt: "Compare shop vacuums and dust extractors by airflow, filtration, filte
 seo_title: "Dust Extractor vs Shop Vac: Airflow, Filters and Cost"
 meta_description: "Dust extractor vs shop vac: a shop vac is a versatile cleanup machine; a dust extractor captures fine dust at the tool. Compare airflow, filters, cost."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum vs. Dust Extractor — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum vs. Dust Extractor: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-14"
 video: "bxFwoDfXyA0"
@@ -36,7 +36,7 @@ The difference is not simply branding.
 
 A traditional shop vacuum is generally designed as a versatile cleanup machine.
 
-A dust extractor is generally designed as part of a controlled dust-capture system—often while dust is being created.
+A dust extractor is generally designed as part of a controlled dust-capture system, often while dust is being created.
 
 That distinction affects:
 
@@ -1234,7 +1234,7 @@ The correct choice depends on:
 - Wet and dry use
 - Filter-protection needs
 
-The collection system should be evaluated as part of the complete vacuum—not as an isolated accessory.
+The collection system should be evaluated as part of the complete vacuum, not as an isolated accessory.
 
 ---
 

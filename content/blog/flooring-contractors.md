@@ -3,9 +3,9 @@ title: "Best Shop Vacuum for Flooring Contractors"
 slug: "flooring-contractors"
 excerpt: "Learn how flooring contractors should choose a vacuum for sanding dust, subfloor preparation, demolition debris, adhesives, and final cleanup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Best Shop Vacuum for Flooring Contractors — Muk Buddy shop vac guide"
+hero_alt: "Best Shop Vacuum for Flooring Contractors: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "contractor", "industry"]
 publish_date: "2026-08-15"
 video: "ir-pfr1vsnY"
@@ -318,6 +318,8 @@ Construction debris embedded in casters can mark surfaces.
 ### Failing to Separate Wet and Dry Work
 
 Moisture can damage dry collection components.
+
+Read how Muk Buddy was [built by a contractor for contractors](/about/).
 
 ---
 

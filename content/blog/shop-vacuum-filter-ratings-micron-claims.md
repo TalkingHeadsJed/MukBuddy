@@ -1,11 +1,12 @@
 ---
 title: "Shop Vacuum Filter Ratings and Micron Claims Explained"
+seo_title: "Shop Vacuum Filter Ratings and Micron Claims Explained"
 slug: "shop-vacuum-filter-ratings-micron-claims"
 excerpt: "Learn what micron ratings, filtration efficiency, HEPA labels, particle size, airflow resistance, and whole-system sealing mean when choosing a shop vacuum filter."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum Filter Ratings and Micron Claims Explained — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum Filter Ratings and Micron Claims Explained: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-25"
 video: "shqEzGfBoYk"
@@ -77,7 +78,7 @@ Particle-size ranges vary by material and process.
 
 ---
 
-## The Size–Efficiency Distinction™
+## The Size-Efficiency Distinction™
 
 Two filters may both mention one micron.
 

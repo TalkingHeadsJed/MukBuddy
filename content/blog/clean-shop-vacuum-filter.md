@@ -3,9 +3,9 @@ title: "How to Clean a Shop Vacuum Filter"
 slug: "clean-shop-vacuum-filter"
 excerpt: "Learn how to properly clean a shop vacuum filter without damaging it. Discover what works, what doesn't, and how to restore airflow while extending filter life."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Clean a Shop Vacuum Filter — Muk Buddy shop vac guide"
+hero_alt: "How to Clean a Shop Vacuum Filter: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-19"
 video: "WMHK8x2SJkg"
@@ -14,7 +14,7 @@ published: true
 
 A dirty shop vac filter doesn't always need to be replaced.
 
-In fact, many filters can provide months—or even years—of reliable service when they're cleaned correctly.
+In fact, many filters can provide months, or even years, of reliable service when they're cleaned correctly.
 
 The problem is...
 
@@ -131,7 +131,7 @@ It doesn't reset time.
 
 ---
 
-## Step 1 — Turn Off and Unplug the Vacuum
+## Step 1: Turn Off and Unplug the Vacuum
 
 Always disconnect power before removing the filter.
 
@@ -141,7 +141,7 @@ Never attempt to remove a filter while the motor is running.
 
 ---
 
-## Step 2 — Remove the Filter Carefully
+## Step 2: Remove the Filter Carefully
 
 Take your time.
 
@@ -158,7 +158,7 @@ Many "filter problems" actually begin with damaged seals rather than dirty media
 
 ---
 
-## Step 3 — Inspect Before Cleaning
+## Step 3: Inspect Before Cleaning
 
 Before cleaning, ask:
 
@@ -176,7 +176,7 @@ Cleaning won't repair structural damage.
 
 ---
 
-## Step 4 — Remove Loose Dust Gently
+## Step 4: Remove Loose Dust Gently
 
 For dry filters:
 
@@ -194,7 +194,7 @@ Repeated impacts can weaken filter media.
 
 ---
 
-## Step 5 — Use Low-Pressure Air (If Recommended)
+## Step 5: Use Low-Pressure Air (If Recommended)
 
 Some manufacturers allow compressed air.
 
@@ -210,7 +210,7 @@ Those tiny tears reduce filtration even though you may not see them.
 
 ---
 
-## Step 6 — Wash Only Washable Filters
+## Step 6: Wash Only Washable Filters
 
 Some filters are specifically designed for washing.
 
@@ -228,7 +228,7 @@ When in doubt, follow the manufacturer's instructions.
 
 ---
 
-## Step 7 — Reinstall Correctly
+## Step 7: Reinstall Correctly
 
 A perfectly clean filter installed incorrectly performs poorly.
 
@@ -239,7 +239,7 @@ Check:
 - Locking mechanism
 - Air-tight fit
 
-Even small gaps allow air—and dust—to bypass the filter.
+Even small gaps allow air, and dust, to bypass the filter.
 
 ---
 
@@ -399,7 +399,7 @@ Small maintenance is easier than major restoration.
 
 ### 3. Handle filters carefully.
 
-The filter media is stronger than it looks—but not indestructible.
+The filter media is stronger than it looks, but not indestructible.
 
 ---
 
@@ -419,7 +419,7 @@ Reducing dust reaching the filter extends its life far more than aggressive clea
 
 #### Myth: A clean-looking filter is a healthy filter.
 
-**Reality:** Airflow—not appearance—determines filter performance.
+**Reality:** Airflow, not appearance, determines filter performance.
 
 ---
 
@@ -451,7 +451,7 @@ Whenever airflow begins to noticeably decline. Heavy drywall or concrete work ma
 
 #### Can I use an air compressor to clean my filter?
 
-If the manufacturer approves it, yes—but use moderate pressure and keep the nozzle at a safe distance to avoid damaging the filter media.
+If the manufacturer approves it, yes, but use moderate pressure and keep the nozzle at a safe distance to avoid damaging the filter media.
 
 ---
 
@@ -486,7 +486,7 @@ Remember:
 - Inspect before cleaning.
 - Follow the manufacturer's recommendations.
 - Avoid damaging the filter media.
-- Judge the filter by performance—not appearance.
+- Judge the filter by performance, not appearance.
 
 A properly maintained filter lasts longer, protects your motor, and keeps your vacuum performing the way it was designed to.
 

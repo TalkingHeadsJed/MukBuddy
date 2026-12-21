@@ -27,7 +27,7 @@ export default function CountUp({
     const start = () => {
       if (fired.current) return;
       fired.current = true;
-      // Reset to 0 only when we're about to animate — this way the
+      // Reset to 0 only when we're about to animate: this way the
       // prerendered HTML keeps the final target value visible if the
       // animation never fires (e.g., puppeteer SSR window).
       setN(0);

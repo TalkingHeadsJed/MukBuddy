@@ -17,13 +17,13 @@ import PageHead from "@/components/PageHead";
  * This is THE page where ad platforms (Google Ads, Meta, LinkedIn, Reddit, TikTok)
  * fire conversion events. Pixels can be added in two ways:
  *
- *   A) In `public/index.html` — best for site-wide pixels (Meta base pixel, GA4).
- *   B) Inside this component, in the `fireConversionPixels()` block below —
+ *   A) In `public/index.html`: best for site-wide pixels (Meta base pixel, GA4).
+ *   B) Inside this component, in the `fireConversionPixels()` block below
  *      best for conversion EVENTS that should ONLY fire on this page.
  *
  * Always keep:
- *   • <meta name="robots" content="noindex"> at the top — done in useEffect
- *   • The URL stable as "/thank-you" — ad platforms key on this exact path
+ *   • <meta name="robots" content="noindex"> at the top: done in useEffect
+ *   • The URL stable as "/thank-you": ad platforms key on this exact path
  */
 export default function ThankYou() {
   const navigate = useNavigate();
@@ -33,7 +33,7 @@ export default function ThankYou() {
   useEffect(() => {
     // Helmet (via <PageHead/>) handles title + noindex meta for both
     // prerendered HTML and SPA navigation, so no manual DOM edits needed
-    // here — just fire the conversion pixels.
+    // here, just fire the conversion pixels.
     fireConversionPixels({ leadId });
   }, [leadId]);
 
@@ -43,8 +43,8 @@ export default function ThankYou() {
       className="relative min-h-screen bg-cream text-ink overflow-hidden"
     >
       <PageHead
-        title="Thank You — Muk Buddy"
-        description="Thanks — we got your message. We'll be in touch with crew pricing shortly."
+        title="Thank You | Muk Buddy"
+        description="Thanks, we got your message. We'll be in touch with crew pricing shortly."
         canonical="https://mukbuddy.com/thank-you"
         robots="noindex, nofollow"
       />
@@ -83,7 +83,7 @@ export default function ThankYou() {
           data-testid="thank-you-sub"
           className="mt-6 font-paytone text-2xl sm:text-3xl text-ink/80 leading-tight max-w-2xl"
         >
-          A real human reads every message —{" "}
+          A real human reads every message,{" "}
           <span className="hl-yellow">usually back within 24 hours.</span>
         </p>
 
@@ -148,7 +148,7 @@ export default function ThankYou() {
 }
 
 /* ──────────────────────────────────────────────────────────────────
- * 🎯 CONVERSION PIXELS — drop your snippets here.
+ * 🎯 CONVERSION PIXELS: drop your snippets here.
  *
  * This runs EXACTLY once when the /thank-you page loads after a
  * successful lead submission. Safe to use window.fbq, gtag, etc.
@@ -170,7 +170,7 @@ export default function ThankYou() {
  *     window.fbq('track', 'Lead', { content_name: 'Lead Form' });
  *   }
  *
- *   // LinkedIn Insight Tag — single-conversion track
+ *   // LinkedIn Insight Tag: single-conversion track
  *   if (window.lintrk) {
  *     window.lintrk('track', { conversion_id: 1234567 });
  *   }
@@ -186,12 +186,12 @@ export default function ThankYou() {
  *
  * ─────────────────────────────────────────────────────────────── */
 function fireConversionPixels(/* { leadId } */) {
-  // Meta Pixel — fire PageView for the SPA route nav into /thank-you.
+  // Meta Pixel: fire PageView for the SPA route nav into /thank-you.
   // (Base pixel + initial PageView load from public/index.html on first
   // page load; this catches client-side navigations after form submit.)
   // The `Lead` conversion event is fired at the moment of submit in
   // LeadForm.jsx and AdsLanding.jsx, so we deliberately do NOT fire it
-  // again here — avoids double-counting in Meta Ads Manager.
+  // again here: avoids double-counting in Meta Ads Manager.
   if (typeof window !== "undefined" && window.fbq) {
     window.fbq("track", "PageView");
   }

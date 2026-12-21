@@ -3,9 +3,9 @@ title: "What Size Shop Vacuum Do I Need?"
 slug: "what-size-shop-vacuum"
 excerpt: "Learn what size shop vacuum you need based on tank capacity, CFM, water lift, hose diameter, debris type, tool use, and jobsite workload."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "What Size Shop Vacuum Do I Need? — Muk Buddy shop vac guide"
+hero_alt: "What Size Shop Vacuum Do I Need? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-11"
 video: "JqvXL9HrqvE"
@@ -49,7 +49,7 @@ A sixteen-gallon vacuum may hold more debris, but that does not automatically me
 
 At the same time, a compact vacuum may have excellent suction but require constant emptying during heavy cleanup.
 
-Choosing the right size means matching the entire vacuum system to the work—not simply selecting the largest container you can afford.
+Choosing the right size means matching the entire vacuum system to the work, not simply selecting the largest container you can afford.
 
 ---
 
@@ -667,7 +667,7 @@ Limitations:
 - May not connect directly to small tools
 - May provide less concentrated velocity at tiny openings
 
-Choose the hose based on the debris—not merely the tank.
+Choose the hose based on the debris, not merely the tank.
 
 ---
 
@@ -720,7 +720,7 @@ Large saws, grinders, and production equipment may require substantially more ai
 
 ## The Tool Extraction Rule™
 
-The vacuum must be sized to the dust source—not the size of the tool.
+The vacuum must be sized to the dust source, not the size of the tool.
 
 A physically small grinder can generate a large volume of dangerous fine dust.
 
@@ -1498,7 +1498,7 @@ Filtration determines what particles it can capture.
 
 Portability determines whether the vacuum can reach the work efficiently.
 
-The correct size is the machine that provides enough capacity without creating unnecessary labor—and enough performance without sacrificing filtration or mobility.
+The correct size is the machine that provides enough capacity without creating unnecessary labor, and enough performance without sacrificing filtration or mobility.
 
 **Do not buy the biggest vacuum.**
 

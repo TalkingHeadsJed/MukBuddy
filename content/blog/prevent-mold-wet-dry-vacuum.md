@@ -3,9 +3,9 @@ title: "How to Prevent Mold and Bacteria in a Wet/Dry Vacuum"
 slug: "prevent-mold-wet-dry-vacuum"
 excerpt: "Learn how to prevent mold, bacteria, odors, and contamination inside a wet/dry vacuum by cleaning the tank, hose, filter, float, and collection system correctly."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Prevent Mold and Bacteria in a Wet/Dry Vacuum — Muk Buddy shop vac guide"
+hero_alt: "How to Prevent Mold and Bacteria in a Wet/Dry Vacuum: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["wet-dry-vac", "shop-vac", "water-pickup"]
 publish_date: "2026-08-21"
 video: "lymClljTmaM"
@@ -309,7 +309,7 @@ Drying should include:
 
 Drying time depends on temperature, humidity, airflow, and component design.
 
-The correct standard is complete dryness—not a fixed number of hours.
+The correct standard is complete dryness, not a fixed number of hours.
 
 ---
 
@@ -533,7 +533,7 @@ Clean the full airflow path.
 
 Dry the tank, hose, filter, float, and attachments completely.
 
-**A wet/dry vacuum should collect water during the job—not store water between jobs.**
+**A wet/dry vacuum should collect water during the job, not store water between jobs.**
 
 ---
 

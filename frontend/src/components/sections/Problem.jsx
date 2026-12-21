@@ -30,7 +30,7 @@ export default function Problem() {
           <span className="text-muk">burns up motors!</span>
         </h2>
         <p className="mt-5 font-paytone text-xl sm:text-2xl text-ink/80 max-w-3xl leading-tight">
-          Running bagless feels free —{" "}
+          Running bagless feels free,{" "}
           <span className="hl-yellow">
             until your filter clogs and your vac eats itself.
           </span>
@@ -38,7 +38,7 @@ export default function Problem() {
 
         {/* The comparison */}
         <div className="mt-12 grid lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
-          {/* LEFT — Bagless = disaster */}
+          {/* LEFT: Bagless = disaster */}
           <div
             data-testid="bagless-card"
             className="relative bg-ink text-cream border-4 border-ink shadow-brutal overflow-hidden -rotate-1 hover:-rotate-0 transition-transform"
@@ -53,7 +53,7 @@ export default function Problem() {
             <div className="relative h-72 sm:h-96 overflow-hidden bg-cream">
               <img
                 src={IMAGES.problemBagless}
-                alt="Real contractor in Carhartt holding a dust-caked, clogged shop-vac filter — what running bagless does to your wet/dry vac filter"
+                alt="Real contractor in Carhartt holding a dust-caked, clogged shop-vac filter: what running bagless does to your wet/dry vac filter"
                 className="absolute inset-0 w-full h-full object-cover grayscale contrast-125"
                 loading="lazy"
               />
@@ -85,7 +85,7 @@ export default function Problem() {
               <ul className="space-y-2 pt-2 text-cream/90">
                 {[
                   "Drywall dust hammers the pleated filter",
-                  "Filter clogs in 1–2 jobs",
+                  "Filter clogs in 1-2 jobs",
                   "Dust blasts back into your face",
                   "Suction crashes mid-cut",
                   "Motor overheats → burnout",
@@ -102,7 +102,7 @@ export default function Problem() {
             </div>
           </div>
 
-          {/* RIGHT — Muk Buddy = filter shield */}
+          {/* RIGHT: Muk Buddy = filter shield */}
           <div
             data-testid="muk-card"
             className="relative bg-cream text-ink border-4 border-ink shadow-brutal-slime overflow-hidden rotate-1 hover:rotate-0 transition-transform"
@@ -117,7 +117,7 @@ export default function Problem() {
             <div className="relative h-72 sm:h-96 overflow-hidden bg-cream-100">
               <img
                 src={IMAGES.productShot}
-                alt="Muk Buddy reusable 2-chamber wet/dry vac bag — catches dust before it ever reaches your filter, protecting your shop-vac motor"
+                alt="Muk Buddy reusable 2-chamber wet/dry vac bag: catches dust before it ever reaches your filter, protecting your shop-vac motor"
                 className="absolute inset-0 w-full h-full object-contain p-6"
                 loading="lazy"
               />
@@ -139,7 +139,7 @@ export default function Problem() {
                 {[
                   "Catches muck BEFORE the filter",
                   "Filter lasts years, not jobs",
-                  "Motor breathes easy — no overheating",
+                  "Motor breathes easy, no overheating",
                   "Dump, rinse, reuse",
                   "$0 recurring filters · $0 new motors",
                 ].map((t) => (
@@ -182,7 +182,7 @@ export default function Problem() {
   );
 }
 
-// Preserved export — used by many other sections for the section overline.
+// Preserved export: used by many other sections for the section overline.
 export function Overline({ children }) {
   return (
     <div className="flex items-center gap-3">

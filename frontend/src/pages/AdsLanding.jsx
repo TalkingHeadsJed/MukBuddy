@@ -24,18 +24,18 @@ import PageHead from "@/components/PageHead";
 import { IMAGES } from "@/lib/images";
 
 /* ──────────────────────────────────────────────────────────────────────────
-   Muk Buddy — Meta Ads Landing Page (v2 — aggressive DR / assumptive close)
+   Muk Buddy, Meta Ads Landing Page (v2, aggressive DR / assumptive close)
    Route: /ads
    Style: Trade-pro (navy/steel + safety red, no mascot)
    DR principles used:
-     • Assumptive close (qualifier widget — "how many?" not "if any?")
+     • Assumptive close (qualifier widget: "how many?" not "if any?")
      • Anchoring (annual disposable cost vs Muk Buddy total)
      • Loss aversion ("you're burning $X/yr")
      • Social proof (testimonials, crew counts, star ratings)
      • Authority (patent-pending, real numbers)
      • Trust strip (Patent Pending, Secure checkout)
      • Commitment/consistency (multi-step qualifier → form)
-     • Scarcity-light (without fake claims — "crew pricing available")
+     • Scarcity-light (without fake claims: "crew pricing available")
    ────────────────────────────────────────────────────────────────────────── */
 
 // Annual disposable bag spend per machine (field data, conservative).
@@ -43,18 +43,18 @@ const SPEND_PER_MACHINE_PER_YEAR = 1000;
 
 const QUANTITY_OPTIONS = [
   { id: 1, label: "1 vac", helper: "Solo or owner-op", machines: 1 },
-  { id: 3, label: "2–4 vacs", helper: "Small crew", machines: 3 },
-  { id: 7, label: "5–10 vacs", helper: "Multi-crew", machines: 7 },
+  { id: 3, label: "2-4 vacs", helper: "Small crew", machines: 3 },
+  { id: 7, label: "5-10 vacs", helper: "Multi-crew", machines: 7 },
   { id: 12, label: "10+ vacs", helper: "Fleet / GC", machines: 12 },
 ];
 
 export default function AdsLanding() {
   // <head> tags (title, description, canonical, robots) are managed by
-  // PageHead.jsx (react-helmet-async) further down in the JSX — see the
+  // PageHead.jsx (react-helmet-async) further down in the JSX: see the
   // <PageHead/> element inside the return block. The prerender (scripts/
   // prerender.js) bakes them into the static HTML for crawlers.
 
-  // Meta Pixel — base script lives in index.html (site-wide).
+  // Meta Pixel: base script lives in index.html (site-wide).
   // Here we just fire PageView on SPA route mount so client-side
   // navigations into /ads also register as a view in Meta.
   useEffect(() => {
@@ -63,7 +63,7 @@ export default function AdsLanding() {
     // here would duplicate the event. Removed per SEO audit.
   }, []);
 
-  // Lifted state — qualifier selection drives savings calc, CTAs, and form
+  // Lifted state: qualifier selection drives savings calc, CTAs, and form
   const [vacQuantity, setVacQuantity] = useState(null);
 
   // Capture ad-attribution params on landing so they flow through to the
@@ -71,10 +71,10 @@ export default function AdsLanding() {
   //
   // Strategy:
   //   1. If the current URL has any of the tracked params, capture them and
-  //      persist to sessionStorage — the source of truth for this session.
+  //      persist to sessionStorage: the source of truth for this session.
   //   2. Otherwise, read whatever was previously stashed (covers the case
   //      where a visitor lands on /ads?utm_source=facebook, navigates to a
-  //      blog post, then returns to /ads with a clean URL — attribution
+  //      blog post, then returns to /ads with a clean URL: attribution
   //      still flows on the eventual checkout click).
   //
   // Lazy init = run once per page mount.
@@ -103,7 +103,7 @@ export default function AdsLanding() {
       const suffix = fromUrl.join("&");
       try {
         window.sessionStorage.setItem("mukbuddy_utm", suffix);
-      } catch (_) { /* private mode / storage disabled — non-fatal */ }
+      } catch (_) { /* private mode / storage disabled: non-fatal */ }
       return suffix;
     }
     // No params on current URL → fall back to anything we stashed earlier.
@@ -259,10 +259,10 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
           className="relative overflow-hidden order-2 lg:order-1 min-h-[540px] lg:min-h-0 flex flex-col"
           data-testid="ads-hero-disposable"
         >
-          {/* Full-bleed pile of bags — fully visible, no scrim across the photo */}
+          {/* Full-bleed pile of bags: fully visible, no scrim across the photo */}
           <img
             src={IMAGES.bagPileMountain}
-            alt="A mountain of disposable shop vac bags — the bag tax contractors pay every week."
+            alt="A mountain of disposable shop vac bags: the bag tax contractors pay every week."
             className="absolute inset-0 w-full h-full object-cover"
             loading="eager"
             fetchPriority="high"
@@ -281,7 +281,7 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
             </div>
           </div>
 
-          {/* HEADLINE — direct on photo, strong text shadow for legibility */}
+          {/* HEADLINE: direct on photo, strong text shadow for legibility */}
           <div className="relative z-10 h-full flex flex-col justify-end p-6 sm:p-10 lg:p-14 pb-10 sm:pb-14 lg:pb-16">
             <h1
               className="font-bold leading-[0.85] tracking-tight"
@@ -349,7 +349,7 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
             <div className="flex items-center justify-center sm:justify-end">
           <img
             src={IMAGES.productStraight}
-            alt="Muk Buddy — the patent-pending reusable wet/dry vacuum bag"
+            alt="Muk Buddy: the patent-pending reusable wet/dry vacuum bag"
             className="w-[60%] sm:w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[400px] h-auto object-contain drop-shadow-[0_30px_45px_rgba(15,23,42,0.35)]"
             loading="eager"
             fetchPriority="high"
@@ -379,14 +379,14 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
               {/* Price + what-you-get block */}
               <div className="bg-slate-50 border-l-4 border-red-600 p-4 text-left max-w-md mx-auto sm:mx-0">
                 <p className="text-3xl sm:text-4xl font-bold text-slate-900 leading-none">
-                  $99 <span className="text-base sm:text-lg font-semibold text-slate-600">— one Muk Buddy bag</span>
+                  $99 <span className="text-base sm:text-lg font-semibold text-slate-600">for one Muk Buddy bag</span>
                 </p>
                 <p className="mt-2 text-sm text-slate-700 leading-snug">
                   Replaces hundreds of disposables · Fits most wet/dry vacs · Rinse it, reuse it for years
                 </p>
               </div>
 
-              {/* CTAs — Google Search Ads brief: Order PRIMARY (single-bag is the
+              {/* CTAs: Google Search Ads brief: Order PRIMARY (single-bag is the
                   dominant conversion), Crew Pricing SECONDARY (fleet quote form). */}
               <div className="flex flex-col gap-3 pt-1 items-stretch sm:items-start">
                 <a
@@ -396,14 +396,14 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
                   data-testid="ads-hero-order-btn"
                   className="group relative inline-flex items-center justify-center gap-3 bg-red-600 hover:bg-red-700 text-white font-black text-lg sm:text-xl px-8 sm:px-10 py-4 sm:py-5 transition-all uppercase tracking-wider shadow-2xl ring-4 ring-red-600/30 hover:ring-red-600/60 hover:scale-[1.02] w-full sm:w-auto"
                 >
-                  Order Muk Buddy &mdash; $99
+                  Order Muk Buddy: $99
                   <ArrowRight className="w-5 h-5 sm:w-6 sm:h-6 group-hover:translate-x-1 transition-transform" strokeWidth={2.75} />
                 </a>
                 {/* Trust line right under primary Order CTA */}
                 <p className="text-[11px] sm:text-xs text-slate-600 max-w-md leading-snug flex items-start gap-1.5">
                   <Lock className="w-3.5 h-3.5 mt-0.5 text-slate-500 flex-shrink-0" strokeWidth={2.5} />
                   <span>
-                    Secure checkout via <strong className="text-slate-900">The Floor Lord</strong>, our fulfillment partner — Visa · Mastercard · Amex · 256-bit SSL
+                    Secure checkout via <strong className="text-slate-900">The Floor Lord</strong>, our fulfillment partner: Visa · Mastercard · Amex · 256-bit SSL
                   </span>
                 </p>
 
@@ -427,10 +427,10 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
                 </div>
               </div>
 
-              {/* Engineering credibility — replaces prior risk-reversal copy */}
+              {/* Engineering credibility: replaces prior risk-reversal copy */}
               <p className="text-sm sm:text-base text-slate-800 leading-snug max-w-md mx-auto sm:mx-0">
                 <strong className="text-slate-900">2-chamber design. Patent Pending. Made in the USA.</strong>{" "}
-                Liquids and fines stay separated internally so the filter never clogs mid-job. Built for daily contractor use — not weekend DIY.
+                Liquids and fines stay separated internally so the filter never clogs mid-job. Built for daily contractor use, not weekend DIY.
               </p>
 
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-600 justify-center sm:justify-start">
@@ -446,7 +446,7 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
             </div>
           </div>
 
-          {/* "Replaces 100s of disposables" badge — bottom-left */}
+          {/* "Replaces 100s of disposables" badge: bottom-left */}
           <div className="absolute bottom-5 left-5 sm:bottom-6 sm:left-8 bg-red-600 text-white px-3.5 py-2.5 shadow-2xl z-10">
             <p className="text-[9px] uppercase tracking-[0.18em] text-red-100 font-bold">
               Replaces
@@ -475,7 +475,7 @@ function Hero({ scrollToSavings, scrollToForm, utmSuffix }) {
             Play Video
           </button>
 
-          {/* Arrow — only on lg+ */}
+          {/* Arrow, only on lg+ */}
           <div className="hidden lg:flex pointer-events-none">
             <div className="bg-red-600 text-white w-12 h-12 flex items-center justify-center shadow-2xl rounded-full border-[3px] border-white">
               <ArrowRight className="w-5 h-5" strokeWidth={3} />
@@ -527,7 +527,7 @@ function AirflowDemo() {
       data-testid="ads-airflow-demo"
       className="bg-slate-950 text-white py-16 sm:py-20 border-b border-slate-800 relative overflow-hidden"
     >
-      {/* Contractor vacuuming background video — muted, looped, decorative */}
+      {/* Contractor vacuuming background video: muted, looped, decorative */}
       <video
         autoPlay
         muted
@@ -540,7 +540,7 @@ function AirflowDemo() {
         <source src={IMAGES.contractorVacVideoWebm} type="video/webm" />
         <source src={IMAGES.contractorVacVideo} type="video/mp4" />
       </video>
-      {/* Dark gradient overlay — light enough to see contractor, dark enough to keep copy legible */}
+      {/* Dark gradient overlay: light enough to see contractor, dark enough to keep copy legible */}
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-br from-slate-950/85 via-slate-950/55 to-slate-950/80 pointer-events-none"
@@ -658,7 +658,7 @@ function Benefits({ utmSuffix }) {
       num: "03",
       title: "Increase Motor Life.",
       body:
-        "Clogged filters cook your motor. Muk Buddy keeps the airflow path clean — your motor stays cool and stays alive longer.",
+        "Clogged filters cook your motor. Muk Buddy keeps the airflow path clean: your motor stays cool and stays alive longer.",
       stat: "Cooler",
       statLabel: "running · longer life",
     },
@@ -772,13 +772,13 @@ function Benefits({ utmSuffix }) {
             data-testid="ads-benefits-order-btn"
             className="inline-flex items-center justify-center gap-3 bg-red-600 hover:bg-red-700 text-white font-bold text-xl sm:text-2xl px-10 py-6 transition-all uppercase tracking-wider shadow-2xl ring-4 ring-red-600/20 hover:ring-red-600/40 hover:scale-[1.02]"
           >
-            Order Muk Buddy &mdash; $99
+            Order Muk Buddy: $99
             <ArrowRight className="w-6 h-6 sm:w-7 sm:h-7" strokeWidth={2.5} />
           </a>
           <p className="text-xs sm:text-sm text-slate-600 mt-4 max-w-md mx-auto leading-snug flex items-start gap-1.5 justify-center">
             <Lock className="w-3.5 h-3.5 mt-0.5 text-slate-500 flex-shrink-0" strokeWidth={2.5} />
             <span>
-              Secure checkout via <strong className="text-slate-900">The Floor Lord</strong>, our fulfillment partner — Visa · Mastercard · Amex · 256-bit SSL
+              Secure checkout via <strong className="text-slate-900">The Floor Lord</strong>, our fulfillment partner: Visa · Mastercard · Amex · 256-bit SSL
             </span>
           </p>
         </div>
@@ -806,7 +806,7 @@ function SavingsCalc({ savingsRef, vacQuantity, setVacQuantity, utmSuffix }) {
       data-testid="ads-savings"
       className="relative overflow-hidden bg-slate-900 text-white py-20 sm:py-24"
     >
-      {/* Contractor vacuuming background video — muted, looped, decorative */}
+      {/* Contractor vacuuming background video: muted, looped, decorative */}
       <video
         autoPlay
         muted
@@ -819,7 +819,7 @@ function SavingsCalc({ savingsRef, vacQuantity, setVacQuantity, utmSuffix }) {
         <source src={IMAGES.contractorVacVideoWebm} type="video/webm" />
         <source src={IMAGES.contractorVacVideo} type="video/mp4" />
       </video>
-      {/* Dark gradient overlay — keep calc card + copy fully legible */}
+      {/* Dark gradient overlay: keep calc card + copy fully legible */}
       <div
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-br from-slate-900/85 via-slate-900/55 to-slate-900/85 pointer-events-none"
@@ -888,17 +888,17 @@ function SavingsCalc({ savingsRef, vacQuantity, setVacQuantity, utmSuffix }) {
 
             <div className="space-y-1">
               <Row
-                label="Disposable bags — 1 year"
+                label="Disposable bags: 1 year"
                 value={`$${annualBagSpend.toLocaleString()}`}
                 tone="bad"
               />
               <Row
-                label="Disposable bags — 5 years"
+                label="Disposable bags: 5 years"
                 value={`$${fiveYearSpend.toLocaleString()}`}
                 tone="bad"
               />
               <Row
-                label="Muk Buddy — total (5 years)"
+                label="Muk Buddy: total (5 years)"
                 value={`$${mukBuddy5Year.toLocaleString()}`}
                 tone="good"
               />
@@ -1112,7 +1112,7 @@ function GuaranteeBar() {
     {
       icon: Flag,
       title: "Made in the USA",
-      body: "Designed and manufactured stateside — not outsourced overseas.",
+      body: "Designed and manufactured stateside, not outsourced overseas.",
     },
     {
       icon: Award,
@@ -1122,7 +1122,7 @@ function GuaranteeBar() {
     {
       icon: HardHat,
       title: "Built for Daily Use",
-      body: "Drywall, concrete, wet pickup, back-to-back jobs — designed for working crews.",
+      body: "Drywall, concrete, wet pickup, back-to-back jobs: designed for working crews.",
     },
     {
       icon: Lock,
@@ -1178,7 +1178,7 @@ function LeadFormSection({ formRef, vacQuantity }) {
       return "Please enter a valid email.";
     const phone = form.phone.trim();
     if (phone && !/^[0-9+\-\s().]{7,20}$/.test(phone))
-      return "Please enter a valid phone number (digits only, 7\u201320 characters).";
+      return "Please enter a valid phone number (digits only, 7-20 characters).";
     return null;
   };
 
@@ -1199,7 +1199,7 @@ function LeadFormSection({ formRef, vacQuantity }) {
         .filter(Boolean)
         .join(" · ")
         .slice(0, 40);
-      const messageStr = `Meta ad LP lead — ${
+      const messageStr = `Meta ad LP lead: ${
         form.machine_count || "?"
       } machines, ${form.crew_count || "?"} crews. Wants crew pricing.`;
       const payload = {
@@ -1225,7 +1225,7 @@ function LeadFormSection({ formRef, vacQuantity }) {
           content_name: "Ads LP Lead Form",
           num_items: machines,
         });
-        // Google Ads — same dynamic value so Smart Bidding sees the same
+        // Google Ads: same dynamic value so Smart Bidding sees the same
         // high-value signal Meta does. Conversion ID provided by Jed 2026-06-24.
         if (typeof window.gtag === "function") {
           window.gtag("event", "conversion", {
@@ -1269,7 +1269,7 @@ function LeadFormSection({ formRef, vacQuantity }) {
           </h2>
           <p className="text-slate-600 mt-4 max-w-xl mx-auto">
             Tell us what you run and we&apos;ll come back with crew pricing within
-            one business day. A real human replies — no call center, no spam.
+            one business day. A real human replies, no call center, no spam.
           </p>
         </div>
 
@@ -1340,8 +1340,8 @@ function LeadFormSection({ formRef, vacQuantity }) {
               >
                 <option value="">Select</option>
                 <option value="1">1 crew</option>
-                <option value="2-4">2–4 crews</option>
-                <option value="5-9">5–9 crews</option>
+                <option value="2-4">2-4 crews</option>
+                <option value="5-9">5-9 crews</option>
                 <option value="10+">10+ crews</option>
               </select>
             </AdsField>
@@ -1357,8 +1357,8 @@ function LeadFormSection({ formRef, vacQuantity }) {
             >
               <option value="">Select</option>
               <option value="1">1 machine</option>
-              <option value="3">2–4 machines</option>
-              <option value="7">5–10 machines</option>
+              <option value="3">2-4 machines</option>
+              <option value="7">5-10 machines</option>
               <option value="12">10+ machines</option>
             </select>
           </AdsField>
@@ -1400,11 +1400,11 @@ function FAQ() {
   const items = [
     {
       q: "Will it fit my vacuum?",
-      a: "Muk Buddy fits 16–20 gallon wet/dry vacs from Shop-Vac, Ridgid, Craftsman, Stanley, and most DeWalt models. Not sure about yours? Send us your model number and we'll confirm in one business day.",
+      a: "Muk Buddy fits 16-20 gallon wet/dry vacs from Shop-Vac, Ridgid, Craftsman, Stanley, and most DeWalt models. Not sure about yours? Send us your model number and we'll confirm in one business day.",
     },
     {
       q: "Is it actually reusable?",
-      a: "Yes. After each job: empty it outside, rinse if needed, let it dry, reload. The fabric is industrial — most crews report 2+ years of daily use on a single Muk Buddy.",
+      a: "Yes. After each job: empty it outside, rinse if needed, let it dry, reload. The fabric is industrial: most crews report 2+ years of daily use on a single Muk Buddy.",
     },
     {
       q: "Can I use it for wet pickup?",
@@ -1412,7 +1412,7 @@ function FAQ() {
     },
     {
       q: "Where is Muk Buddy made?",
-      a: "Designed and manufactured in the United States. The 2-chamber housing, filter media, and assembly all happen stateside — not outsourced overseas like the disposable bags it replaces.",
+      a: "Designed and manufactured in the United States. The 2-chamber housing, filter media, and assembly all happen stateside, not outsourced overseas like the disposable bags it replaces.",
     },
   ];
   return (
@@ -1505,11 +1505,11 @@ function FinalCTA({ vacQuantity, utmSuffix }) {
         <p className="text-xs text-slate-300 mt-4 max-w-md mx-auto leading-snug flex items-start gap-1.5 justify-center">
           <Lock className="w-3.5 h-3.5 mt-0.5 text-slate-400 flex-shrink-0" strokeWidth={2.5} />
           <span>
-            Secure checkout via <strong className="text-white">The Floor Lord</strong>, our fulfillment partner — Visa · Mastercard · Amex · 256-bit SSL
+            Secure checkout via <strong className="text-white">The Floor Lord</strong>, our fulfillment partner: Visa · Mastercard · Amex · 256-bit SSL
           </span>
         </p>
         <p className="text-xs text-slate-400 mt-3">
-          Most crews order one per machine. Bulk pricing for 5+ — ask.
+          Most crews order one per machine. Bulk pricing for 5+: ask.
         </p>
       </div>
     </section>

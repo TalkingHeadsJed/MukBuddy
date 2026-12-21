@@ -1,11 +1,12 @@
 ---
 title: "Paper vs. Fleece vs. Reusable Shop Vacuum Bags"
+seo_title: "Paper vs. Fleece vs. Reusable Shop Vacuum Bags | Muk Buddy"
 slug: "paper-vs-fleece-vs-reusable-vacuum-bags"
 excerpt: "Compare paper, fleece, reusable, and fine-dust shop vacuum bags by filtration, airflow, durability, cost, disposal, wet use, and performance with drywall, concrete, and sawdust."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Paper vs. Fleece vs. Reusable Shop Vacuum Bags — Muk Buddy shop vac guide"
+hero_alt: "Paper vs. Fleece vs. Reusable Shop Vacuum Bags: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-07"
 video: "jffsPYmVHF8"
@@ -18,7 +19,7 @@ Dust goes in.
 
 The bag fills.
 
-You throw it away—or empty it.
+You throw it away, or empty it.
 
 But different bag materials can produce dramatically different results.
 
@@ -983,7 +984,7 @@ Signs include:
 - Slower tool extraction
 - Dust escaping around the pickup point
 
-Replace or empty the bag based on working performance—not only visible fullness.
+Replace or empty the bag based on working performance, not only visible fullness.
 
 ---
 
@@ -1321,7 +1322,7 @@ Replace it if you notice:
 - Reduced structural strength
 - Inability to clean appropriately
 
-Reusable bags are durable consumables—not permanent components.
+Reusable bags are durable consumables, not permanent components.
 
 ---
 

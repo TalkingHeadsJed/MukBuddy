@@ -393,7 +393,7 @@ footer.foot a{color:var(--slime);background:transparent}
 .faq summary{cursor:pointer;font-family:Anton,Impact,sans-serif;font-size:19px;line-height:1.25;list-style:none;outline-offset:3px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:'+';float:right;font-family:'Bowlby One',sans-serif;color:var(--muk);font-size:22px;line-height:1;margin-left:12px}
-.faq details[open] summary::after{content:'–'}
+.faq details[open] summary::after{content:'-'}
 .faq .a{margin-top:12px;font-size:16px;line-height:1.6}
 .faq .a p{margin:0 0 12px}
 .faq .a p:last-child{margin:0}
@@ -655,7 +655,7 @@ function renderAuthorBlock(p) {
 
 const DRAFT_BANNER = `
 <div style="background:#FFD400;color:#1A0625;border:4px solid #1A0625;padding:14px 18px;margin:0 0 24px;font-family:Anton,Impact,sans-serif;font-size:16px;letter-spacing:.08em;text-transform:uppercase;line-height:1.3">
-  🚧 DRAFT PREVIEW — not published. This page is hidden from search engines and the public blog index. Set <code>published: true</code> in the post's frontmatter to go live.
+  🚧 DRAFT PREVIEW: not published. This page is hidden from search engines and the public blog index. Set <code>published: true</code> in the post's frontmatter to go live.
 </div>`;
 
 function renderDraftPost(p, token) {
@@ -774,7 +774,7 @@ function renderIndex(posts) {
 </main>`;
 
   return pageShell({
-    title: "Blog | Muk Buddy — Shop Vac Tips, Cost Breakdowns, Field Guides",
+    title: "Muk Buddy Blog: Shop Vac Tips, Costs and Field Guides",
     description:
       "Hands-on guides, cost breakdowns, and field-tested tips for contractors using wet/dry vacs.",
     canonical: url,
@@ -898,7 +898,7 @@ function main() {
   }
 
   if (drafts.length === 0) {
-    console.log("No drafts present — skipping draft-preview build.");
+    console.log("No drafts present, skipping draft-preview build.");
   } else if (!DRAFT_TOKEN) {
     console.warn(
       `WARN  ${drafts.length} draft(s) found but BLOG_DRAFT_TOKEN is not set. ` +

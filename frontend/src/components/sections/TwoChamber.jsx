@@ -8,13 +8,13 @@ const steps = [
     n: "01",
     icon: ArrowDown,
     title: "Air + Debris Enters",
-    desc: "Dirty air, dust, and liquid get pulled into Muk Buddy through the vacuum's intake — same as always.",
+    desc: "Dirty air, dust, and liquid get pulled into Muk Buddy through the vacuum's intake: same as always.",
   },
   {
     n: "02",
     icon: Trash2,
     title: "Debris Drops Out",
-    desc: "The inner column redirects heavy material downward. Dust, water, and solids fall into the bottom debris chamber — out of the airflow path.",
+    desc: "The inner column redirects heavy material downward. Dust, water, and solids fall into the bottom debris chamber: out of the airflow path.",
   },
   {
     n: "03",
@@ -26,7 +26,7 @@ const steps = [
     n: "04",
     icon: Droplets,
     title: "Filter Stays Dry",
-    desc: "On wet jobs, liquid collects at the bottom chamber. The fabric breathes — so your vacuum's filter never sees the moisture.",
+    desc: "On wet jobs, liquid collects at the bottom chamber. The fabric breathes, so your vacuum's filter never sees the moisture.",
   },
   {
     n: "05",
@@ -50,7 +50,7 @@ export default function TwoChamber() {
         aria-hidden
       />
 
-      {/* Mascot peek — top right, pointing at the explainer */}
+      {/* Mascot peek: top right, pointing at the explainer */}
       <MascotPeek
         side="right"
         tilt={-8}
@@ -68,13 +68,13 @@ export default function TwoChamber() {
           <span className="text-muk">air flowing.</span>
         </h2>
         <p className="mt-4 text-base sm:text-lg text-ink/70 max-w-3xl">
-          Disposable bags force everything through the same space — that's why
+          Disposable bags force everything through the same space: that's why
           they clog. Muk Buddy's 2-chamber design separates the two jobs:
         </p>
 
         {/* Explainer grid: image left, steps right */}
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mt-16 items-start">
-          {/* IMAGE SLOT — replace IMAGES.twoChamberDiagram with your product/cutaway photo */}
+          {/* IMAGE SLOT: replace IMAGES.twoChamberDiagram with your product/cutaway photo */}
           <div className="lg:col-span-5 lg:sticky lg:top-24">
             <div
               data-testid="two-chamber-image"
@@ -103,7 +103,7 @@ export default function TwoChamber() {
                       ★ PATENT-PENDING 2-CHAMBER
                     </span>
                     <span className="font-mono text-[10px] text-cream/70">
-                      MB—01
+                      MB-01
                     </span>
                   </div>
                 </div>
@@ -115,7 +115,7 @@ export default function TwoChamber() {
             </p>
           </div>
 
-          {/* STEPS — 2-column grid (3 rows × 2 cols) so 5 steps + outcome match video height */}
+          {/* STEPS: 2-column grid (3 rows × 2 cols) so 5 steps + outcome match video height */}
           <div className="lg:col-span-7">
             <ol className="grid grid-cols-1 sm:grid-cols-2 gap-3" data-testid="chamber-steps-grid">
               {steps.map(({ n, icon: Icon, title, desc }, i) => (
@@ -137,7 +137,7 @@ export default function TwoChamber() {
                 </li>
               ))}
 
-              {/* Outcome — 6th cell in the same grid */}
+              {/* Outcome: 6th cell in the same grid */}
               <li className="relative bg-slime text-black p-4 sm:p-5 border-2 border-ink shadow-brutal-sm">
                 <div className="flex items-center gap-2 mb-1">
                   <ArrowRight className="w-4 h-4" />
@@ -146,7 +146,7 @@ export default function TwoChamber() {
                   </span>
                 </div>
                 <p className="font-anton text-base sm:text-lg leading-tight">
-                  Suction stays strong. Filter stays open. Motor keeps breathing — wet or dry.
+                  Suction stays strong. Filter stays open. Motor keeps breathing, wet or dry.
                 </p>
               </li>
             </ol>

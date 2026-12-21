@@ -3,9 +3,9 @@ title: "How to Test Shop Vacuum Suction and Airflow"
 slug: "test-shop-vacuum-suction-airflow"
 excerpt: "Learn how to test a shop vacuum for airflow loss, hose restriction, filter clogging, bag loading, air leaks, and declining working performance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Test Shop Vacuum Suction and Airflow — Muk Buddy shop vac guide"
+hero_alt: "How to Test Shop Vacuum Suction and Airflow: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-24"
 video: "O0FjRWQGRX0"
@@ -88,6 +88,8 @@ Airflow
 ```
 
 A vacuum needs both.
+
+For why the numbers come out the way they do, see [the science of airflow inside a shop vacuum](/blog/shop-vacuum-airflow/).
 
 ---
 

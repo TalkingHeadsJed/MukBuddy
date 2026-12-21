@@ -23,7 +23,7 @@ body {
 .font-nunito  { font-family: "Nunito", system-ui, sans-serif; }
 .font-mono    { font-family: "JetBrains Mono", monospace; }
 
-/* Kept for backward compat — redefine to new fonts */
+/* Kept for backward compat: redefine to new fonts */
 .font-anton   { font-family: "Bowlby One", "Impact", sans-serif; letter-spacing: -0.01em; }
 .font-manrope { font-family: "Nunito", system-ui, sans-serif; }
 

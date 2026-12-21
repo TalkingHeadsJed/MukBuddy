@@ -3,9 +3,9 @@ title: "Disposable vs. Reusable Vacuum Bags"
 slug: "disposable-vs-reusable-vacuum-bags"
 excerpt: "Compare disposable and reusable vacuum bags for shop vacs. Learn the differences in airflow, filtration, cost, durability, and long-term vacuum performance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Disposable vs. Reusable Vacuum Bags — Muk Buddy shop vac guide"
+hero_alt: "Disposable vs. Reusable Vacuum Bags: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-10"
 video: "IEMiWIBGAOY"
@@ -76,7 +76,7 @@ Your vacuum bag is part of the airflow system.
 
 Every cubic foot of air entering your vacuum must eventually pass through or around the collection system before reaching the filter and motor.
 
-A collection bag that restricts airflow reduces cleaning performance—even if the motor is operating perfectly.
+A collection bag that restricts airflow reduces cleaning performance, even if the motor is operating perfectly.
 
 ---
 
@@ -239,7 +239,7 @@ These users experience the highest bag consumption and the greatest opportunity 
 
 Reality:
 
-Filtration depends on the design of the entire collection system—not simply whether the bag is disposable.
+Filtration depends on the design of the entire collection system, not simply whether the bag is disposable.
 
 ---
 

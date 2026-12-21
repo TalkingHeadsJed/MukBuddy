@@ -1,11 +1,12 @@
 ---
 title: "Best Shop Vacuum for Tile and Masonry Contractors"
+seo_title: "Best Shop Vacuum for Tile and Masonry Contractors"
 slug: "tile-masonry-contractors"
 excerpt: "Learn how tile and masonry contractors should choose a vacuum for cutting dust, mortar, grout, tile fragments, slurry, filtration, and jobsite cleanup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Best Shop Vacuum for Tile and Masonry Contractors — Muk Buddy shop vac guide"
+hero_alt: "Best Shop Vacuum for Tile and Masonry Contractors: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "concrete-dust", "silica", "contractor"]
 publish_date: "2026-08-17"
 video: "7BAeFRL3_Xw"
@@ -337,6 +338,8 @@ It may harden around the drain and float.
 ### Treating a Cyclone as Final Filtration
 
 Fine particles still require appropriate filters.
+
+Read how Muk Buddy was [built by a contractor for contractors](/about/).
 
 ---
 

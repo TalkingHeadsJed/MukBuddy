@@ -1,11 +1,11 @@
 ---
 title: "CFM vs. Water Lift vs. Horsepower"
 slug: "cfm-vs-water-lift-vs-horsepower"
-excerpt: "Learn what CFM, water lift, horsepower, and air watts mean when choosing a shop vacuum—and which specification matters most for dust, debris, and tool extraction."
+excerpt: "Learn what CFM, water lift, horsepower, and air watts mean when choosing a shop vacuum, and which specification matters most for dust, debris, and tool extraction."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "CFM vs. Water Lift vs. Horsepower — Muk Buddy shop vac guide"
+hero_alt: "CFM vs. Water Lift vs. Horsepower: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-11"
 video: "ZoAgz8RWgZo"
@@ -46,7 +46,7 @@ Another may move a large volume of air but struggle against a narrow hose, clogg
 
 And the largest horsepower number on the box may tell you less about real-world cleaning performance than you expect.
 
-To [choose the right vacuum](/blog/best-shop-vacuum-drywall-dust/), you need to understand what each specification measures—and what it does not.
+To [choose the right vacuum](/blog/best-shop-vacuum-drywall-dust/), you need to understand what each specification measures, and what it does not.
 
 ---
 
@@ -184,7 +184,7 @@ CFM stands for **cubic feet per minute**.
 
 It measures the volume of air moving through the vacuum system in one minute.
 
-A higher CFM rating generally means the vacuum can transport more air—and potentially more dust and debris—through the hose.
+A higher CFM rating generally means the vacuum can transport more air, and potentially more dust and debris, through the hose.
 
 CFM is especially important for:
 
@@ -802,7 +802,7 @@ Important factors include:
 - Dust-compatible collection system
 - Compliance with applicable safety requirements
 
-A vacuum selected for concrete work should be evaluated as part of the complete dust-control system—not by horsepower alone.
+A vacuum selected for concrete work should be evaluated as part of the complete dust-control system, not by horsepower alone.
 
 ---
 
@@ -921,7 +921,7 @@ It can also make the vacuum:
 - More difficult to maneuver
 - Easier to overfill
 
-Choose capacity based on workload and mobility—not as a substitute for performance specifications.
+Choose capacity based on workload and mobility, not as a substitute for performance specifications.
 
 ---
 

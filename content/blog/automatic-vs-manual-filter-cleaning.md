@@ -1,11 +1,12 @@
 ---
 title: "Automatic Filter Cleaning vs. Manual Filter Cleaning"
+seo_title: "Automatic Filter Cleaning vs. Manual Filter Cleaning"
 slug: "automatic-vs-manual-filter-cleaning"
 excerpt: "Compare automatic, semi-automatic, and manual shop vacuum filter cleaning by airflow, fine-dust performance, maintenance, noise, cost, and contractor use."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Automatic Filter Cleaning vs. Manual Filter Cleaning — Muk Buddy shop vac guide"
+hero_alt: "Automatic Filter Cleaning vs. Manual Filter Cleaning: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-25"
 video: "pp0jmw15AOw"

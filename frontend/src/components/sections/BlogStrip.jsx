@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 
 /**
- * "Latest from the Field" strip — fetches build/blog/posts.json (the 3 newest
+ * "Latest from the Field" strip: fetches build/blog/posts.json (the 3 newest
  * posts manifest emitted by scripts/build-blog.js) and renders them as a
  * branded card grid. Hidden entirely if no posts (graceful, no layout shift).
  */

@@ -5,9 +5,9 @@ excerpt: "Learn how to clean a wet/dry vacuum after collecting dust, water, mud,
 seo_title: "How to Empty and Clean a Wet and Dry Vacuum in 10 Steps"
 meta_description: "How to empty and clean out a wet and dry vacuum without a mess: unplug, empty the bag or tank, clear the hose, wash the tank, check filter and float."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Clean a Wet/Dry Vacuum — Muk Buddy shop vac guide"
+hero_alt: "How to Clean a Wet/Dry Vacuum: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["wet-dry-vac", "shop-vac", "water-pickup"]
 publish_date: "2026-08-12"
 video: "JB9YTuNXnEM"

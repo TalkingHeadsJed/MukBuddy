@@ -1,11 +1,12 @@
 ---
 title: "How Vacuum Bag Material Affects Suction, Filtration, and Capacity"
+seo_title: "Vacuum Bag Material: Suction, Filtration and Capacity"
 slug: "vacuum-bag-material"
 excerpt: "Learn how paper, fleece, synthetic, and reusable vacuum bag materials affect airflow, fine-dust capture, usable capacity, durability, and filter protection."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How Vacuum Bag Material Affects Suction, Filtration, and Capacity — Muk Buddy shop vac guide"
+hero_alt: "How Vacuum Bag Material Affects Suction, Filtration, and Capacity: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-23"
 video: "JEpwWC8r0v0"
@@ -60,7 +61,7 @@ Fleece often provides better durability and dust distribution.
 
 Reusable synthetic fabric may lower recurring costs but requires controlled emptying and maintenance.
 
-The correct material depends on the debris—not only the vacuum model.
+The correct material depends on the debris, not only the vacuum model.
 
 ---
 
@@ -467,7 +468,7 @@ Primary Filter Stays Cleaner
 Total System Airflow Lasts Longer
 ```
 
-The correct comparison is full-job performance—not first-minute suction.
+The correct comparison is full-job performance, not first-minute suction.
 
 ---
 

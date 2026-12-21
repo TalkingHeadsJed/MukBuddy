@@ -1,11 +1,12 @@
 ---
 title: "How to Reduce Shop Vacuum Bag and Filter Costs"
+seo_title: "How to Reduce Shop Vacuum Bag and Filter Costs | Muk Buddy"
 slug: "reduce-vacuum-bag-filter-costs"
 excerpt: "Learn how contractors can reduce shop vacuum consumable costs through reusable bags, pre-separation, correct filters, better maintenance, early diagnostics, and workload matching."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Reduce Shop Vacuum Bag and Filter Costs — Muk Buddy shop vac guide"
+hero_alt: "How to Reduce Shop Vacuum Bag and Filter Costs: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-12"
 video: "E6KqgUsbydo"
@@ -554,7 +555,7 @@ Focus on:
 - Cost tracking
 - Operator training
 
-**The lowest-cost vacuum system is the one that protects airflow, filters, labor, and equipment across the full job—not the one with the cheapest replacement bag.**
+**The lowest-cost vacuum system is the one that protects airflow, filters, labor, and equipment across the full job, not the one with the cheapest replacement bag.**
 
 ---
 

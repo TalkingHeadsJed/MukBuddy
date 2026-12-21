@@ -1,11 +1,12 @@
 ---
 title: "How Often Should You Replace a Shop Vacuum Filter?"
+seo_title: "How Often Should You Replace a Shop Vacuum Filter?"
 slug: "replace-shop-vacuum-filter"
 excerpt: "Wondering when to replace your shop vacuum filter? Learn how long filters last, the warning signs they're worn out, and how to maximize filter life while maintaining peak suction."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How Often Should You Replace a Shop Vacuum Filter? — Muk Buddy shop vac guide"
+hero_alt: "How Often Should You Replace a Shop Vacuum Filter? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-19"
 video: "Eh6Qx106cMM"
@@ -52,7 +53,7 @@ There is no universal replacement schedule because filter life depends on:
 - Airflow management
 - Whether a collection bag captures most of the dust first
 
-Professional users often replace filters based on performance—not age.
+Professional users often replace filters based on performance, not age.
 
 ---
 
@@ -130,7 +131,7 @@ Replacement Time
 
 Notice something important.
 
-Replacement is the **last** stage—not the first.
+Replacement is the **last** stage, not the first.
 
 ---
 
@@ -284,6 +285,8 @@ Cleaning is maintenance.
 
 Replacement is restoration.
 
+Some vacs clean the filter for you. See [automatic vs. manual filter cleaning](/blog/automatic-vs-manual-filter-cleaning/).
+
 ---
 
 ## How Long Does a Filter Actually Last?
@@ -408,7 +411,7 @@ Motor Stress
 Higher Repair Costs
 ```
 
-The goal is replacing the filter **when performance—not appearance—tells you it's time.**
+The goal is replacing the filter **when performance, not appearance, tells you it's time.**
 
 ---
 

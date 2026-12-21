@@ -16,7 +16,7 @@ const items = [
   },
   {
     q: "Think your system is fine?",
-    a: "If suction drops mid-job — it's not.",
+    a: "If suction drops mid-job, it's not.",
   },
 ];
 

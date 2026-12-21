@@ -3,9 +3,9 @@ title: "Shop Vacuum Troubleshooting Guide"
 slug: "shop-vacuum-troubleshooting"
 excerpt: "Troubleshoot weak suction, clogs, exhaust dust, burning smells, overheating, loud noises, and other shop vacuum problems with this step-by-step diagnostic guide."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum Troubleshooting Guide — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum Troubleshooting Guide: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-06"
 video: "dGVMJ2o64vw"
@@ -1200,13 +1200,13 @@ When the cause is unclear, use this complete process.
 - Inspect the bag.
 - Check whether debris blocks the inlet.
 
-### Minutes 3–4: Filter
+### Minutes 3-4: Filter
 
 - Remove the filter.
 - Inspect for loading, damage, moisture, and poor sealing.
 - Clean or replace when necessary.
 
-### Minutes 5–6: Hose
+### Minutes 5-6: Hose
 
 - Look through both ends.
 - Check for clogs, cracks, kinks, and collapsing sections.

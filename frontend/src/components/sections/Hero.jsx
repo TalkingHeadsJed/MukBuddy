@@ -59,12 +59,12 @@ export default function Hero() {
             data-testid="hero-subhead"
             className="text-base sm:text-lg text-ink/85 max-w-xl leading-relaxed font-semibold"
           >
-            High-efficiency reusable shop vac dust bag — a 2-chamber alternative to disposable HEPA-style filter bags. Fits Ridgid, Shop-Vac, DeWalt, Craftsman, Stanley and most 16–20 gallon wet/dry vacs.
+            High-efficiency reusable shop vac dust bag: a 2-chamber alternative to disposable HEPA-style filter bags. Fits Ridgid, Shop-Vac, DeWalt, Craftsman, Stanley and most 16-20 gallon wet/dry vacs.
           </p>
 
           <p className="text-base sm:text-lg text-ink/80 max-w-xl leading-relaxed font-semibold">
-            <span className="text-muk font-extrabold text-2xl sm:text-3xl">$99</span>{" "}
-            — one purchase. No filters. No bag tax.{" "}
+            <span className="text-muk font-extrabold text-2xl sm:text-3xl">$99</span>,{" "}
+            one purchase. No filters. No bag tax.{" "}
             <span className="text-ink font-extrabold">Done.</span>
           </p>
 
@@ -109,7 +109,7 @@ export default function Hero() {
             </span>
           </div>
 
-          {/* Big Hero Composite Card — clickable, plays video on click */}
+          {/* Big Hero Composite Card: clickable, plays video on click */}
           <button
             type="button"
             onClick={playMain}
@@ -119,7 +119,7 @@ export default function Hero() {
           >
             <img
               src={IMAGES.heroComposite}
-              alt="Muk Buddy patent-pending 2-chamber reusable wet/dry vac bag held by contractor — alternative to disposable shop vacuum bags"
+              alt="Muk Buddy patent-pending 2-chamber reusable wet/dry vac bag held by contractor: alternative to disposable shop vacuum bags"
               width="1024"
               height="1024"
               fetchPriority="high"

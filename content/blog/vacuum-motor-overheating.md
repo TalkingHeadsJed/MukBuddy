@@ -5,9 +5,9 @@ excerpt: "Learn why shop vacuum motors overheat, how restricted airflow causes e
 seo_title: "Why Does a Vacuum Cleaner Overheat? Causes and Fixes"
 meta_description: "A vacuum cleaner overheats when airflow is restricted. Clogged filters, packed bags, blocked hoses and leaks cut the air that cools the motor."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Vacuum Motors Overheat — Muk Buddy shop vac guide"
+hero_alt: "Why Vacuum Motors Overheat: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-18"
 video: "83AQbyAn7FE"
@@ -26,13 +26,13 @@ The answer almost always comes back to one thing:
 
 **Airflow.**
 
-A shop vacuum motor isn't just designed to create airflow—it also depends on that same airflow to keep itself cool.
+A shop vacuum motor isn't just designed to create airflow: it also depends on that same airflow to keep itself cool.
 
 Reduce the airflow...
 
 and you reduce the motor's cooling system.
 
-That's why overheating is often a symptom of another problem—not the problem itself.
+That's why overheating is often a symptom of another problem, not the problem itself.
 
 If you understand what causes motors to overheat, you can often prevent expensive repairs long before they happen.
 
@@ -263,7 +263,7 @@ Longer run times mean:
 - More airflow restriction
 - Greater heat buildup
 
-Professional users need to think about airflow maintenance as part of routine equipment care—not just when something goes wrong.
+Professional users need to think about airflow maintenance as part of routine equipment care, not just when something goes wrong.
 
 ---
 
@@ -311,7 +311,7 @@ If performance suddenly drops, stop and inspect the vacuum before continuing.
 
 ### 5. Reduce Fine Dust Reaching the Filter
 
-Keeping excessive dust away from the primary filter helps maintain airflow—and keeps the motor cooler throughout the job.
+Keeping excessive dust away from the primary filter helps maintain airflow, and keeps the motor cooler throughout the job.
 
 ## Common Myths
 

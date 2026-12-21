@@ -12,7 +12,7 @@ published: false
 
 > **This is a sample draft.** It exists so you can verify the draft-preview pipeline works. Delete this file (or set `published: true` and update the content) when you're ready to publish your first real post.
 
-Drywall dust is the silent vac-killer on every remodel job. It's a fine powder — much finer than sawdust — and it slips right past a stock paper filter. Once it gets to the motor, it sticks to the brushes and bearings. You'll smell it before you notice the suction loss: a sweet, slightly burnt smell that means your motor windings are running hot.
+Drywall dust is the silent vac-killer on every remodel job. It's a fine powder, much finer than sawdust, and it slips right past a stock paper filter. Once it gets to the motor, it sticks to the brushes and bearings. You'll smell it before you notice the suction loss: a sweet, slightly burnt smell that means your motor windings are running hot.
 
 ## The 6-minute cleanup that saves the motor
 
@@ -25,6 +25,6 @@ Drywall dust is the silent vac-killer on every remodel job. It's a fine powder �
 
 ## Why a stock filter dies in two weekends
 
-A standard pleated filter has about 0.7 sq ft of media. Drywall dust forms a cake on the filter surface — and the cake compresses with every vacuum cycle. By weekend two, you've lost 60% of suction and you're cooking the motor every time you flip it on.
+A standard pleated filter has about 0.7 sq ft of media. Drywall dust forms a cake on the filter surface, and the cake compresses with every vacuum cycle. By weekend two, you've lost 60% of suction and you're cooking the motor every time you flip it on.
 
 Muk Buddy's outer chamber holds the fines **before** they reach the filter media. The filter stays clean. The motor stays cool. You stop replacing $30 bags every Tuesday.

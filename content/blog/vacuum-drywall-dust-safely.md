@@ -5,9 +5,9 @@ excerpt: "Learn the safest way to vacuum drywall dust without clogging filters, 
 seo_title: "How to Vacuum Drywall Dust Without Ruining Your Shop Vac"
 meta_description: "How to vacuum drywall dust without clogging the filter or overheating the motor: start with a clean filter, empty early and watch airflow, not suction."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Vacuum Drywall Dust Without Damaging Your Vacuum — Muk Buddy shop vac guide"
+hero_alt: "How to Vacuum Drywall Dust Without Damaging Your Vacuum: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "drywall-dust", "fine-dust", "contractor"]
 publish_date: "2026-08-13"
 video: "efTx_-0lRoY"
@@ -122,7 +122,7 @@ The easier the entire system works.
 
 ---
 
-## Step 1 — Start With a Clean Filter
+## Step 1: Start With a Clean Filter
 
 Beginning with a partially clogged filter is like starting a marathon already out of breath.
 
@@ -140,7 +140,7 @@ A few minutes of inspection can save hours of frustration later.
 
 ---
 
-## Step 2 — Empty the Collection System Early
+## Step 2: Empty the Collection System Early
 
 One of the biggest mistakes contractors make is trying to completely fill the collection bag or tank.
 
@@ -155,7 +155,7 @@ Waiting until the bag is completely full usually means you've already lost signi
 
 ---
 
-## Step 3 — Watch Your Airflow, Not Just Your Suction
+## Step 3: Watch Your Airflow, Not Just Your Suction
 
 Many contractors don't notice airflow loss because it happens gradually.
 
@@ -227,7 +227,7 @@ Performance Warning Scale™
 
 ---
 
-## Step 4 — Minimize Filter Loading
+## Step 4: Minimize Filter Loading
 
 Every particle stopped before the primary filter is one less particle embedded inside the filter media.
 
@@ -243,7 +243,7 @@ A contractor who protects the filter maintains:
 
 ---
 
-## Step 5 — Inspect the Hose Frequently
+## Step 5: Inspect the Hose Frequently
 
 A partially blocked hose often looks normal from the outside.
 
@@ -261,7 +261,7 @@ A thirty-second inspection can restore significant airflow.
 
 ---
 
-## Step 6 — Recognize When Cleaning Isn't Enough
+## Step 6: Recognize When Cleaning Isn't Enough
 
 Cleaning filters removes loose dust.
 

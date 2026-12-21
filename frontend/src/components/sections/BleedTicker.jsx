@@ -8,7 +8,7 @@ import { ArrowRight, X } from "lucide-react";
  * Dismissable.
  *
  * Bleed rate is based on a typical 5-crew operation losing ~$12,000/yr on bags.
- * That's ~$0.000381/sec — invisible at integer scale, so we display in cents
+ * That's ~$0.000381/sec: invisible at integer scale, so we display in cents
  * with 4 decimals so the visitor SEES it tick.
  */
 const ANNUAL_BLEED = 12000;

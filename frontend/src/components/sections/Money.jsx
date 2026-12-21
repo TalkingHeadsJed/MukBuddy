@@ -12,7 +12,7 @@ export default function Money() {
       <div className="slime-drip-muk absolute top-0 inset-x-0" aria-hidden />
       <div className="absolute inset-0 grit opacity-30" aria-hidden />
 
-      {/* Mascot peek — leaning in from right edge with a "$$$" speech bubble */}
+      {/* Mascot peek: leaning in from right edge with a "$$$" speech bubble */}
       <MascotPeek
         side="right"
         tilt={-12}
@@ -39,7 +39,7 @@ export default function Money() {
           <Row
             label="Typical Crew"
             items={[
-              "1–3 bags / day",
+              "1-3 bags / day",
               "~$10 / bag",
               { prefix: "~$", value: 200, suffix: " / month" },
             ]}
@@ -91,7 +91,7 @@ export default function Money() {
 
         <div className="mt-14 border-t-2 border-slime/40 pt-10">
           <p className="font-bowlby text-3xl sm:text-5xl leading-[1.05] max-w-4xl">
-            Even if you cut those numbers in half —{" "}
+            Even if you cut those numbers in half,{" "}
             <span className="bg-slime text-ink px-2">
               you're still losing thousands every year.
             </span>

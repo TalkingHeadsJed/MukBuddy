@@ -1,11 +1,12 @@
 ---
 title: "Why Does My Shop Vacuum Bag Keep Falling Off?"
+seo_title: "Why Does My Shop Vacuum Bag Keep Falling Off? | Muk Buddy"
 slug: "shop-vacuum-bag-falling-off"
 excerpt: "Learn why a shop vacuum bag detaches from the inlet and how collar size, installation, bag weight, pressure, moisture, and incompatible designs cause failure."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Does My Shop Vacuum Bag Keep Falling Off? — Muk Buddy shop vac guide"
+hero_alt: "Why Does My Shop Vacuum Bag Keep Falling Off? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-22"
 video: "OhxSkylxt8w"
@@ -14,7 +15,7 @@ published: true
 
 A collection bag should remain attached throughout normal operation.
 
-If it repeatedly falls from the inlet, the problem is usually at the connection—not the bag’s main body.
+If it repeatedly falls from the inlet, the problem is usually at the connection, not the bag’s main body.
 
 Common causes include:
 
@@ -177,7 +178,7 @@ Connection Loosens
 Bag Detaches
 ```
 
-Position the bag so collected material is supported by the tank—not hanging from the inlet.
+Position the bag so collected material is supported by the tank, not hanging from the inlet.
 
 ---
 
@@ -366,7 +367,7 @@ A vacuum bag usually falls off because of:
 - Moisture
 - Sideways tension
 
-**The bag collar should seal the airflow path while the tank—not the inlet—supports the collected weight.**
+**The bag collar should seal the airflow path while the tank, not the inlet, supports the collected weight.**
 
 ---
 

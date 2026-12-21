@@ -3,9 +3,9 @@ title: "How to Clean a Reusable Shop Vacuum Bag"
 slug: "clean-reusable-shop-vacuum-bag"
 excerpt: "Learn how to empty, clean, dry, inspect, and maintain a reusable shop vacuum bag without damaging its filtration material, seams, collar, or airflow."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Clean a Reusable Shop Vacuum Bag — Muk Buddy shop vac guide"
+hero_alt: "How to Clean a Reusable Shop Vacuum Bag: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-12"
 video: "cAQF1bhCopg"
@@ -549,7 +549,7 @@ Replace it when airflow no longer recovers, dust bypasses the material, or the f
 
 ## Key Takeaways
 
-Reusable vacuum bags should be cleaned for function—not appearance.
+Reusable vacuum bags should be cleaned for function, not appearance.
 
 Protect:
 

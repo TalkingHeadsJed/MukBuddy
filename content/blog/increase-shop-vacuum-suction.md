@@ -3,9 +3,9 @@ title: "How to Increase Shop Vacuum Suction"
 slug: "increase-shop-vacuum-suction"
 excerpt: "Learn how to increase shop vacuum suction by restoring airflow, clearing restrictions, maintaining filters, checking seals, and correcting common performance problems."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Increase Shop Vacuum Suction — Muk Buddy shop vac guide"
+hero_alt: "How to Increase Shop Vacuum Suction: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-20"
 video: "mQAqRv4ES_0"
@@ -153,7 +153,7 @@ Mechanical failures should usually be investigated only after the airflow system
 
 ---
 
-## Step 1 — Clean the Filter
+## Step 1: Clean the Filter
 
 A loaded filter is one of the most common causes of weak shop vacuum performance.
 
@@ -182,7 +182,7 @@ Replace it if cleaning no longer restores acceptable airflow.
 
 ---
 
-## Step 2 — Empty the Collection Container or Bag
+## Step 2: Empty the Collection Container or Bag
 
 A full vacuum does more than run out of storage capacity.
 
@@ -218,7 +218,7 @@ Maximum capacity does not always produce maximum productivity.
 
 ---
 
-## Step 3 — Check the Hose for Clogs
+## Step 3: Check the Hose for Clogs
 
 A partial blockage may reduce airflow long before the hose becomes completely clogged.
 
@@ -243,7 +243,7 @@ Never use sharp metal objects that could tear the hose wall.
 
 ---
 
-## Step 4 — Inspect the Hose for Cracks and Holes
+## Step 4: Inspect the Hose for Cracks and Holes
 
 A cracked hose can make the vacuum appear weak even when the motor and filter are functioning correctly.
 
@@ -268,7 +268,7 @@ Follow all safety instructions and keep hands away from moving components.
 
 ---
 
-## Step 5 — Check the Vacuum Inlet
+## Step 5: Check the Vacuum Inlet
 
 Debris often becomes trapped where the hose connects to the vacuum.
 
@@ -285,7 +285,7 @@ A blockage near the tank can reduce airflow while leaving the visible hose appar
 
 ---
 
-## Step 6 — Clean the Attachments
+## Step 6: Clean the Attachments
 
 The problem may not be inside the vacuum at all.
 
@@ -307,7 +307,7 @@ If performance immediately improves, the attachment is restricting airflow.
 
 ---
 
-## Step 7 — Confirm the Filter Is Installed Correctly
+## Step 7: Confirm the Filter Is Installed Correctly
 
 A filter that is loose, misaligned, or improperly seated can disrupt performance.
 
@@ -333,7 +333,7 @@ That can send dust into the motor and exhaust.
 
 ---
 
-## Step 8 — Inspect the Lid and Container Seal
+## Step 8: Inspect the Lid and Container Seal
 
 The vacuum lid must seal tightly against the collection container.
 
@@ -380,7 +380,7 @@ But if that air enters through a damaged seal or hose, it contributes little to 
 
 ---
 
-## Step 9 — Straighten the Hose
+## Step 9: Straighten the Hose
 
 Every bend creates resistance.
 
@@ -400,7 +400,7 @@ A longer hose may be convenient, but added length and repeated bends can reduce 
 
 ---
 
-## Step 10 — Use the Correct Hose Diameter
+## Step 10: Use the Correct Hose Diameter
 
 [Hose diameter](/blog/shop-vacuum-hose-size/) changes how the vacuum behaves.
 
@@ -428,7 +428,7 @@ Simply using the smallest available hose does not automatically increase useful 
 
 ---
 
-## Step 11 — Match the Attachment to the Job
+## Step 11: Match the Attachment to the Job
 
 Narrow attachments concentrate pickup over a small area.
 
@@ -451,7 +451,7 @@ The best attachment is the one that balances coverage, velocity, and debris size
 
 ---
 
-## Step 12 — Reduce Fine Dust Reaching the Filter
+## Step 12: Reduce Fine Dust Reaching the Filter
 
 Drywall, concrete, cement, joint compound, and sanding dust can load a filter very quickly.
 
@@ -487,7 +487,7 @@ It is to prevent the filter from carrying the entire dust load.
 
 ---
 
-## Step 13 — Inspect the Collection Bag
+## Step 13: Inspect the Collection Bag
 
 A collection bag can improve vacuum performance by capturing dust before it reaches the filter.
 
@@ -506,7 +506,7 @@ Confirm that the bag has room to expand without obstructing airflow.
 
 ---
 
-## Step 14 — Check the Float Mechanism
+## Step 14: Check the Float Mechanism
 
 Wet/dry vacuums often include a float that prevents water from reaching the motor.
 
@@ -528,7 +528,7 @@ Make sure it moves freely and is installed correctly.
 
 ---
 
-## Step 15 — Check for Exhaust Restrictions
+## Step 15: Check for Exhaust Restrictions
 
 Air must leave the vacuum as easily as it enters.
 
@@ -546,7 +546,7 @@ Restricted exhaust airflow can reduce performance and increase motor temperature
 
 ---
 
-## Step 16 — Test the Vacuum in Sections
+## Step 16: Test the Vacuum in Sections
 
 Instead of guessing, isolate one part of the system at a time.
 

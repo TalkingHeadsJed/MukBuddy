@@ -5,9 +5,9 @@ excerpt: "Is your shop vacuum louder than it used to be? Learn the most common c
 seo_title: "Why Is My Shop Vac So Loud? 6 Causes by Sound | Muk Buddy"
 meta_description: "Why is your shop vac so loud? A dirty filter, clogged hose, air leak, worn bearings, brush wear or debris hitting the fan. The noise tells you which."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is My Shop Vacuum So Loud? — Muk Buddy shop vac guide"
+hero_alt: "Why Is My Shop Vacuum So Loud? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-19"
 video: "LePSsofVfB0"
@@ -40,7 +40,7 @@ The good news?
 
 Most noise problems start small.
 
-If you recognize them early, they're often much easier—and cheaper—to fix.
+If you recognize them early, they're often much easier, and cheaper, to fix.
 
 ---
 
@@ -120,7 +120,7 @@ Almost every unusual noise can be traced to one of these categories.
 
 ---
 
-## Cause #1 — Dirty Filter
+## Cause #1: Dirty Filter
 
 This surprises many people.
 
@@ -136,7 +136,7 @@ If your vacuum suddenly sounds like it's "working harder," inspect the filter fi
 
 ---
 
-## Cause #2 — Clogged Hose
+## Cause #2: Clogged Hose
 
 When part of the airflow path becomes restricted:
 
@@ -150,7 +150,7 @@ Higher air velocity often produces a louder whistle or whine.
 
 ---
 
-## Cause #3 — Air Leaks
+## Cause #3: Air Leaks
 
 Vacuums are designed to move air through a controlled path.
 
@@ -173,7 +173,7 @@ Common leak locations include:
 
 ---
 
-## Cause #4 — Worn Bearings
+## Cause #4: Worn Bearings
 
 Bearings allow the motor shaft to spin smoothly.
 
@@ -195,7 +195,7 @@ Bearing noise usually gets progressively worse.
 
 ---
 
-## Cause #5 — Motor Brush Wear
+## Cause #5: Motor Brush Wear
 
 Carbon brushes slowly wear during normal operation.
 
@@ -213,7 +213,7 @@ Brush wear is a normal maintenance issue on many universal motors.
 
 ---
 
-## Cause #6 — Debris Contacting the Fan
+## Cause #6: Debris Contacting the Fan
 
 Occasionally:
 
@@ -265,11 +265,11 @@ Louder Noise
 Component Damage
 ```
 
-Noise is often one of the earliest symptoms—not the last.
+Noise is often one of the earliest symptoms, not the last.
 
 ---
 
-## Cause #7 — Loose Components
+## Cause #7: Loose Components
 
 Years of vibration eventually loosen things.
 
@@ -284,7 +284,7 @@ Loose components create rattles that often change depending on motor speed.
 
 ---
 
-## Cause #8 — Damaged Cooling Fan
+## Cause #8: Damaged Cooling Fan
 
 The cooling fan spins thousands of times every minute.
 
@@ -300,7 +300,7 @@ Ignoring this problem accelerates bearing wear.
 
 ---
 
-## Cause #9 — Overheating
+## Cause #9: Overheating
 
 As temperatures increase:
 
@@ -318,7 +318,7 @@ Heat may be part of the diagnosis.
 
 ---
 
-## Cause #10 — It's Simply Working Too Hard
+## Cause #10: It's Simply Working Too Hard
 
 Collecting:
 

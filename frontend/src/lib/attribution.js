@@ -6,7 +6,7 @@
 // iOS / app-tracked Google clicks, fbclid for Meta, msclkid for Bing). If we
 // don't carry that click ID to thefloorlord.com on the outbound checkout link,
 // the eventual purchase conversion on thefloorlord.com's WooCommerce thank-you
-// page has nothing to attribute the sale to — Google Ads reports show "0 purchases."
+// page has nothing to attribute the sale to: Google Ads reports show "0 purchases."
 //
 // This module:
 //   1. On every page load (call captureFromURL()), reads gclid/gbraid/wbraid/
@@ -24,7 +24,7 @@ import { useEffect, useState } from "react";
 const STORAGE_KEY = "mb_attribution_v1";
 const TTL_MS = 90 * 24 * 60 * 60 * 1000; // 90 days
 
-// Order is significant — first matched click ID wins. gclid > gbraid > wbraid.
+// Order is significant: first matched click ID wins. gclid > gbraid > wbraid.
 const TRACKED_KEYS = [
   // Google Ads click IDs
   "gclid",
@@ -50,7 +50,7 @@ const TRACKED_KEYS = [
 
 /**
  * Read tracked params off window.location and persist them to localStorage.
- * Call once on app mount. Safe to call on every route change — only writes
+ * Call once on app mount. Safe to call on every route change, only writes
  * when new params are present, so re-clicks on plain mukbuddy.com don't
  * overwrite the original attribution.
  *
@@ -74,7 +74,7 @@ export function captureFromURL() {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
     }
   } catch (e) {
-    /* localStorage disabled — ignore silently */
+    /* localStorage disabled: ignore silently */
   }
 }
 
@@ -126,7 +126,7 @@ export function appendAttribution(url) {
 /**
  * React hook: returns the URL with attribution params appended. Reads
  * localStorage on mount (after hydration) so SSR/prerendered output has
- * the bare URL (correct for crawlers — they don't have click IDs anyway).
+ * the bare URL (correct for crawlers: they don't have click IDs anyway).
  *
  * Usage:
  *   const orderHref = useAttributedHref(ORDER_URL);

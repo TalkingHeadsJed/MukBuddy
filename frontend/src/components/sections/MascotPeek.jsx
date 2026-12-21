@@ -52,7 +52,7 @@ export default function MascotPeek({
         </div>
       )}
 
-      {/* Mascot — crop bottom ~55% of logo PNG (the monster, no text) */}
+      {/* Mascot: crop bottom ~55% of logo PNG (the monster, no text) */}
       <div
         className="overflow-hidden animate-peek"
         style={{
@@ -63,7 +63,7 @@ export default function MascotPeek({
       >
         <img
           src={IMAGES.logo}
-          alt="Muk Buddy mascot — reusable shop vac bag"
+          alt="Muk Buddy mascot: reusable shop vac bag"
           className="block"
           style={{
             width: "100%",

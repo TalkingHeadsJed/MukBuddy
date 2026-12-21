@@ -1,11 +1,12 @@
 ---
 title: "Why Is My Reusable Vacuum Bag Losing Airflow?"
+seo_title: "Why Is My Reusable Vacuum Bag Losing Airflow? | Muk Buddy"
 slug: "reusable-vacuum-bag-losing-airflow"
 excerpt: "Learn why reusable shop vacuum bags lose airflow, including embedded fine dust, moisture, overfilling, collapsed material, clogged closures, and permanent filtration-media restriction."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is My Reusable Vacuum Bag Losing Airflow? — Muk Buddy shop vac guide"
+hero_alt: "Why Is My Reusable Vacuum Bag Losing Airflow? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-23"
 video: "l9UELnoQO2I"

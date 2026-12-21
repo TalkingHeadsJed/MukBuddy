@@ -1,11 +1,12 @@
 ---
 title: "Contractor Shop Vacuum Pre-Use Inspection Checklist"
+seo_title: "Contractor Shop Vacuum Pre-Use Inspection Checklist"
 slug: "contractor-vacuum-pre-use-inspection"
 excerpt: "Use this contractor shop vacuum inspection checklist to identify damaged hoses, clogged filters, incorrect bags, wet components, electrical problems, and airflow restrictions before work begins."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Contractor Shop Vacuum Pre-Use Inspection Checklist — Muk Buddy shop vac guide"
+hero_alt: "Contractor Shop Vacuum Pre-Use Inspection Checklist: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "maintenance", "safety", "disposal"]
 publish_date: "2026-08-24"
 video: "z1JpqBmrcvE"

@@ -1,11 +1,12 @@
 ---
 title: "How to Control Construction Dust in an Occupied Home"
+seo_title: "How to Control Construction Dust in an Occupied Home"
 slug: "control-construction-dust-occupied-home"
 excerpt: "Learn how contractors can reduce drywall, sanding, sawdust, and remodeling dust in occupied homes using source capture, barriers, negative pressure, vacuum filtration, and controlled disposal."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Control Construction Dust in an Occupied Home — Muk Buddy shop vac guide"
+hero_alt: "How to Control Construction Dust in an Occupied Home: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "drywall-dust", "fine-dust", "contractor"]
 publish_date: "2026-08-17"
 video: "l4VoE2TiPns"

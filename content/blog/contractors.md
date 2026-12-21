@@ -3,9 +3,9 @@ title: "Best Shop Vacuum for Contractors"
 slug: "contractors"
 excerpt: "Learn how contractors should choose a shop vacuum based on debris type, fine-dust control, durability, portability, capacity, airflow, and operating cost."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Best Shop Vacuum for Contractors — Muk Buddy shop vac guide"
+hero_alt: "Best Shop Vacuum for Contractors: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "contractor", "industry"]
 publish_date: "2026-08-14"
 video: "E4kvFsjAzRs"
@@ -358,6 +358,8 @@ Restricted airflow increases labor and motor heat.
 
 A missing bag or filter can stop the job.
 
+Muk Buddy was [built by a contractor for contractors](/about/).
+
 ---
 
 ## Frequently Asked Questions
@@ -402,7 +404,7 @@ It is the system that:
 - Empties cleanly
 - Costs less per completed job
 
-**Contractors should buy for the workflow—not the specification sheet.**
+**Contractors should buy for the workflow, not the specification sheet.**
 
 ---
 

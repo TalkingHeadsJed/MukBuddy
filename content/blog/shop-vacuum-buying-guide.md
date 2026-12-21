@@ -3,9 +3,9 @@ title: "Shop Vacuum Buying Guide"
 slug: "shop-vacuum-buying-guide"
 excerpt: "Learn how to choose a shop vacuum based on airflow, water lift, tank size, filtration, hose diameter, dust type, operating cost, and real-world performance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum Buying Guide — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum Buying Guide: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-07"
 video: "ACY41Yo-xlo"
@@ -556,7 +556,7 @@ Peak horsepower does not directly tell you:
 
 Two vacuums with similar horsepower claims may perform very differently.
 
-Use horsepower as one minor piece of information—not the deciding factor.
+Use horsepower as one minor piece of information, not the deciding factor.
 
 ---
 
@@ -926,7 +926,7 @@ Check:
 
 Source extraction must capture dust as it is created.
 
-That requires useful airflow at the tool—not merely at the vacuum inlet.
+That requires useful airflow at the tool, not merely at the vacuum inlet.
 
 ---
 
@@ -1721,7 +1721,7 @@ Strong source capture, fine-particle containment, appropriate filtration, filter
 
 #### How can I tell whether a vacuum will maintain suction?
 
-Evaluate its collection design, filter surface area, filter-cleaning method, bag performance, and reviews or testing under actual dust loading—not only clean-filter specifications.
+Evaluate its collection design, filter surface area, filter-cleaning method, bag performance, and reviews or testing under actual dust loading, not only clean-filter specifications.
 
 ---
 
@@ -1755,7 +1755,7 @@ Then evaluate:
 - Durability
 - Operating cost
 
-The best vacuum is the one that performs efficiently after the filter begins collecting dust—not just during the first minute after it leaves the box.
+The best vacuum is the one that performs efficiently after the filter begins collecting dust, not just during the first minute after it leaves the box.
 
 It should capture the material, carry it through the hose, contain it before it reaches the filter, maintain airflow, protect the motor, and fit the workflow.
 

@@ -1,11 +1,12 @@
 ---
 title: "Concrete Dust Cleanup: The Complete Contractor’s Guide"
+seo_title: "Concrete Dust Cleanup: The Complete Contractor's Guide"
 slug: "concrete-dust-cleanup"
 excerpt: "Learn the best way to clean concrete dust without damaging your shop vacuum. Understand airflow, silica dust, filter protection, HEPA filtration, and vacuum maintenance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Concrete Dust Cleanup: The Complete Contractor’s Guide — Muk Buddy shop vac guide"
+hero_alt: "Concrete Dust Cleanup: The Complete Contractor’s Guide: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "concrete-dust", "silica", "contractor"]
 publish_date: "2026-08-05"
 video: "z81ELxYuT44"
@@ -26,7 +27,7 @@ Many contractors assume vacuum performance drops simply because concrete dust is
 
 That's not actually what's happening.
 
-The real problem is that concrete dust behaves almost exactly like smoke—it stays suspended in the moving air, allowing microscopic particles to travel deep into your vacuum where they begin restricting airflow.
+The real problem is that concrete dust behaves almost exactly like smoke: it stays suspended in the moving air, allowing microscopic particles to travel deep into your vacuum where they begin restricting airflow.
 
 The result is familiar:
 
@@ -153,7 +154,7 @@ Many concrete products contain crystalline silica.
 
 When concrete is cut, drilled, or ground, microscopic silica particles can become airborne.
 
-These particles are not only difficult for vacuums to manage—they can also present serious health hazards when inhaled.
+These particles are not only difficult for vacuums to manage: they can also present serious health hazards when inhaled.
 
 Because of this, contractors should follow applicable safety regulations, including the use of appropriate dust-control methods, respiratory protection where required, and equipment designed for the task.
 
@@ -418,7 +419,7 @@ Those microscopic particles stay suspended in the airflow, eventually loading th
 
 The contractors who successfully manage concrete dust don't simply buy more powerful vacuums.
 
-They understand how concrete dust moves through an airflow system—and they protect that airflow every step of the way.
+They understand how concrete dust moves through an airflow system, and they protect that airflow every step of the way.
 
 ---
 

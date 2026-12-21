@@ -1,11 +1,11 @@
 ---
 title: "Why Is My Shop Vacuum Suction Pulsing or Surging?"
 slug: "shop-vacuum-suction-pulsing"
-excerpt: "Learn why shop vacuum suction pulses, surges, or repeatedly cuts in and out—and how clogs, float movement, filter cleaning, wet foam, bags, and motor problems cause it."
+excerpt: "Learn why shop vacuum suction pulses, surges, or repeatedly cuts in and out, and how clogs, float movement, filter cleaning, wet foam, bags, and motor problems cause it."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is My Shop Vacuum Suction Pulsing or Surging? — Muk Buddy shop vac guide"
+hero_alt: "Why Is My Shop Vacuum Suction Pulsing or Surging? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-24"
 video: "amjYXCxeC_c"

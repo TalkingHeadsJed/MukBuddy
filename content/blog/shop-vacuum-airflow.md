@@ -1,11 +1,11 @@
 ---
 title: "The Science of Airflow Inside a Shop Vacuum"
 slug: "shop-vacuum-airflow"
-excerpt: "Learn how airflow works inside a shop vacuum, why filters clog, what CFM and static pressure mean, and why airflow—not horsepower—is the secret to better vacuum performance."
+excerpt: "Learn how airflow works inside a shop vacuum, why filters clog, what CFM and static pressure mean, and why airflow, not horsepower, is the secret to better vacuum performance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "The Science of Airflow Inside a Shop Vacuum — Muk Buddy shop vac guide"
+hero_alt: "The Science of Airflow Inside a Shop Vacuum: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-09"
 video: "AFrsWmk2WGE"
@@ -28,7 +28,7 @@ They lose **airflow.**
 
 That may sound like a small distinction, but understanding it changes how you diagnose problems, maintain your vacuum, and dramatically extend its performance.
 
-In fact, nearly every issue that affects a shop vacuum—from clogged filters to overheating motors—can be traced back to one thing:
+In fact, nearly every issue that affects a shop vacuum, from clogged filters to overheating motors, can be traced back to one thing:
 
 **Restricted airflow.**
 
@@ -40,7 +40,7 @@ Once you understand how airflow works, you'll understand how your entire vacuum 
 
 A shop vacuum works by creating a pressure difference that causes air to move through the vacuum. That moving air carries dirt and debris into the collection system.
 
-When airflow becomes restricted by clogged filters, packed collection bags, blocked hoses, or leaks, vacuum performance drops—even if the motor is still operating normally.
+When airflow becomes restricted by clogged filters, packed collection bags, blocked hoses, or leaks, vacuum performance drops, even if the motor is still operating normally.
 
 Protecting airflow is the single most important factor in maintaining vacuum performance.
 
@@ -414,13 +414,13 @@ Although every vacuum is different, the effects of airflow restriction tend to f
 
 | Estimated Restriction | What You'll Notice |
 |-----------------------|--------------------|
-| 0–10% | Performance feels normal. |
-| 20–30% | Slight reduction in pickup power. |
-| 40–50% | Fine dust cleanup becomes noticeably slower. |
-| 60–70% | Motor runs hotter and airflow feels weak. |
+| 0-10% | Performance feels normal. |
+| 20-30% | Slight reduction in pickup power. |
+| 40-50% | Fine dust cleanup becomes noticeably slower. |
+| 60-70% | Motor runs hotter and airflow feels weak. |
 | 80%+ | Vacuum feels "broken" even though the motor may still be running normally. |
 
-This isn't a laboratory measurement—it's a practical way to think about how reduced airflow affects real-world performance.
+This isn't a laboratory measurement: it's a practical way to think about how reduced airflow affects real-world performance.
 
 ---
 
@@ -494,7 +494,7 @@ They don't.
 
 They clean with **moving air**.
 
-Everything that reduces airflow—whether it's a clogged filter, packed collection bag, blocked hose, air leak, or fine dust—reduces cleaning performance.
+Everything that reduces airflow (whether it's a clogged filter, packed collection bag, blocked hose, air leak, or fine dust) reduces cleaning performance.
 
 Once you begin thinking in terms of airflow instead of suction, diagnosing vacuum problems becomes much simpler.
 

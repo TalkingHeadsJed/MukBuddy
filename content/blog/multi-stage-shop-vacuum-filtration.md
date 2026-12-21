@@ -1,11 +1,12 @@
 ---
 title: "Multi-Stage Shop Vacuum Filtration: How Bags, Filters, and Cyclones Work Together"
+seo_title: "Multi-Stage Shop Vac Filtration: Bags, Filters, Cyclones"
 slug: "multi-stage-shop-vacuum-filtration"
 excerpt: "Learn how vacuum bags, reusable collectors, cyclone separators, primary filters, and HEPA filters work together to protect airflow, capture fine dust, and reduce motor wear."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Multi-Stage Shop Vacuum Filtration: How Bags, Filters, and Cyclones Work Together — Muk Buddy shop vac guide"
+hero_alt: "Multi-Stage Shop Vacuum Filtration: How Bags, Filters, and Cyclones Work Together: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "filters", "hepa", "fine-dust"]
 publish_date: "2026-08-08"
 video: "-dIyBo1Ife0"

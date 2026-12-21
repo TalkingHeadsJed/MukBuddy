@@ -5,9 +5,9 @@ excerpt: "Compare small, medium, and large shop vacuum hose sizes for suction, a
 seo_title: "Shop Vac Hose Sizes: 1 1/4, 1 7/8 and 2 1/2 Inch Chart"
 meta_description: "Shop vac hose sizes compared: small 1 to 1 1/4 inch for sanders, medium 1 1/2 to 1 7/8 inch for general cleanup, large 2 to 2 1/2 inch for bulky debris."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "What Shop Vacuum Hose Size Do You Need? — Muk Buddy shop vac guide"
+hero_alt: "What Shop Vacuum Hose Size Do You Need? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-25"
 video: "mBa4yHBYTZA"

@@ -3,9 +3,9 @@ title: "Why Is My Shop Vacuum Blowing Hot Air?"
 slug: "shop-vacuum-blowing-hot-air"
 excerpt: "Learn why shop vacuum exhaust feels warm or hot, when it is normal, and how clogged filters, bags, hoses, motor wear, and blocked cooling airflow cause overheating."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is My Shop Vacuum Blowing Hot Air? — Muk Buddy shop vac guide"
+hero_alt: "Why Is My Shop Vacuum Blowing Hot Air? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-24"
 video: "9L2-S2xagcc"
@@ -24,7 +24,7 @@ Air passing through or around the motor carries that heat to the exhaust.
 
 Slightly warm exhaust is generally expected.
 
-Air that becomes unusually hot—especially with weak suction, odor, smoke, shutdown, or abnormal sound—indicates a problem.
+Air that becomes unusually hot (especially with weak suction, odor, smoke, shutdown, or abnormal sound) indicates a problem.
 
 ---
 

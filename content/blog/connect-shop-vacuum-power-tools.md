@@ -3,9 +3,9 @@ title: "How to Connect a Shop Vacuum to Power Tools"
 slug: "connect-shop-vacuum-power-tools"
 excerpt: "Learn how to connect a shop vacuum to sanders, saws, routers, drills, and grinders using the correct hose, adapter, airflow, filtration, and collection system."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How to Connect a Shop Vacuum to Power Tools — Muk Buddy shop vac guide"
+hero_alt: "How to Connect a Shop Vacuum to Power Tools: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "dust-collection", "woodworking", "power-tools"]
 publish_date: "2026-08-08"
 video: "L9KCz-T-_iU"
@@ -388,6 +388,8 @@ Dust can be captured using:
 - Tool-integrated port
 
 Capture should remain close to the hole.
+
+Hooking up a sander or saw? Read [can you vacuum sawdust with a shop vacuum](/blog/vacuum-sawdust-shop-vacuum/) first.
 
 ---
 

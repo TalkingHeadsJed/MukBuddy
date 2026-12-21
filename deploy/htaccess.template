@@ -55,6 +55,20 @@ RewriteRule ^index\.html$ https://mukbuddy.com/ [R=301,L]
 RewriteRule ^blog/use-shop-vacuum-without-bag/?$ /blog/do-you-need-a-bag-in-a-shop-vac/ [R=301,L]
 # Cannibalization fix (2026-11-20): shop-vacuum-lost-suction -> shop-vac-lost-suction-how-to-fix
 Redirect 301 /blog/shop-vacuum-lost-suction/ https://mukbuddy.com/blog/shop-vac-lost-suction-how-to-fix/
+# Old URLs still in Google that 404 (TEC-08, 2026-12-21) -> live equivalents
+RewriteRule ^blog/shop-vac-lost-suction-how-to-get-it-back/?$ https://mukbuddy.com/blog/shop-vac-lost-suction-how-to-fix/ [R=301,L]
+RewriteRule ^blog/do-you-need-a-bag-in-the-shop-vac/?$ https://mukbuddy.com/blog/do-you-need-a-bag-in-a-shop-vac/ [R=301,L]
+RewriteRule ^blog/do-you-need-a-bag-in-your-shop-vac/?$ https://mukbuddy.com/blog/do-you-need-a-bag-in-a-shop-vac/ [R=301,L]
+RewriteRule ^blog/do-you-need-a-shop-vac/?$ https://mukbuddy.com/blog/shop-vacuum-buying-guide/ [R=301,L]
+RewriteRule ^blog/how-long-shop-vacs-last/?$ https://mukbuddy.com/blog/how-long-shop-vacuums-last/ [R=301,L]
+RewriteRule ^blog/how-to-vacuum-drywall-dust-safely/?$ https://mukbuddy.com/blog/vacuum-drywall-dust-safely/ [R=301,L]
+RewriteRule ^blog/vacuum-dust-safely/?$ https://mukbuddy.com/blog/vacuum-drywall-dust-safely/ [R=301,L]
+RewriteRule ^blog/reusable-shop-vac-bag-for-reusable-shop-vac-bag-for-ridgid/?$ https://mukbuddy.com/blog/reusable-shop-vac-bag-for-ridgid/ [R=301,L]
+RewriteRule ^blog/shop-vacuum-smells-correct/?$ https://mukbuddy.com/blog/shop-vacuum-smells-bad/ [R=301,L]
+RewriteRule ^blog/what-size-shop-vacuum-do-i-need/?$ https://mukbuddy.com/blog/what-size-shop-vacuum/ [R=301,L]
+RewriteRule ^blog/why-shop-vac-clogs-on-drywall-dust-and-how-to-actually/?$ https://mukbuddy.com/blog/why-shop-vac-clogs-on-drywall-dust/ [R=301,L]
+RewriteRule ^blog/why-your-shop-vac-keeps-clogs-on-drywall-dust/?$ https://mukbuddy.com/blog/why-shop-vac-clogs-on-drywall-dust/ [R=301,L]
+RewriteRule ^sitemap_index\.xml$ https://mukbuddy.com/sitemap.xml [R=301,L]
 # --- END blog-redirects ---
 
 # Security headers

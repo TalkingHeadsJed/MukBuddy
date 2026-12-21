@@ -1,5 +1,6 @@
 ---
 title: "Alternative to RIDGID VF3502 Bags: The One-Time Replacement for Size A Disposables"
+seo_title: "Alternative to RIDGID VF3502 Bags: A One-Time Replacement"
 slug: "alternative-to-ridgid-vf3502-bags"
 excerpt: "Tired of rebuying RIDGID VF3502 bags? Here's the alternative: a reusable bag that fits the same vacs, holds suction better on fine dust, and costs $99 once instead of $12.49 every few jobs."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"

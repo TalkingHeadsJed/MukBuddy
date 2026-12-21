@@ -7,7 +7,7 @@ This folder holds the source for every blog post on `mukbuddy.com/blog`.
 1. Go to your repo on **github.com** in your browser (signed in with 2FA enabled).
 2. Navigate to `content/blog/`.
 3. Click **Add file → Create new file**.
-4. Name it like `your-post-slug.md` (use kebab-case — no spaces, lowercase).
+4. Name it like `your-post-slug.md` (use kebab-case, no spaces, lowercase).
 5. Paste the template below and replace the contents.
 6. Commit → site rebuild kicks off → post is live in a few minutes.
 
@@ -16,7 +16,7 @@ All authoring goes through GitHub's auth + audit trail.
 
 ---
 
-## Post template — copy this and edit
+## Post template: copy this and edit
 
 ```markdown
 ---
@@ -24,9 +24,9 @@ title: "Your post title here (this becomes the H1 and the <title> tag)"
 slug: "your-post-slug"            # MUST match the filename without .md
 excerpt: "One- or two-sentence preview shown on the /blog index page and in social previews. ~155 chars max for clean Google snippets."
 hero_image: "/images/blog/your-hero.jpg"   # 1200x630 recommended. Upload via the same GitHub flow.
-hero_alt: "Descriptive alt text for the hero image — important for SEO + accessibility."
+hero_alt: "Descriptive alt text for the hero image: important for SEO + accessibility."
 author: "Jed Hartman"             # appears in the byline + JSON-LD
-tags: ["shop-vac", "drywall"]     # 1–4 lowercase tags for grouping
+tags: ["shop-vac", "drywall"]     # 1-4 lowercase tags for grouping
 publish_date: "2026-05-21"        # ISO date. Future dates = scheduled (post hidden until then).
 ---
 
@@ -51,7 +51,7 @@ Images inside the body:
 
 > Pull-quotes use a leading angle bracket. Great for testimonials or punchline moments.
 
-End every post with a 1–2 sentence wrap + a CTA, e.g.:
+End every post with a 1-2 sentence wrap + a CTA, e.g.:
 
 If you're tired of buying disposable bags every month, [grab a Muk Buddy](https://thefloorlord.com/product/muk-buddy/) and never deal with it again.
 ```
@@ -64,11 +64,11 @@ If you're tired of buying disposable bags every month, [grab a Muk Buddy](https:
 |---|---|
 | Always set `title`, `excerpt`, `hero_image`, `publish_date` | SEO + social previews break without these |
 | Slug must match filename | The build wiring relies on this |
-| Hero image 1200×630px | Standard OG/Twitter card size — looks right in Facebook, LinkedIn, Twitter previews |
+| Hero image 1200×630px | Standard OG/Twitter card size: looks right in Facebook, LinkedIn, Twitter previews |
 | Don't paste raw HTML / `<script>` tags | The build sanitizes Markdown and strips unsafe HTML. Safe markdown only |
-| One `# heading` only — and the build adds it automatically from your `title` | Don't put `# Title` in the body |
-| Keep paragraphs short (2–3 sentences) | Contractor-friendly, mobile-readable |
-| Aim for 800–1500 words | Sweet spot for SEO ranking on niche terms |
+| One `# heading` only, and the build adds it automatically from your `title` | Don't put `# Title` in the body |
+| Keep paragraphs short (2-3 sentences) | Contractor-friendly, mobile-readable |
+| Aim for 800-1500 words | Sweet spot for SEO ranking on niche terms |
 | Use real numbers and brand names | Long-tail keywords (e.g. "Ridgid 16 gallon shop vac filter") drive search traffic |
 
 ---
@@ -81,7 +81,7 @@ If you're tired of buying disposable bags every month, [grab a Muk Buddy](https:
 4. Regenerates the `/blog` index page (paginated, latest first)
 5. Regenerates `sitemap.xml` to include all posts
 6. Regenerates `/feed.xml` (RSS)
-7. Apache serves the static HTML files directly — zero database calls, zero new attack surface
+7. Apache serves the static HTML files directly: zero database calls, zero new attack surface
 
 ---
 
@@ -93,7 +93,7 @@ You can preview a post on the live site **before** publishing it, without ever e
 - Add a Markdown file with `published: false` in the frontmatter (see `sample-draft-...md` for an example).
 - The build emits the page at a **secret URL**:
   `https://mukbuddy.com/blog/draft-preview/<TOKEN>/<slug>/`
-- The token is stored in `frontend/.env` as `BLOG_DRAFT_TOKEN` (only on your machine and your VPS, **never** in GitHub — the `draft-preview/` folder is `.gitignore`'d).
+- The token is stored in `frontend/.env` as `BLOG_DRAFT_TOKEN` (only on your machine and your VPS, **never** in GitHub: the `draft-preview/` folder is `.gitignore`'d).
 - Drafts are excluded from `posts.json`, `sitemap.xml`, `feed.xml`, and the public `/blog` index.
 - Each draft page carries `<meta name="robots" content="noindex, nofollow">` plus `Disallow: /blog/draft-preview/` in `robots.txt`.
 

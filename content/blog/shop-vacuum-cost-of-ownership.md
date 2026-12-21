@@ -1,11 +1,12 @@
 ---
 title: "How Much Does a Shop Vacuum Really Cost to Own?"
+seo_title: "How Much Does a Shop Vacuum Really Cost to Own? | Muk Buddy"
 slug: "shop-vacuum-cost-of-ownership"
 excerpt: "A shop vacuum costs more than its purchase price. Learn how bags, filters, downtime, labor, and reduced productivity impact the true cost of ownership."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "How Much Does a Shop Vacuum Really Cost to Own? — Muk Buddy shop vac guide"
+hero_alt: "How Much Does a Shop Vacuum Really Cost to Own? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-10"
 video: "5lIS4CstOHg"
@@ -131,7 +132,7 @@ They're simply harder to see.
 
 ---
 
-## Cost #1 — Replacement Bags
+## Cost #1: Replacement Bags
 
 Disposable bags seem inexpensive.
 
@@ -149,7 +150,7 @@ The purchase price becomes a subscription.
 
 ---
 
-## Cost #2 — Filters
+## Cost #2: Filters
 
 Filters are consumable components.
 
@@ -159,11 +160,11 @@ Fine dust shortens that lifespan.
 
 The more drywall, concrete, and sanding dust you collect...
 
-The more frequently filters require cleaning—or replacement.
+The more frequently filters require cleaning, or replacement.
 
 ---
 
-## Cost #3 — Labor
+## Cost #3: Labor
 
 Labor is usually the largest hidden cost.
 
@@ -188,7 +189,7 @@ The labor did.
 
 ---
 
-## Cost #4 — Downtime
+## Cost #4: Downtime
 
 Every time the vacuum stops working efficiently...
 
@@ -209,7 +210,7 @@ It's measured in payroll.
 
 ---
 
-## Cost #5 — Motor Wear
+## Cost #5: Motor Wear
 
 Running with restricted airflow increases operating temperatures.
 
@@ -217,11 +218,11 @@ Higher temperatures accelerate wear.
 
 Eventually motors fail earlier than expected.
 
-Replacing a motor—or replacing the entire vacuum—is significantly more expensive than preventing airflow restriction in the first place.
+Replacing a motor, or replacing the entire vacuum, is significantly more expensive than preventing airflow restriction in the first place.
 
 ---
 
-## Cost #6 — Lost Productivity
+## Cost #6: Lost Productivity
 
 This may be the most expensive cost of all.
 
@@ -438,7 +439,7 @@ The combined cost of purchasing, operating, maintaining, and eventually replacin
 
 #### Why do contractors underestimate vacuum costs?
 
-Because many expenses—like downtime and labor—aren't shown on an invoice.
+Because many expenses, like downtime and labor, aren't shown on an invoice.
 
 ---
 

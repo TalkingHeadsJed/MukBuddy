@@ -3,9 +3,9 @@ title: "Cyclone Dust Separator vs. Vacuum Bag"
 slug: "cyclone-separator-vs-vacuum-bag"
 excerpt: "Compare cyclone dust separators and vacuum bags by filter protection, airflow, dust capture, portability, maintenance, cost, and performance with drywall, concrete, sawdust, and construction debris."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Cyclone Dust Separator vs. Vacuum Bag — Muk Buddy shop vac guide"
+hero_alt: "Cyclone Dust Separator vs. Vacuum Bag: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "vacuum-bags", "reusable", "shop-vac-bags"]
 publish_date: "2026-08-20"
 video: "5mc-kxBiC0E"
@@ -1122,7 +1122,7 @@ The best choice depends on whether capacity or portability saves more labor.
 
 ---
 
-## The Mobility–Capacity Tradeoff™
+## The Mobility-Capacity Tradeoff™
 
 ```text
 Cyclone

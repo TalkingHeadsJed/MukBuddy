@@ -5,9 +5,9 @@ excerpt: "Compare shop vacuums and HEPA dust extractors for remodeling, sanding,
 seo_title: "HEPA Shop Vac vs HEPA Dust Extractor for Renovation"
 meta_description: "HEPA shop vac or HEPA dust extractor? Use an extractor for sanding, cutting and grinding at the tool; a shop vac for mixed debris, water and cleanup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Shop Vacuum vs. HEPA Dust Extractor for Renovation Work — Muk Buddy shop vac guide"
+hero_alt: "Shop Vacuum vs. HEPA Dust Extractor for Renovation Work: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "buying-guide", "specs"]
 publish_date: "2026-08-18"
 video: "4zqqPwgcvWc"

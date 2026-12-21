@@ -3,9 +3,9 @@ title: "Why Drywall Dust Ruins Vacuum Filters"
 slug: "drywall-dust-ruins-vacuum-filters"
 excerpt: "Learn why drywall dust destroys vacuum filters, reduces airflow, overheats motors, and causes suction loss. Discover how professionals protect their vacuums from fine dust damage."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Drywall Dust Ruins Vacuum Filters — Muk Buddy shop vac guide"
+hero_alt: "Why Drywall Dust Ruins Vacuum Filters: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "drywall-dust", "fine-dust", "contractor"]
 publish_date: "2026-08-13"
 video: "zVl337nJkWM"
@@ -26,7 +26,7 @@ The vacuum feels sluggish.
 
 You clean the filter.
 
-It works again—for a while.
+It works again, for a while.
 
 Then the cycle repeats.
 
@@ -50,7 +50,7 @@ Drywall dust ruins vacuum filters because its microscopic particles become embed
 
 Unlike larger debris that falls into the collection tank, drywall dust remains suspended in the moving air long enough to penetrate the filter's tiny pores. As those pores fill, airflow decreases, the motor works harder, suction drops, and cleaning performance suffers.
 
-The goal isn't simply to clean the filter—it's to prevent excessive drywall dust from reaching the filter in the first place.
+The goal isn't simply to clean the filter: it's to prevent excessive drywall dust from reaching the filter in the first place.
 
 ---
 
@@ -117,7 +117,7 @@ Imagine trying to breathe through a sponge.
 
 Now imagine filling that sponge with flour.
 
-Air can still get through—but not nearly as easily.
+Air can still get through, but not nearly as easily.
 
 Your vacuum filter experiences the same problem.
 
@@ -131,7 +131,7 @@ It usually doesn't.
 
 Instead, filters tend to follow what we'll call **The Filter Loading Curve™**.
 
-#### Stage 1 – Clean Filter
+#### Stage 1: Clean Filter
 
 - Maximum airflow
 - Maximum suction
@@ -140,7 +140,7 @@ Instead, filters tend to follow what we'll call **The Filter Loading Curve™**.
 
 ---
 
-#### Stage 2 – Light Dust Loading
+#### Stage 2: Light Dust Loading
 
 Little noticeable change.
 
@@ -148,7 +148,7 @@ Performance feels almost normal.
 
 ---
 
-#### Stage 3 – Moderate Loading
+#### Stage 3: Moderate Loading
 
 Airflow begins decreasing.
 
@@ -158,7 +158,7 @@ Fine dust pickup becomes less efficient.
 
 ---
 
-#### Stage 4 – Heavy Loading
+#### Stage 4: Heavy Loading
 
 Motor works significantly harder.
 
@@ -168,7 +168,7 @@ Most users finally notice something is wrong.
 
 ---
 
-#### Stage 5 – Critical Restriction
+#### Stage 5: Critical Restriction
 
 The filter has become the bottleneck.
 
@@ -321,6 +321,8 @@ Most people wait until suction becomes terrible.
 
 Professionals recognize the warning signs much earlier.
 
+If your vac keeps choking mid-job, see [why your shop vac clogs on drywall dust](/blog/why-shop-vac-clogs-on-drywall-dust/).
+
 ---
 
 ## Five Ways to Protect Your Filter
@@ -339,7 +341,7 @@ Don't wait until suction disappears.
 
 ### 3. Inspect Filters Regularly
 
-Look for packed fine dust—not just visible debris.
+Look for packed fine dust, not just visible debris.
 
 ---
 

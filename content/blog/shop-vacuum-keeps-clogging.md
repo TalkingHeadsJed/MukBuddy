@@ -3,9 +3,9 @@ title: "Why Does My Shop Vacuum Keep Clogging?"
 slug: "shop-vacuum-keeps-clogging"
 excerpt: "Does your shop vacuum keep clogging? Learn the most common causes, how to diagnose airflow restrictions, and how to prevent repeated clogs during drywall, concrete, and construction cleanup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Does My Shop Vacuum Keep Clogging? — Muk Buddy shop vac guide"
+hero_alt: "Why Does My Shop Vacuum Keep Clogging? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-18"
 video: "5glEQVfvWWg"
@@ -50,7 +50,7 @@ Most shop vac clogs occur because airflow slows enough that debris can no longer
 
 Large debris, fine dust buildup, overloaded filters, packed collection bags, and poor airflow all contribute to repeated clogging.
 
-The solution isn't just removing the blockage—it's restoring healthy airflow throughout the entire vacuum.
+The solution isn't just removing the blockage: it's restoring healthy airflow throughout the entire vacuum.
 
 ---
 
@@ -144,7 +144,7 @@ and the entire system changes.
 
 ---
 
-## Cause #1 — Your Filter Is Restricting Airflow
+## Cause #1: Your Filter Is Restricting Airflow
 
 This is the number one cause of repeated clogging.
 
@@ -162,7 +162,7 @@ But it actually started at the filter.
 
 ---
 
-## Cause #2 — The Collection Bag Is Too Full
+## Cause #2: The Collection Bag Is Too Full
 
 Many contractors try to squeeze every possible ounce of capacity from a collection bag.
 
@@ -178,7 +178,7 @@ Emptying the collection system earlier often prevents repeated clogs.
 
 ---
 
-## Cause #3 — You're Mixing Large and Fine Debris
+## Cause #3: You're Mixing Large and Fine Debris
 
 This combination creates one of the most difficult cleanup situations.
 
@@ -200,7 +200,7 @@ That's when blockages develop.
 
 ---
 
-## Cause #4 — Hose Diameter Is Too Small
+## Cause #4: Hose Diameter Is Too Small
 
 Every hose has a maximum debris size it can transport efficiently.
 
@@ -214,7 +214,7 @@ Choosing the correct hose depends on the job.
 
 ---
 
-## Cause #5 — Sharp Hose Bends
+## Cause #5: Sharp Hose Bends
 
 Every bend creates resistance.
 
@@ -231,7 +231,7 @@ These become natural clog points.
 
 ---
 
-## Cause #6 — Wet Material Meets Dry Dust
+## Cause #6: Wet Material Meets Dry Dust
 
 This combination creates a paste.
 
@@ -281,7 +281,7 @@ Notice how every stage makes the next one worse.
 
 ---
 
-## Cause #7 — You're Vacuuming Material Faster Than the Vacuum Can Move It
+## Cause #7: You're Vacuuming Material Faster Than the Vacuum Can Move It
 
 More isn't always better.
 
@@ -293,7 +293,7 @@ Steady airflow usually outperforms overwhelming airflow.
 
 ---
 
-## Cause #8 — Hose Interior Is Dirty
+## Cause #8: Hose Interior Is Dirty
 
 Old drywall dust.
 
@@ -313,7 +313,7 @@ Regular hose inspections prevent gradual performance loss.
 
 ---
 
-## Cause #9 — The Wrong Attachment
+## Cause #9: The Wrong Attachment
 
 Some floor tools have relatively narrow internal passages.
 
@@ -325,7 +325,7 @@ Always match the attachment to the material being collected.
 
 ---
 
-## Cause #10 — Static Electricity
+## Cause #10: Static Electricity
 
 Fine dust moving through plastic hoses generates static electricity.
 
@@ -335,7 +335,7 @@ While static alone rarely creates major clogs, it contributes to dust accumulati
 
 ---
 
-## Cause #11 — You're Solving the Symptom Instead of the Cause
+## Cause #11: You're Solving the Symptom Instead of the Cause
 
 Many people repeatedly remove the clog...
 
@@ -435,7 +435,7 @@ Large debris needs room to travel.
 
 Not just the blockage.
 
-The clog is usually the final symptom—not the first.
+The clog is usually the final symptom, not the first.
 
 ---
 
@@ -455,7 +455,7 @@ The clog is usually the final symptom—not the first.
 
 #### Myth: More horsepower prevents clogs.
 
-**Reality:** Healthy airflow—not horsepower—is what keeps debris suspended.
+**Reality:** Healthy airflow, not horsepower, is what keeps debris suspended.
 
 ---
 

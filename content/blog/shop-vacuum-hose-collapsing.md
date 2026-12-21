@@ -1,11 +1,12 @@
 ---
 title: "Why Is My Shop Vacuum Hose Collapsing, Whistling, or Pulling Flat?"
+seo_title: "Shop Vac Hose Collapsing or Whistling? Causes and Fixes"
 slug: "shop-vacuum-hose-collapsing"
-excerpt: "Learn why a shop vacuum hose collapses, whistles, or pulls flat—and how clogs, filters, bags, small attachments, heat, and damaged hose walls affect airflow."
+excerpt: "Learn why a shop vacuum hose collapses, whistles, or pulls flat, and how clogs, filters, bags, small attachments, heat, and damaged hose walls affect airflow."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is My Shop Vacuum Hose Collapsing, Whistling, or Pulling Flat? — Muk Buddy shop vac guide"
+hero_alt: "Why Is My Shop Vacuum Hose Collapsing, Whistling, or Pulling Flat? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-21"
 video: "g6JL6B_bYXM"
@@ -464,7 +465,7 @@ Check:
 
 Do not evaluate suction by how tightly the hose pulls inward.
 
-**Useful vacuum performance requires both pressure and moving air. A collapsed hose has pressure—but very little useful flow.**
+**Useful vacuum performance requires both pressure and moving air. A collapsed hose has pressure, but very little useful flow.**
 
 ---
 

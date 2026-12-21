@@ -5,9 +5,9 @@ excerpt: "Learn how to choose the best shop vacuum for drywall dust based on fil
 seo_title: "Best Shop Vac for Drywall Dust: 7 Features That Matter"
 meta_description: "The best shop vac for drywall dust is not the biggest one. Look for fine-dust filtration, collection before the filter, sealed tanks and easy disposal."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Best Shop Vacuum for Drywall Dust — Muk Buddy shop vac guide"
+hero_alt: "Best Shop Vacuum for Drywall Dust: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "drywall-dust", "fine-dust", "contractor"]
 publish_date: "2026-08-13"
 video: "Z0Uv9eFpD_g"
@@ -366,7 +366,7 @@ The best shop vacuum for drywall dust should:
 
 The central rule is simple:
 
-**Choose the vacuum that protects its airflow—not merely the one that starts with the strongest suction.**
+**Choose the vacuum that protects its airflow, not merely the one that starts with the strongest suction.**
 
 ---
 

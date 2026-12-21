@@ -5,9 +5,9 @@ excerpt: "Is your shop vacuum blowing dust out the exhaust? Learn the most commo
 seo_title: "Shop Vac Blowing Dust Out the Back? Causes and Fixes"
 meta_description: "Shop vac blowing dust out the back? Fine dust is getting past the filter: a missing, torn or badly seated filter, a leaking seal or a damaged bag."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Why Is My Shop Vacuum Blowing Dust Out the Exhaust? — Muk Buddy shop vac guide"
+hero_alt: "Why Is My Shop Vacuum Blowing Dust Out the Exhaust? Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "troubleshooting", "suction", "airflow"]
 publish_date: "2026-08-18"
 video: "ReFmP4-2kd4"

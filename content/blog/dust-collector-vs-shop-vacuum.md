@@ -3,9 +3,9 @@ title: "Dust Collector vs. Shop Vacuum"
 slug: "dust-collector-vs-shop-vacuum"
 excerpt: "Compare dust collectors and shop vacuums by airflow, suction pressure, hose size, filtration, tool compatibility, debris type, cost, and woodworking performance."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
-hero_alt: "Dust Collector vs. Shop Vacuum — Muk Buddy shop vac guide"
+hero_alt: "Dust Collector vs. Shop Vacuum: Muk Buddy shop vac guide"
 author: "Jason Brouk"
-author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors — and still building the tools contractors wish already existed."
+author_bio: "Founder of Floor Lord Industries and inventor of Muk Buddy. 28 years doing floors, and still building the tools contractors wish already existed."
 tags: ["shop-vac", "dust-collection", "woodworking", "power-tools"]
 publish_date: "2026-08-19"
 video: "9VITQpksw-o"
@@ -170,7 +170,7 @@ Using the wrong airflow strategy for the tool creates disappointing performance.
 
 ---
 
-## The Pressure–Volume Tradeoff™
+## The Pressure-Volume Tradeoff™
 
 The difference can be explained with two familiar tools.
 

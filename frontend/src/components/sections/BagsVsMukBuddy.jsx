@@ -40,7 +40,7 @@ export default function BagsVsMukBuddy() {
 
         {/* The comparison */}
         <div className="mt-12 grid lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
-          {/* LEFT — Pile of disposable bags */}
+          {/* LEFT: Pile of disposable bags */}
           <div
             data-testid="bags-card"
             className="relative bg-ink text-cream border-4 border-ink shadow-brutal overflow-hidden -rotate-1 hover:-rotate-0 transition-transform"
@@ -55,7 +55,7 @@ export default function BagsVsMukBuddy() {
             <div className="relative h-72 sm:h-96 overflow-hidden bg-ink">
               <img
                 src={IMAGES.bagPileMountain}
-                alt="A mountain of hundreds of disposable wet/dry vac bags piled in a warehouse — the recurring waste of running disposable shop vac bags"
+                alt="A mountain of hundreds of disposable wet/dry vac bags piled in a warehouse: the recurring waste of running disposable shop vac bags"
                 className="absolute inset-0 w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent" />
@@ -67,7 +67,7 @@ export default function BagsVsMukBuddy() {
                   <CountUp to={500} duration={3500} suffix="+ bags" />
                 </div>
                 <div className="font-mono text-[11px] text-cream/70 tracking-wider uppercase">
-                  // 1–3 / day · $10 ea · forever
+                  // 1-3 / day · $10 ea · forever
                 </div>
               </div>
               <div className="flex flex-wrap gap-1.5">
@@ -89,7 +89,7 @@ export default function BagsVsMukBuddy() {
             </div>
           </div>
 
-          {/* RIGHT — One Muk Buddy */}
+          {/* RIGHT: One Muk Buddy */}
           <div
             data-testid="muk-card"
             className="relative bg-cream text-ink border-4 border-ink shadow-brutal-slime overflow-hidden rotate-1 hover:rotate-0 transition-transform"
@@ -104,7 +104,7 @@ export default function BagsVsMukBuddy() {
             <div className="relative h-72 sm:h-96 overflow-hidden bg-cream-100">
               <img
                 src={IMAGES.productShot}
-                alt="Muk Buddy reusable wet/dry vac bag with retail packaging — patent-pending 2-chamber filter alternative to disposable shop vac bags"
+                alt="Muk Buddy reusable wet/dry vac bag with retail packaging: patent-pending 2-chamber filter alternative to disposable shop vac bags"
                 className="absolute inset-0 w-full h-full object-contain p-6"
               />
               <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-ink text-slime font-bangers text-base sm:text-lg tracking-wider px-4 py-1.5 border-2 border-ink shadow-brutal-sm">
