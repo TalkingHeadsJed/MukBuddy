@@ -200,6 +200,8 @@ When liquid rises, the vacuum may suddenly:
 
 Turn it off immediately.
 
+If suction stays low after you empty the tank, see [shop vac lost suction](/blog/shop-vac-lost-suction-how-to-fix/) for the other causes.
+
 ---
 
 ## Step 9: Empty Before Maximum Fill

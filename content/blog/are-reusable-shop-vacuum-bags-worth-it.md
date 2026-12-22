@@ -790,6 +790,8 @@ Working Performance
 
 Fine dust is the most difficult test for any collection bag.
 
+If drywall is your main mess, start with the machine too: here is the [best shop vac for drywall dust](/blog/best-shop-vacuum-drywall-dust/).
+
 Examples include:
 
 - Drywall dust

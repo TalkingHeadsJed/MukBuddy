@@ -227,6 +227,8 @@ Primary limit:
 
 The vacuum may require service while appearing mostly empty.
 
+See which [shop vac for drywall dust](/blog/best-shop-vacuum-drywall-dust/) holds up best.
+
 ### Sawdust
 
 Primary limits:

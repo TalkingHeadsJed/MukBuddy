@@ -48,6 +48,8 @@ A wet/dry vacuum works by:
 
 Dry collection relies heavily on bags and filters.
 
+That is why the answer to [do wet and dry vacuums need bags](/blog/do-you-need-a-bag-in-a-shop-vac/) depends on whether you are picking up dust or liquid.
+
 Wet pickup relies on the tank, float shutoff, and the manufacturer’s specified wet-use filter configuration.
 
 ---

@@ -231,6 +231,8 @@ Reusable systems generally provide the greatest value for professionals who rout
 
 These users experience the highest bag consumption and the greatest opportunity for long-term savings.
 
+For drywall crews, our [drywall dust vacuum](/blog/best-shop-vacuum-drywall-dust/) guide covers what to look for in the vacuum itself.
+
 ---
 
 ## Common Myths

@@ -48,6 +48,8 @@ You can use a wet/dry vacuum for mud when:
 - The mud can be disposed of appropriately.
 - The tank is cleaned before residue hardens.
 
+Taking the dry bag out is right for mud and water. For dry dust, read [can you use a shop vac without a bag](/blog/do-you-need-a-bag-in-a-shop-vac/) first.
+
 Do not vacuum mud containing unknown chemicals, sewage, hot material, flammable substances, or hazardous contamination with ordinary equipment.
 
 ---

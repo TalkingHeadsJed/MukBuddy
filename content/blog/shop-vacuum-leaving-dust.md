@@ -27,6 +27,8 @@ This can happen because:
 
 The solution is not always a more powerful vacuum.
 
+If weak airflow is the cause, start with [shop vac low suction](/blog/shop-vac-lost-suction-how-to-fix/) fixes.
+
 The complete capture system must bring moving air close enough to the dust to lift and transport it.
 
 ---

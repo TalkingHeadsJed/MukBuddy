@@ -327,6 +327,8 @@ No. Airflow, sealing, filter cleaning, containment, and tool compatibility also 
 
 Fine dust is loading the filter, bag, hose, or separator.
 
+Our [shop vac not sucking](/blog/shop-vac-lost-suction-how-to-fix/) checklist walks through each one.
+
 #### Is a cyclone useful?
 
 It may reduce the amount of heavier dust reaching the filter, but fine particles may continue through.

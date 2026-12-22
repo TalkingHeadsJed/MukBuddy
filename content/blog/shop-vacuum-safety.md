@@ -58,6 +58,8 @@ Before using a shop vacuum:
 9. Keep electrical components dry.
 10. Stop immediately for smoke, sparks, burning odor, liquid at exhaust, or repeated breaker trips.
 
+Not sure you need a bag at all? See [do shop vacs need bags](/blog/do-you-need-a-bag-in-a-shop-vac/).
+
 Never collect:
 
 - Flammable liquids
