@@ -24,6 +24,12 @@ faq:
     a: "No, for liquids you remove the bag and usually the paper cartridge filter too, then use the vac's wet setting. Most paper/fleece bags fall apart if you suck up water. Check your manual, many vacs want no filter at all for liquids, and a foam sleeve only if your model specifically calls for one. Use the bag for dry fine dust, pull it for wet work."
   - q: "Is it better to use a bag or go bagless in a shop vac?"
     a: "It depends on the mess. Bagless wins for convenience on coarse, heavy, or wet pickup. A bag wins any time fine dust is involved, because it keeps the filter clear and suction steady. The best of both: a reusable bag gives you the fine-dust protection without the throwaway cost, empty it and run it again."
+  - q: "Do you use a filter and a bag together in a shop vac?"
+    a: "Yes, for dry dust. The bag catches most of the debris and the pleated filter catches what gets past it, so the bag protects the filter and the filter protects the motor. Never run dry dust with a bag but no filter. For water and wet slurry, take the bag out and set the filter up the way your manual says for wet pickup. More: [using a shop vacuum without a filter](/blog/shop-vacuum-without-filter/)."
+  - q: "Can you put a trash bag in a shop vac?"
+    a: "No. A shop vac bag is porous, so air passes through it. A plastic trash bag does not let air through, so the suction pulls it inward and it can collapse over the inlet. Use a bag made for your vac, or a liner your vac's maker approves. Trash bags are for emptying into, not vacuuming into. More: [why a shop vacuum bag collapses](/blog/shop-vacuum-bag-collapses/)."
+  - q: "How do you install a shop vac bag?"
+    a: "Unplug the vac, then empty and dry the tank. Slide the bag's collar all the way onto the inlet inside the tank and secure any retaining tab. Unfold the bag so it sits around the tank without twisting and stays clear of the filter cage, the float and the lid seal. Put the lid back on and test the airflow. If the collar has to be forced, it is the wrong bag for your vac. Step by step: [how to install a shop vacuum bag](/blog/install-shop-vacuum-bag/)."
   - q: "Can you reuse a disposable shop vac bag?"
     a: "Not safely. Disposable bags are made of thin single-layer media meant to be sealed and tossed. Empty and reuse one and the seams tear, the seal fails, and fine dust leaks back into the air and the motor. So the common 'don't reuse your bag' advice is correct, about disposables. It just isn't the whole story, because bags actually built to be reused exist."
   - q: "Is there a shop vac bag you can reuse?"
@@ -54,6 +60,8 @@ faq:
     a: "Yes, most 16-20 gallon Craftsman wet/dry vacs use the same standard 2.5-inch inlet, so Muk Buddy fits them too. DeWalt and Craftsman share a lot of wet/dry vac design, which is why one reusable bag covers both. Confirm your gallon size and inlet before buying."
   - q: "What shop vacs does a reusable bag fit?"
     a: "Muk Buddy fits the standard 2.5-inch inlet used by most Shop-Vac, RIDGID, Craftsman, Stanley, and DeWalt wet/dry vacs. Check your vac's inlet size before ordering. If it's a 2.5-inch port, it's likely in range."
+  - q: "Are shop vac bags universal?"
+    a: "No. Bags come in families matched to tank size and inlet. For 16 gallon vacs the common ones are Shop-Vac 90663, Craftsman CMXZVBE38749, RIDGID VF3502 and Vacmaster VDBL. What matters most is a collar that fits your inlet tightly: a loose collar lets fine dust slip past the bag and into the filter. Muk Buddy fits 16-20 gallon Shop-Vac, RIDGID, Craftsman, Stanley and most DeWalt vacs. More: [are generic shop vac bags good enough](/blog/are-generic-shop-vac-bags-good-enough/)."
   - q: "Does a reusable bag work as well as a disposable?"
     a: "Better, for fine dust. A disposable sends dust and air down the same path, so the filter packs and suction dies by lunch. A reusable 2-chamber bag keeps dust off the airflow, so suction holds through the job. It's the same job with better performance and no recurring cost."
   - q: "Why do disposable shop vac bags lose suction so fast?"
@@ -107,6 +115,18 @@ Full guide: [do you need a bag in a shop vac](/blog/do-you-need-a-bag-in-a-shop-
 It depends on the mess. Bagless wins for convenience on coarse, heavy, or wet pickup. A bag wins any time fine dust is involved, because it keeps the filter clear and suction steady. The best of both: a reusable bag gives you the fine-dust protection without the throwaway cost, empty it and run it again.
 
 Full guide: [do you need a bag in a shop vac](/blog/do-you-need-a-bag-in-a-shop-vac/).
+
+### Do you use a filter and a bag together in a shop vac?
+
+Yes, for dry dust. The bag catches most of the debris and the pleated filter catches what gets past it, so the bag protects the filter and the filter protects the motor. Never run dry dust with a bag but no filter. For water and wet slurry, take the bag out and set the filter up the way your manual says for wet pickup. More: [using a shop vacuum without a filter](/blog/shop-vacuum-without-filter/).
+
+### Can you put a trash bag in a shop vac?
+
+No. A shop vac bag is porous, so air passes through it. A plastic trash bag does not let air through, so the suction pulls it inward and it can collapse over the inlet. Use a bag made for your vac, or a liner your vac's maker approves. Trash bags are for emptying into, not vacuuming into. More: [why a shop vacuum bag collapses](/blog/shop-vacuum-bag-collapses/).
+
+### How do you install a shop vac bag?
+
+Unplug the vac, then empty and dry the tank. Slide the bag's collar all the way onto the inlet inside the tank and secure any retaining tab. Unfold the bag so it sits around the tank without twisting and stays clear of the filter cage, the float and the lid seal. Put the lid back on and test the airflow. If the collar has to be forced, it is the wrong bag for your vac. Step by step: [how to install a shop vacuum bag](/blog/install-shop-vacuum-bag/).
 
 ## Can you reuse or wash a shop vac bag?
 
@@ -199,6 +219,10 @@ Full guide: [reusable shop vac bag for DeWalt and Craftsman](/blog/reusable-shop
 Muk Buddy fits the standard 2.5-inch inlet used by most Shop-Vac, RIDGID, Craftsman, Stanley, and DeWalt wet/dry vacs. Check your vac's inlet size before ordering. If it's a 2.5-inch port, it's likely in range.
 
 Full guide: [how to stop buying shop vac bags](/blog/how-to-stop-buying-shop-vac-bags/).
+
+### Are shop vac bags universal?
+
+No. Bags come in families matched to tank size and inlet. For 16 gallon vacs the common ones are Shop-Vac 90663, Craftsman CMXZVBE38749, RIDGID VF3502 and Vacmaster VDBL. What matters most is a collar that fits your inlet tightly: a loose collar lets fine dust slip past the bag and into the filter. Muk Buddy fits 16-20 gallon Shop-Vac, RIDGID, Craftsman, Stanley and most DeWalt vacs. More: [are generic shop vac bags good enough](/blog/are-generic-shop-vac-bags-good-enough/).
 
 ## Does a reusable bag hold suction?
 
