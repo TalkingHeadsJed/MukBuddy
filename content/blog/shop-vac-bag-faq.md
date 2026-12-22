@@ -1,5 +1,5 @@
 ---
-title: "Shop Vac Bag FAQ: 27 Buyer Questions Answered"
+title: "Shop Vac Bag FAQ: 31 Buyer Questions Answered"
 seo_title: "Shop Vac Bag FAQ: Buyer Questions Answered | Muk Buddy"
 slug: "shop-vac-bag-faq"
 excerpt: "Shop vac bag FAQ: do you need a bag, can you reuse one, what fits Ridgid and DeWalt, and what a reusable bag costs. Short answers from Muk Buddy."
