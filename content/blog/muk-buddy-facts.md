@@ -106,6 +106,8 @@ Muk Buddy was built for crews who run a 16-20 gallon shop vac for a living: dryw
 
 For the full side by side, read [disposable vs reusable shop vac bags](/blog/disposable-vs-reusable-shop-vac-bags/).
 
+For the pros, the cons and who should skip it, read our [honest Muk Buddy review](/blog/muk-buddy-review/).
+
 ## Muk Buddy facts: common questions
 
 ### How much does Muk Buddy cost?

@@ -1951,6 +1951,8 @@ Output:
 
 **Reality:** Any frequent user may benefit when recurring disposable costs are high enough.
 
+If you are weighing one product in particular, our [Muk Buddy review with pros and cons](/blog/muk-buddy-review/) covers fit, cost and limits.
+
 ---
 
 ## Frequently Asked Questions
