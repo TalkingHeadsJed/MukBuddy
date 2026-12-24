@@ -35,6 +35,10 @@ faq:
     a: "Because the dust and the airflow share the same path. As the bag fills, fine dust packs against the filter media and chokes the air the motor is trying to pull. That's not a defect: it's how a single-chamber bag works. Separating the dust from the airflow (a 2-chamber design) is what keeps suction steady."
   - q: "What about running a bagless vac or a foam sleeve filter?"
     a: "Bagless works for chunky debris but is rough on fine dust: the dust hits the pleated filter directly, clogs it, and chokes the motor. A foam sleeve protects the filter on wet pickup but does little for fine dry dust. For fine dust specifically, a bag that separates the dust from the airflow outperforms both."
+  - q: "How do I know which shop vac bag fits my vac?"
+    a: "Match the bag number on the box to the one in your vac's manual, and check that the collar fits your inlet. Most 16-20 gallon wet/dry vacs use a standard 2.5 inch inlet, which is the size Muk Buddy fits."
+  - q: "What shop vac bag is best for concrete and silica dust?"
+    a: "For hazardous fine dust like silica, use a HEPA rated setup, such as a HEPA bag or a HEPA filter, and follow the manufacturer's guidance. Muk Buddy is not a HEPA bag, but it catches most debris before the filter, so a HEPA filter behind it lasts longer."
 video: "IDudHYFDkLs"
 
 ---
@@ -113,6 +117,36 @@ The Amazon-brand compatibles (roughly $8-12 a pack) are the cheapest way to put 
 **Best for:** light or occasional use where cost-per-bag is all that matters.
 
 [Check budget shop vac dust bags on Amazon →](https://www.amazon.com/s?k=shop+vac+dust+bags&tag=talkinghead02-20)
+
+## Shop vac bag buying guide: fit, material and filtration
+
+A good shop vac bag has to pass three checks before it is worth buying: it fits your vac, its material suits your debris, and its filtration matches how fine your dust is. Here is how to check each one.
+
+### 1. Fit: match the bag to your vac (compatibility)
+
+A bag only works if its collar seals on your vac's inlet. If the collar is loose, air and dust go around the bag and straight into the pleated filter. Check the bag number on the box against the one in your vac's manual, not just the gallon size.
+
+| Bag | Fits |
+|---|---|
+| Muk Buddy (reusable) | 16-20 gallon wet/dry vacs with the standard 2.5 inch inlet, including most Shop-Vac, RIDGID, Craftsman, Stanley and DeWalt models. Not 5 gallon vacs or the DeWalt DXV12P and DXV14P |
+| RIDGID VF3502 (Size A) | RIDGID 12-16 gallon vacs |
+| Shop-Vac Type H (9067100) | Select Shop-Vac models |
+| Dustless WunderBag (HEPA) | Sizes from 4 to 18 gallons |
+| Budget generic bags | Varies by listing, so check the model list |
+
+Brand guides: [alternative to RIDGID VF3502 bags](/blog/alternative-to-ridgid-vf3502-bags/), [reusable bag for a DeWalt shop vac](/blog/reusable-bag-for-dewalt-shop-vac/) and [16 gallon shop vac bags](/blog/16-gallon-shop-vac-bags/).
+
+### 2. Material: paper vs fleece vs reusable
+
+Paper and fleece bags are made for dry debris and are thrown away when full. Neither belongs in a wet job, so you pull them out before wet pickup. A reusable bag is emptied and used again, and Muk Buddy can stay in for wet and dry pickup in the same job. Our [paper vs fleece vs reusable shop vacuum bags](/blog/paper-vs-fleece-vs-reusable-vacuum-bags/) comparison covers each material in detail.
+
+### 3. Filtration: micron ratings and HEPA
+
+Bag and filter boxes list a micron rating. A true HEPA rating means 0.3 microns at 99.97% efficiency. The lower the number a bag or filter can catch, the better it handles gypsum, concrete and silica dust. A bag works together with your vac's filter: Muk Buddy is not a HEPA bag, but it catches most debris before it reaches the filter, so a HEPA filter behind it lasts longer. Read [shop vacuum filter ratings and micron claims](/blog/shop-vacuum-filter-ratings-micron-claims/) before you trust a number on a box, and [HEPA filters explained](/blog/hepa-filters-explained/) for what HEPA does and does not mean.
+
+### Bags for concrete and silica dust
+
+Concrete, tile and masonry dust can contain crystalline silica. For hazardous fine dust, use a HEPA rated setup and follow the manufacturer's guidance and the product's safety data sheet for protective gear and cleanup. Our [best shop vacuum for concrete dust](/blog/best-shop-vacuum-concrete-dust/) guide and [concrete dust cleanup guide](/blog/concrete-dust-cleanup/) cover the full setup.
 
 ## What about bagless or foam-sleeve filters?
 
