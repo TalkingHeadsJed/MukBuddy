@@ -38,7 +38,7 @@ faq:
   - q: "How do I know which shop vac bag fits my vac?"
     a: "Match the bag number on the box to the one in your vac's manual, and check that the collar fits your inlet. Most 16-20 gallon wet/dry vacs use a standard 2.5 inch inlet, which is the size Muk Buddy fits."
   - q: "What shop vac bag is best for concrete and silica dust?"
-    a: "For hazardous fine dust like silica, use a HEPA rated setup, such as a HEPA bag or a HEPA filter, and follow the manufacturer's guidance. Muk Buddy is not a HEPA bag, but it catches most debris before the filter, so a HEPA filter behind it lasts longer."
+    a: "For hazardous fine dust like silica, use a HEPA rated setup, such as a HEPA bag or a HEPA filter, and follow the manufacturer's guidance and the product's safety data sheet. Muk Buddy is not a HEPA bag and is not for hazardous material. For everyday fine dust, it catches most debris before the filter, so the filter lasts longer."
 video: "IDudHYFDkLs"
 
 ---
@@ -80,7 +80,7 @@ What that means on the job:
 
 It fits the standard 2.5-inch inlet on Shop-Vac, Ridgid, Craftsman, Stanley, DeWalt and most 16-20 gallon wet/dry vacs, so one bag covers a mixed crew. It's the only pick that wins on **both** performance *and* cost, every disposable below can only ever win on the sticker price of a single bag.
 
-**One honest call-out:** Muk Buddy is built for fine dry debris. For heavy wet pickup (concrete slurry, standing water) empty it before the wet pull rather than soaking a full load. It's a dust tool first.
+**One honest call-out:** Muk Buddy is not for hazardous material, and it is not a HEPA bag. It handles wet and dry pickup in the same job: dry debris stays in the bag and liquid weeps through to the bottom of the tank. When you finish, pull the bag and empty it, and if it is wet, leave the lower chamber open to dry.
 
 **Best for:** any crew running a wet/dry vac regularly on fine dust.
 
@@ -146,7 +146,7 @@ Bag and filter boxes list a micron rating. A true HEPA rating means 0.3 microns 
 
 ### Bags for concrete and silica dust
 
-Concrete, tile and masonry dust can contain crystalline silica. For hazardous fine dust, use a HEPA rated setup and follow the manufacturer's guidance and the product's safety data sheet for protective gear and cleanup. Our [best shop vacuum for concrete dust](/blog/best-shop-vacuum-concrete-dust/) guide and [concrete dust cleanup guide](/blog/concrete-dust-cleanup/) cover the full setup.
+Concrete, tile and masonry dust can contain crystalline silica. For hazardous fine dust, use a HEPA rated setup and follow the manufacturer's guidance and the product's safety data sheet for protective gear and cleanup. Our [best shop vacuum for concrete dust](/blog/best-shop-vacuum-concrete-dust/) guide and [concrete dust cleanup guide](/blog/concrete-dust-cleanup/) cover the full setup. Muk Buddy is not for hazardous material, so do not use it as your silica control.
 
 ## What about bagless or foam-sleeve filters?
 
