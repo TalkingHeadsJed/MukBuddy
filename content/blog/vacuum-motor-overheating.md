@@ -1,5 +1,5 @@
 ---
-title: "Why Vacuum Motors Overheat"
+title: "Why Does a Vacuum Cleaner Overheat?"
 slug: "vacuum-motor-overheating"
 excerpt: "Learn why shop vacuum motors overheat, how restricted airflow causes excessive heat, and what contractors can do to extend motor life and maintain peak performance."
 seo_title: "Why Does a Vacuum Cleaner Overheat? Causes and Fixes"
@@ -40,7 +40,7 @@ If you understand what causes motors to overheat, you can often prevent expensiv
 
 ## Quick Answer
 
-Most shop vacuum motors overheat because airflow has been restricted.
+Why does a vacuum cleaner overheat? Because its airflow is restricted. Most shop vacuum motors overheat because airflow has been restricted.
 
 Clogged filters, packed collection bags, blocked hoses, air leaks, and fine dust all reduce the amount of air moving through the vacuum. Since that moving air also cools the motor, reduced airflow causes temperatures to rise.
 

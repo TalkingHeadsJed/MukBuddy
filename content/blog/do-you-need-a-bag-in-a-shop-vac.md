@@ -1,5 +1,5 @@
 ---
-title: "Do You Need a Bag in a Shop Vac? (When You Do, When You Don't)"
+title: "Do Wet and Dry Vacuums Need Bags? (When You Do, When You Don't)"
 slug: "do-you-need-a-bag-in-a-shop-vac"
 excerpt: "You don't always need a bag in a shop vac, but skip it on the wrong job and you'll pay for it in clogged filters and a strained motor. Here's the straight answer for each kind of mess."
 seo_title: "Do Wet and Dry Vacuums Need Bags? The Shop Vac Answer"
@@ -26,6 +26,8 @@ faq:
     a: "It depends on the mess. Bagless wins for convenience on coarse, heavy, or wet pickup. A bag wins any time fine dust is involved, because it keeps the filter clear and suction steady. The best of both: a reusable bag gives you the fine-dust protection without the throwaway cost: empty it and run it again."
   - q: "Do you need a bag for wet pickup in a wet/dry vac?"
     a: "No, for liquids you remove the bag and usually the paper cartridge filter too, then use the vac's wet setting. Most paper/fleece bags fall apart if you suck up water. Check your manual: many vacs want no filter at all for liquids, and a foam sleeve only if your model specifically calls for one. Use the bag for dry fine dust, pull it for wet work."
+  - q: "Can you put a trash bag in a shop vac?"
+    a: "No. A plastic trash bag does not let air through, so suction pulls it inward and it can collapse over the inlet. Use a porous bag made for your vac, or a liner your vac's maker approves."
 video: "HfsaV45oXJ4"
 
 ---
@@ -76,3 +78,7 @@ So: do you need a bag in a shop vac? Not for chips and water. Absolutely for fin
 [See how Muk Buddy handles fine dust →](/)
 
 *Want to compare your options first? Here's [our pick of shop vac bags for fine dust](/blog/best-shop-vac-bags/), reusable and disposable, and a side-by-side [disposable vs. reusable cost breakdown](/blog/disposable-vs-reusable-shop-vac-bags/).*
+
+## Can you put a trash bag in a shop vac?
+
+No. A shop vac bag is porous, so air passes through it. A plastic trash bag does not let air through, so the suction pulls it inward and it can collapse over the inlet. Use a bag made for your vac, or a liner your vac's maker approves. Trash bags are for emptying into, not vacuuming into. If a real bag keeps collapsing, read [why a shop vacuum bag collapses](/blog/shop-vacuum-bag-collapses/), and for fitting one the right way see [how to install a shop vacuum bag](/blog/install-shop-vacuum-bag/).

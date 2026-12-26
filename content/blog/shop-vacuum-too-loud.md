@@ -1,5 +1,5 @@
 ---
-title: "Why Is My Shop Vacuum So Loud?"
+title: "Why Is My Shop Vac So Loud?"
 slug: "shop-vacuum-too-loud"
 excerpt: "Is your shop vacuum louder than it used to be? Learn the most common causes of excessive vacuum noise, how to diagnose the problem, and when it's time for repairs."
 seo_title: "Why Is My Shop Vac So Loud? 6 Causes by Sound | Muk Buddy"
