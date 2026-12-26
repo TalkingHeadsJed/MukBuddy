@@ -1,5 +1,7 @@
 ---
 title: "Why Does My Shop Vacuum Hose Give Me Static Shocks?"
+seo_title: "Why Is My Vacuum Shocking Me? Shop Vac Static Fixes"
+meta_description: "Why is my vacuum shocking me? Dry air, fine dust and a plastic hose build static. How anti-static hoses, grounding and humidity cut the shocks."
 slug: "shop-vacuum-static-shocks"
 excerpt: "Learn why vacuum hoses build static electricity, which dust and conditions increase shocks, and how anti-static hoses, grounding, humidity, and correct equipment reduce static buildup."
 hero_image: "https://mukbuddy.com/blog-images/muk-buddy-reusable-wet-dry-vac-bag.jpg"
@@ -10,6 +12,21 @@ tags: ["shop-vac", "maintenance", "safety", "disposal"]
 publish_date: "2026-08-25"
 video: "W22hNTN3qKE"
 published: true
+# FAQ schema only: the 6 Q&As are already in the body (H4), so no duplicate accordion.
+faq_display: false
+faq:
+  - q: "Why do shocks happen more often in winter?"
+    a: "Indoor air is often drier, allowing charge to accumulate."
+  - q: "Will an anti-static hose stop every shock?"
+    a: "Not necessarily. The hose, fittings, vacuum, grounding path, and environment must all work together."
+  - q: "Can I ground the hose myself?"
+    a: "Use only approved equipment and procedures. Improvised grounding may be ineffective or unsafe."
+  - q: "Is vacuum static dangerous?"
+    a: "It may be a minor nuisance in ordinary cleanup but a serious concern around combustible dust, flammable vapor, or electronics."
+  - q: "Why does dust cling inside the hose?"
+    a: "Static attraction may hold fine particles against the hose walls."
+  - q: "Does a metal tank prevent static?"
+    a: "Not automatically. The hose, connections, grounding, and equipment design still matter."
 ---
 
 Static shocks commonly occur when dry dust moves rapidly through a plastic vacuum hose.
@@ -38,6 +55,8 @@ In environments involving combustible dust, flammable vapor, sensitive electroni
 ---
 
 ## Quick Answer
+
+Why is my vacuum shocking me? Air and fine dust rushing along a plastic hose build up a static charge, and it jumps to you when you touch the hose, wand or a metal fitting.
 
 Vacuum static is more likely when:
 

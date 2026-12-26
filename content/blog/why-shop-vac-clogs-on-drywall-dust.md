@@ -73,7 +73,7 @@ And because it's reusable, you buy it once. No bag to reorder every week, no fil
 
 ## What to do on your next dusty job
 
-If you're cleaning up drywall, concrete, or demo dust:
+If you're [cleaning up drywall](/blog/drywall-dust-cleanup/), concrete, or demo dust:
 
 1. **Always run a bag**: bagless straight onto the filter is the fastest way to kill it
 2. **Use a bag that separates dust from airflow**, not just one that catches the bulk

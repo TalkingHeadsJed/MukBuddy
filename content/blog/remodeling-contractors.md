@@ -193,7 +193,7 @@ Each stage may require a different configuration.
 
 ## Feature 1: Fine-Dust Protection
 
-Remodelers frequently encounter drywall, sanding, and concrete dust.
+Remodelers frequently encounter [drywall, sanding, and concrete dust](/blog/drywall-dust-cleanup/).
 
 Use:
 

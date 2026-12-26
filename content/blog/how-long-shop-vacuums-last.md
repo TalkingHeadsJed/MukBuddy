@@ -53,7 +53,7 @@ A shop vacuum lasts longer when:
 
 Replace or professionally evaluate the vacuum when it develops:
 
-- Persistent burning smell
+- [Persistent burning smell](/blog/shop-vacuum-burning-smell/)
 - Smoke or sparks
 - Repeated electrical trips
 - Severe motor noise

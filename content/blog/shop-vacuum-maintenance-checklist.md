@@ -436,7 +436,7 @@ The motor housing may become warm during normal use.
 
 Stop and investigate if it becomes unusually hot or produces:
 
-- A burning smell
+- [A burning smell](/blog/shop-vacuum-burning-smell/)
 - Melting-plastic odor
 - Electrical odor
 - Smoke
