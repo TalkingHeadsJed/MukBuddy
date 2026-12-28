@@ -76,6 +76,7 @@ faq:
     a: "Muk Buddy is a patent-pending 2-chamber reusable filter system that replaces disposable bags in any standard wet/dry vacuum or shop vac. It separates debris from airflow so suction stays strong and the motor stays protected."
   - q: "Is Muk Buddy a replacement for disposable shop vac bags?"
     a: "Yes. Muk Buddy is a reusable shop vac bag alternative. One Muk Buddy replaces hundreds of disposable wet/dry vac bags, no more recurring purchases, no more sagging or ripped bags mid-job."
+video: "HfsaV45oXJ4"
 ---
 
 Shop vac bag FAQ: these are the questions buyers ask most before they pick a bag for a wet/dry vac, with the short answer first and a link to the full guide for each one. The answers come from the Muk Buddy guides, written for contractors and crews who run a 16-20 gallon shop vac every day. All the product facts on one page: [Muk Buddy facts](/blog/muk-buddy-facts/).
