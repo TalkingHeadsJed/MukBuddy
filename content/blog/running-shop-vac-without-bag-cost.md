@@ -23,6 +23,8 @@ faq:
 #   (already optimized on your Desktop: mukbuddy_blog_images\disposable-shop-vac-bag.jpg)
 # video: pair with a "bagless / dust poofs" landscape clip once uploaded; swap in the YouTube ID.
 video: "HfsaV45oXJ4"
+video_title: "Not Using a Wet/Dry Vac Bag is clogging your filter"
+video_date: "2026-06-18"
 
 ---
 

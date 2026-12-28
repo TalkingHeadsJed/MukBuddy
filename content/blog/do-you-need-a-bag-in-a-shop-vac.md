@@ -29,6 +29,8 @@ faq:
   - q: "Can you put a trash bag in a shop vac?"
     a: "No. A plastic trash bag does not let air through, so suction pulls it inward and it can collapse over the inlet. Use a porous bag made for your vac, or a liner your vac's maker approves."
 video: "HfsaV45oXJ4"
+video_title: "Not Using a Wet/Dry Vac Bag is clogging your filter"
+video_date: "2026-06-18"
 
 ---
 
