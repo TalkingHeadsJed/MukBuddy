@@ -577,6 +577,8 @@ Large projects are won through consistency, not just equipment size.
 
 Use this checklist before every drywall cleanup.
 
+Want it on paper? [Download the printable Drywall Dust Shop Vac Checklist (PDF)](/resources/drywall-dust-shop-vac-checklist.pdf).
+
 #### Before You Begin
 
 ☐ Turn off the HVAC system.
