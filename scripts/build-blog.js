@@ -573,7 +573,7 @@ function renderPost(p) {
     By ${esc(p.author)}<span class="dot">·</span>
     <time datetime="${esc(p.publish_date)}">${new Date(p.publish_date).toLocaleDateString(
       "en-US",
-      { year: "numeric", month: "long", day: "numeric" }
+      { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" }
     )}</time>
   </div>
   ${heroImg}
@@ -679,7 +679,7 @@ function renderDraftPost(p, token) {
     By ${esc(p.author)}<span class="dot">·</span>
     <time datetime="${esc(p.publish_date)}">${new Date(p.publish_date).toLocaleDateString(
       "en-US",
-      { year: "numeric", month: "long", day: "numeric" }
+      { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" }
     )}</time>
   </div>
   ${heroImg}
@@ -749,6 +749,7 @@ function renderIndex(posts) {
   <div class="body">
     <div class="meta">${esc(
       new Date(p.publish_date).toLocaleDateString("en-US", {
+        timeZone: "UTC",
         year: "numeric",
         month: "short",
         day: "numeric",
