@@ -111,6 +111,19 @@ function postUrl(slug) {
   return `${SITE_URL}/blog/${slug}/`;
 }
 
+// VideoObject uploadDate must be a full ISO 8601 datetime WITH a timezone, or Google
+// flags the Videos rich result ("Invalid datetime value" / "missing a timezone").
+// Frontmatter video_date is usually date-only ("2026-12-08"): emit it as noon UTC.
+// A value that already carries a time + offset (e.g. the watch-page uploadDate
+// "2026-12-08T10:15:00-08:00") passes through unchanged.
+function isoDateTime(v) {
+  if (v instanceof Date) return v.toISOString().replace(/\.\d{3}Z$/, "+00:00");
+  const s = String(v || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return `${s}T12:00:00+00:00`;
+  if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?$/.test(s)) return `${s}+00:00`;
+  return s;
+}
+
 // Extract the 11-char YouTube video ID from any common URL form:
 //   https://youtu.be/<id>
 //   https://www.youtube.com/watch?v=<id>
@@ -542,7 +555,7 @@ function renderPost(p) {
       description: p.video_desc,
       thumbnailUrl:
         p.video_thumb || `https://i.ytimg.com/vi/${vid}/maxresdefault.jpg`,
-      uploadDate: p.video_date,
+      uploadDate: isoDateTime(p.video_date),
       embedUrl: `https://www.youtube-nocookie.com/embed/${vid}`,
       contentUrl: `https://www.youtube.com/watch?v=${vid}`,
     });
